@@ -1,0 +1,1521 @@
+2022-01-25 17:41:06,843 - [8] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 17:41:20,627 - [15] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 17:41:20,635 - [15] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 17:46:06,843 - [35] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 17:51:06,846 - [59] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 17:51:16,644 - [83] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 17:51:16,645 - [83] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 17:52:41,870 - [69] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 17:52:41,870 - [69] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 17:56:06,845 - [29] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 18:01:06,845 - [26] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 18:06:06,860 - [63] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 18:11:06,862 - [37] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 18:14:17,753 - [37] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 18:14:17,753 - [37] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 18:16:06,862 - [27] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 18:17:37,495 - [71] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 18:17:37,496 - [71] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 18:21:06,878 - [56] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 18:22:57,403 - [52] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 18:22:57,403 - [52] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 18:26:06,894 - [75] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 18:27:12,049 - [49] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 18:27:12,050 - [49] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 18:30:33,512 - [74] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 18:30:33,512 - [74] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 18:31:06,906 - [81] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 18:36:06,915 - [66] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 18:37:46,902 - [74] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 18:37:46,902 - [74] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 18:41:06,926 - [59] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 18:43:23,933 - [85] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 18:43:23,933 - [85] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 18:44:24,971 - [75] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 18:44:24,971 - [75] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 18:45:42,263 - [8] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 18:45:42,263 - [8] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 18:46:06,937 - [46] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 18:50:46,933 - [47] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 18:50:46,934 - [47] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 18:51:06,941 - [39] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 18:56:06,953 - [60] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 19:01:06,954 - [29] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 19:06:06,954 - [82] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 19:11:06,965 - [34] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 19:11:06,966 - [34] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 19:12:41,785 - [65] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 19:12:41,786 - [65] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 19:13:28,944 - [35] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 19:13:28,944 - [35] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 19:16:06,966 - [57] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 19:16:06,967 - [57] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 19:19:09,631 - [42] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 19:19:09,631 - [42] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 19:21:06,965 - [77] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 19:21:06,966 - [77] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 19:26:06,979 - [5] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 19:26:06,980 - [5] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 19:31:06,984 - [81] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 19:31:06,985 - [81] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 19:31:07,437 - [52] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 19:31:07,437 - [52] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 19:32:05,011 - [63] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 19:32:05,011 - [63] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 19:34:09,556 - [72] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 19:34:09,556 - [72] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 19:36:06,996 - [68] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 19:36:06,997 - [68] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 19:36:35,900 - [47] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 19:36:35,900 - [47] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 19:37:57,943 - [69] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 19:37:57,943 - [69] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 19:41:07,003 - [25] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 19:41:07,004 - [25] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 19:46:07,016 - [17] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 19:46:07,017 - [17] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 19:51:07,028 - [18] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 19:51:07,029 - [18] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 19:56:07,041 - [110] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 19:56:07,042 - [110] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 20:01:07,041 - [108] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 20:01:07,042 - [108] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 20:06:07,054 - [9] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 20:06:07,055 - [9] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 20:06:12,568 - [32] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 20:06:12,568 - [32] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 20:08:20,864 - [115] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 20:08:20,865 - [115] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 20:11:07,057 - [27] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 20:11:07,058 - [27] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 20:15:11,113 - [24] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 20:15:11,114 - [24] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 20:16:07,070 - [111] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 20:16:07,071 - [111] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 20:16:28,455 - [19] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 20:16:28,455 - [19] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 20:20:13,238 - [24] - ERROR - Tank.Request.Login - User Login error
+System.Security.Cryptography.CryptographicException: 不正确的数据。
+
+   在 System.Security.Cryptography.CryptographicException.ThrowCryptographicException(Int32 hr)
+   在 System.Security.Cryptography.RSACryptoServiceProvider.DecryptKey(SafeKeyHandle pKeyContext, Byte[] pbEncryptedKey, Int32 cbEncryptedKey, Boolean fOAEP, ObjectHandleOnStack ohRetDecryptedKey)
+   在 System.Security.Cryptography.RSACryptoServiceProvider.Decrypt(Byte[] rgb, Boolean fOAEP)
+   在 Road.Flash.CryptoHelper.RsaDecryt2(RSACryptoServiceProvider rsa, String src)
+   在 Tank.Request.Login.ProcessRequest(HttpContext context)
+2022-01-25 20:20:36,393 - [115] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 20:20:36,393 - [115] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 20:21:07,078 - [118] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 20:21:07,079 - [118] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 20:23:12,012 - [60] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.GetAuctionPage(Int32 page, String name, Int32 type, Int32 pay, Int32& total, Int32 userID, Int32 buyID, Int32 order, Boolean sort, Int32 size, String AuctionIDs)
+2022-01-25 20:24:12,698 - [27] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 20:24:12,698 - [27] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 20:26:07,091 - [117] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 20:26:07,092 - [117] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 20:27:01,189 - [103] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 20:27:01,190 - [103] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 20:27:06,235 - [106] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 20:27:06,235 - [106] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 20:31:07,101 - [13] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 20:31:07,102 - [13] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 20:36:07,104 - [27] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 20:36:07,105 - [27] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 20:37:49,293 - [30] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 20:37:49,294 - [30] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 20:41:07,116 - [105] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 20:41:07,117 - [105] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 20:46:07,131 - [27] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 20:46:07,132 - [27] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 20:46:27,240 - [92] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 20:46:27,241 - [92] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 20:46:56,352 - [114] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 20:46:56,352 - [114] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 20:51:07,131 - [103] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 20:51:07,132 - [103] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 20:56:07,131 - [17] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 20:56:07,132 - [17] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 21:01:07,131 - [17] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 21:01:07,132 - [17] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 21:06:07,146 - [126] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 21:06:07,147 - [126] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 21:07:07,266 - [111] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 21:07:07,267 - [111] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 21:11:07,161 - [126] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 21:11:07,162 - [126] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 21:16:07,164 - [27] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 21:16:07,165 - [27] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 21:21:07,176 - [103] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 21:21:07,177 - [103] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 21:26:07,178 - [108] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 21:26:07,179 - [108] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 21:31:07,190 - [66] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 21:31:07,191 - [66] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 21:36:07,194 - [123] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 21:36:07,195 - [123] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 21:41:07,208 - [108] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 21:41:07,209 - [108] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 21:43:09,470 - [9] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2022-01-25 21:43:09,470 - [9] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2022-01-25 21:46:07,216 - [117] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 21:46:07,217 - [117] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 21:51:07,226 - [51] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 21:51:07,227 - [51] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 21:56:07,235 - [51] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 21:56:07,236 - [51] - ERROR - Tank.Request.XmlFileManager - XmlFileManager_Error:System.IO.FileNotFoundException: 未能找到文件“D:\36\Request\AreaXmlFileList.xml”。
+文件名:“D:\36\Request\AreaXmlFileList.xml”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize)
+   在 System.Xml.XmlDownloadManager.GetStream(Uri uri, ICredentials credentials, IWebProxy proxy, RequestCachePolicy cachePolicy)
+   在 System.Xml.XmlUrlResolver.GetEntity(Uri absoluteUri, String role, Type ofObjectToReturn)
+   在 System.Xml.XmlTextReaderImpl.OpenUrlDelegate(Object xmlResolver)
+   在 System.Runtime.CompilerServices.RuntimeHelpers.ExecuteCodeWithGuaranteedCleanup(TryCode code, CleanupCode backoutCode, Object userData)
+   在 System.Threading.CompressedStack.Run(CompressedStack compressedStack, ContextCallback callback, Object state)
+   在 System.Xml.XmlTextReaderImpl.OpenUrl()
+   在 System.Xml.XmlTextReaderImpl.Read()
+   在 System.Xml.XmlReader.MoveToContent()
+   在 System.Data.DataSet.ReadXml(XmlReader reader, Boolean denyResolving)
+   在 System.Data.DataSet.ReadXml(String fileName)
+   在 Tank.Request.XmlFileManager.GetXmlFile(String currentPath)
+2022-01-25 22:01:07,235 - [102] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 22:06:07,246 - [102] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 22:11:07,258 - [38] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 22:16:07,265 - [94] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 22:21:07,265 - [119] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 22:26:07,264 - [108] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 22:31:07,267 - [11] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 22:36:07,270 - [109] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 22:41:07,283 - [11] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 22:46:07,298 - [127] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 22:51:07,309 - [31] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 22:56:07,322 - [19] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 23:01:07,331 - [13] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 23:06:07,345 - [122] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 23:11:07,359 - [13] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 23:16:07,358 - [89] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 23:21:07,370 - [57] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 23:26:07,385 - [110] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 23:31:07,389 - [32] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 23:36:07,401 - [117] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 23:41:07,400 - [101] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 23:46:07,411 - [9] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 23:51:07,425 - [97] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2022-01-25 23:56:07,429 - [109] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220125.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)

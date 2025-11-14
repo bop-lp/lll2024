@@ -1,0 +1,971 @@
+23:27:02,036 - [MAIN] - INFO  - Bussiness.GameProperties - Refreshing game properties!
+23:27:02,259 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,285 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Game”已经包含了“WarriorsArenaTerrorGame”的定义
+23:27:02,285 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Game\勇士竞技场\WarriorsArenaTerrorGame.cs Line:5 Col:18
+23:27:02,285 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,285 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Game”已经包含了“GuluKingdomHardGame”的定义
+23:27:02,285 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Game\波谷王城\GuluKingdomHardGame.cs Line:5 Col:18
+23:27:02,293 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,293 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Game”已经包含了“GuluKingdomNormalGame”的定义
+23:27:02,293 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Game\波谷王城\GuluKingdomNormalGame.cs Line:5 Col:18
+23:27:02,293 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,293 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Game”已经包含了“GuluKingdomSimpleGame”的定义
+23:27:02,294 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Game\波谷王城\GuluKingdomSimpleGame.cs Line:5 Col:18
+23:27:02,294 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,294 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Game”已经包含了“GuluKingdomTerrorGame”的定义
+23:27:02,294 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Game\波谷王城\GuluKingdomTerrorGame.cs Line:5 Col:18
+23:27:02,294 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,294 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Game”已经包含了“GuluOlympicsHardGame”的定义
+23:27:02,294 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Game\波谷运动会\GuluOlympicsHardGame.cs Line:5 Col:15
+23:27:02,294 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,294 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Game”已经包含了“GuluOlympicsNormalGame”的定义
+23:27:02,294 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Game\波谷运动会\GuluOlympicsNormalGame.cs Line:5 Col:15
+23:27:02,294 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,294 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Game”已经包含了“GuluOlympicsTerrorGame”的定义
+23:27:02,294 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Game\波谷运动会\GuluOlympicsTerrorGame.cs Line:5 Col:15
+23:27:02,294 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,294 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“DTGAH1165”的定义
+23:27:02,294 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\波谷运动会\DTGAH1165.cs Line:7 Col:15
+23:27:02,296 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,296 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“DTGAH1166”的定义
+23:27:02,296 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\波谷运动会\DTGAH1166.cs Line:8 Col:15
+23:27:02,296 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,296 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“DTGAH1167”的定义
+23:27:02,296 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\波谷运动会\DTGAH1167.cs Line:7 Col:15
+23:27:02,296 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,296 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“DTGAH1168”的定义
+23:27:02,296 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\波谷运动会\DTGAH1168.cs Line:9 Col:15
+23:27:02,296 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,296 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“DTGK1165”的定义
+23:27:02,297 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\波谷运动会\DTGK1165.cs Line:7 Col:15
+23:27:02,297 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,297 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“DTGK1166”的定义
+23:27:02,297 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\波谷运动会\DTGK1166.cs Line:8 Col:15
+23:27:02,297 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,297 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“DTGK1167”的定义
+23:27:02,297 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\波谷运动会\DTGK1167.cs Line:7 Col:15
+23:27:02,297 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,297 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“DTGK1168”的定义
+23:27:02,297 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\波谷运动会\DTGK1168.cs Line:9 Col:15
+23:27:02,297 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,297 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“FLHS122”的定义
+23:27:02,297 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\训练场\20度打法\FLHS122.cs Line:10 Col:15
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“FLNS112”的定义
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\训练场\20度打法\FLNS112.cs Line:10 Col:15
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“FLSS102”的定义
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\训练场\20度打法\FLSS102.cs Line:10 Col:15
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“FLHS123”的定义
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\训练场\65度打法\FLHS123.cs Line:10 Col:15
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“FLNS113”的定义
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\训练场\65度打法\FLNS113.cs Line:10 Col:15
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“FLSS103”的定义
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\训练场\65度打法\FLSS103.cs Line:10 Col:15
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“FLHS121”的定义
+23:27:02,298 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\训练场\目测屏距\FLHS121.cs Line:12 Col:18
+23:27:02,299 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,299 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“FLNS111”的定义
+23:27:02,299 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\训练场\目测屏距\FLNS111.cs Line:12 Col:18
+23:27:02,299 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,299 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“FLSS101”的定义
+23:27:02,299 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\训练场\目测屏距\FLSS101.cs Line:12 Col:18
+23:27:02,299 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,299 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“FLHS125”的定义
+23:27:02,299 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\训练场\高差打法\FLHS125.cs Line:11 Col:15
+23:27:02,299 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,299 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“FLNS115”的定义
+23:27:02,299 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\训练场\高差打法\FLNS115.cs Line:11 Col:15
+23:27:02,299 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,300 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“FLSS105”的定义
+23:27:02,300 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\训练场\高差打法\FLSS105.cs Line:11 Col:15
+23:27:02,300 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,300 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“FLHS124”的定义
+23:27:02,300 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\训练场\高抛打法\FLHS124.cs Line:10 Col:15
+23:27:02,300 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,300 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“FLNS114”的定义
+23:27:02,300 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\训练场\高抛打法\FLNS114.cs Line:10 Col:15
+23:27:02,300 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,300 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“FLSS104”的定义
+23:27:02,300 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\Mession\训练场\高抛打法\FLSS104.cs Line:10 Col:15
+23:27:02,300 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,301 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“ThirteenNormalNpc”的定义
+23:27:02,301 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\勇士竞技场\ThirteenNormalNpc.cs Line:6 Col:18
+23:27:02,301 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,301 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SimpleBomblingNpc”的定义
+23:27:02,301 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\师徒试炼\SimpleBomblingNpc.cs Line:7 Col:18
+23:27:02,301 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,301 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“HardCaptainAi”的定义
+23:27:02,301 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷王城\HardCaptainAi.cs Line:8 Col:18
+23:27:02,301 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,301 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“HardKingFirst”的定义
+23:27:02,301 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷王城\HardKingFirst.cs Line:7 Col:18
+23:27:02,301 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,301 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“HardKingLast”的定义
+23:27:02,301 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷王城\HardKingLast.cs Line:12 Col:18
+23:27:02,302 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,302 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“HardKingSecond”的定义
+23:27:02,302 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷王城\HardKingSecond.cs Line:12 Col:18
+23:27:02,302 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,302 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“NormalCaptainAi”的定义
+23:27:02,302 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷王城\NormalCaptainAi.cs Line:9 Col:18
+23:27:02,302 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,302 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“NormalKingFirst”的定义
+23:27:02,302 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷王城\NormalKingFirst.cs Line:9 Col:18
+23:27:02,302 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,302 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“NormalKingSecond”的定义
+23:27:02,303 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷王城\NormalKingSecond.cs Line:11 Col:18
+23:27:02,303 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,303 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 意外的字符“$”
+23:27:02,303 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷王城\SimpleCaptainAi.cs Line:89 Col:22
+23:27:02,303 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,303 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SimpleCaptainAi”的定义
+23:27:02,303 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷王城\SimpleCaptainAi.cs Line:8 Col:15
+23:27:02,303 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,304 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“TerrorCaptainAi”的定义
+23:27:02,304 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷王城\TerrorCaptainAi.cs Line:8 Col:18
+23:27:02,304 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,304 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“TerrorKingFirst”的定义
+23:27:02,304 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷王城\TerrorKingFirst.cs Line:8 Col:18
+23:27:02,304 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,304 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“TerrorKingLast”的定义
+23:27:02,304 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷王城\TerrorKingLast.cs Line:13 Col:18
+23:27:02,304 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,304 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“TerrorKingSecond”的定义
+23:27:02,304 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷王城\TerrorKingSecond.cs Line:11 Col:18
+23:27:02,304 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,304 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“TerrorKingZhen”的定义
+23:27:02,304 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷王城\TerrorKingZhen.cs Line:13 Col:18
+23:27:02,305 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,305 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixHardFourBoss”的定义
+23:27:02,305 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixHardFourBoss.cs Line:7 Col:15
+23:27:02,305 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,305 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixHardSecondBoss”的定义
+23:27:02,305 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixHardSecondBoss.cs Line:8 Col:15
+23:27:02,305 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,305 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixHardSecondNpc”的定义
+23:27:02,305 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixHardSecondNpc.cs Line:8 Col:15
+23:27:02,305 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,305 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixHardThirdBadNpcAi”的定义
+23:27:02,305 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixHardThirdBadNpcAi.cs Line:7 Col:15
+23:27:02,305 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,305 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixHardThirdBoss”的定义
+23:27:02,305 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixHardThirdBoss.cs Line:7 Col:15
+23:27:02,306 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,306 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixHardThirdNpc”的定义
+23:27:02,306 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixHardThirdNpc.cs Line:8 Col:15
+23:27:02,306 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,306 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixNormalFourBoss”的定义
+23:27:02,306 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixNormalFourBoss.cs Line:7 Col:15
+23:27:02,306 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,306 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixNormalSecondBoss”的定义
+23:27:02,306 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixNormalSecondBoss.cs Line:8 Col:15
+23:27:02,306 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,306 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixNormalSecondNpc”的定义
+23:27:02,306 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixNormalSecondNpc.cs Line:8 Col:15
+23:27:02,306 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,306 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixNormalThirdBadNpcAi”的定义
+23:27:02,306 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixNormalThirdBadNpcAi.cs Line:7 Col:15
+23:27:02,306 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixNormalThirdBoss”的定义
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixNormalThirdBoss.cs Line:7 Col:15
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixNormalThirdNpc”的定义
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixNormalThirdNpc.cs Line:8 Col:15
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixTerrorFourBoss”的定义
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixTerrorFourBoss.cs Line:7 Col:15
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixTerrorSecondBoss”的定义
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixTerrorSecondBoss.cs Line:8 Col:15
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixTerrorSecondNpc”的定义
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixTerrorSecondNpc.cs Line:8 Col:15
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixTerrorThirdBadNpcAi”的定义
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixTerrorThirdBadNpcAi.cs Line:7 Col:15
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixTerrorThirdBoss”的定义
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixTerrorThirdBoss.cs Line:7 Col:15
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,307 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.NPC”已经包含了“SixTerrorThirdNpc”的定义
+23:27:02,311 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷运动会\SixTerrorThirdNpc.cs Line:8 Col:15
+23:27:02,311 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,311 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 应为 { 或 ;
+23:27:02,311 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\黑暗堡垒\FourHardBlowArmsNpc.cs Line:31 Col:17
+23:27:02,311 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:27:02,311 - [M23:29:20,744 - [MAIN] - INFO  - Bussiness.GameProperties - Refreshing game properties!
+23:29:20,982 - [MAIN] - INFO  - Game.Server.GameServer - Recompile Scripts: True
+23:29:20,983 - [MAIN] - INFO  - Game.Server.GameServer - Server rules: true
+23:29:21,060 - [MAIN] - INFO  - Game.Server.GameServer - Registering global event handlers: true
+23:29:21,060 - [MAIN] - INFO  - Game.Server.GameServer - Script components: True
+23:29:21,060 - [MAIN] - INFO  - Game.Server.GameServer - Edition:36000: True
+23:29:21,062 - [MAIN] - INFO  - Game.Server.GameServer - InitSocket Port:9200: True
+23:29:21,077 - [MAIN] - INFO  - Game.Server.GameServer - AllocatePacketBuffers(): True
+23:29:21,157 - [MAIN] - INFO  - Game.Server.GameServer - LogMgr Init: True
+23:29:21,297 - [MAIN] - INFO  - Game.Server.GameServer - WorldMgr Init: True
+23:29:21,300 - [MAIN] - INFO  - Game.Server.GameServer - ServerEventMgr Init: True
+23:29:21,307 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file2013 is not exist!
+23:29:21,307 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file2012 is not exist!
+23:29:21,307 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file2010 is not exist!
+23:29:21,307 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file2001 is not exist!
+23:29:21,307 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1311 is not exist!
+23:29:21,308 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1303 is not exist!
+23:29:21,308 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1250 is not exist!
+23:29:21,308 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1244 is not exist!
+23:29:21,308 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1243 is not exist!
+23:29:21,317 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1220 is not exist!
+23:29:21,317 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1219 is not exist!
+23:29:21,317 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1218 is not exist!
+23:29:21,317 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1217 is not exist!
+23:29:21,317 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1216 is not exist!
+23:29:21,317 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1215 is not exist!
+23:29:21,317 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1214 is not exist!
+23:29:21,317 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1213 is not exist!
+23:29:21,317 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1211 is not exist!
+23:29:21,317 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1210 is not exist!
+23:29:21,317 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1209 is not exist!
+23:29:21,317 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1208 is not exist!
+23:29:21,317 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1207 is not exist!
+23:29:21,317 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1205 is not exist!
+23:29:21,318 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1204 is not exist!
+23:29:21,318 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1202 is not exist!
+23:29:21,318 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1201 is not exist!
+23:29:21,318 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1198 is not exist!
+23:29:21,318 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1197 is not exist!
+23:29:21,318 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1196 is not exist!
+23:29:21,318 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1195 is not exist!
+23:29:21,318 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1194 is not exist!
+23:29:21,318 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1193 is not exist!
+23:29:21,318 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1192 is not exist!
+23:29:21,320 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1191 is not exist!
+23:29:21,320 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1190 is not exist!
+23:29:21,320 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1189 is not exist!
+23:29:21,320 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1188 is not exist!
+23:29:21,320 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1187 is not exist!
+23:29:21,320 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1186 is not exist!
+23:29:21,320 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1185 is not exist!
+23:29:21,320 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1184 is not exist!
+23:29:21,320 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1180 is not exist!
+23:29:21,320 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1179 is not exist!
+23:29:21,320 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1178 is not exist!
+23:29:21,321 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1177 is not exist!
+23:29:21,321 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1176 is not exist!
+23:29:21,321 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1175 is not exist!
+23:29:21,321 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1174 is not exist!
+23:29:21,321 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1173 is not exist!
+23:29:21,321 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1172 is not exist!
+23:29:21,321 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1171 is not exist!
+23:29:21,321 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1170 is not exist!
+23:29:21,321 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1169 is not exist!
+23:29:21,321 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1168 is not exist!
+23:29:21,321 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1167 is not exist!
+23:29:21,322 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1166 is not exist!
+23:29:21,322 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1165 is not exist!
+23:29:21,322 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1164 is not exist!
+23:29:21,322 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1163 is not exist!
+23:29:21,322 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1162 is not exist!
+23:29:21,322 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1161 is not exist!
+23:29:21,322 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1160 is not exist!
+23:29:21,322 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1159 is not exist!
+23:29:21,322 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1158 is not exist!
+23:29:21,322 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1157 is not exist!
+23:29:21,322 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1156 is not exist!
+23:29:21,323 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1154 is not exist!
+23:29:21,323 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1153 is not exist!
+23:29:21,323 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1152 is not exist!
+23:29:21,323 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1151 is not exist!
+23:29:21,323 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1150 is not exist!
+23:29:21,323 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1149 is not exist!
+23:29:21,323 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1148 is not exist!
+23:29:21,323 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1147 is not exist!
+23:29:21,323 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1146 is not exist!
+23:29:21,324 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1145 is not exist!
+23:29:21,324 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1144 is not exist!
+23:29:21,324 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1143 is not exist!
+23:29:21,324 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1142 is not exist!
+23:29:21,324 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1141 is not exist!
+23:29:21,324 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1138 is not exist!
+23:29:21,324 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1137 is not exist!
+23:29:21,324 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1136 is not exist!
+23:29:21,324 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1135 is not exist!
+23:29:21,324 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1134 is not exist!
+23:29:21,324 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1133 is not exist!
+23:29:21,325 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1132 is not exist!
+23:29:21,325 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1131 is not exist!
+23:29:21,325 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1130 is not exist!
+23:29:21,325 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1129 is not exist!
+23:29:21,325 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1128 is not exist!
+23:29:21,325 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1126 is not exist!
+23:29:21,325 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1125 is not exist!
+23:29:21,325 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1124 is not exist!
+23:29:21,325 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1123 is not exist!
+23:29:21,325 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1122 is not exist!
+23:29:21,325 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1121 is not exist!
+23:29:21,325 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1120 is not exist!
+23:29:21,326 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1119 is not exist!
+23:29:21,327 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1118 is not exist!
+23:29:21,327 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1114 is not exist!
+23:29:21,327 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1113 is not exist!
+23:29:21,327 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1112 is not exist!
+23:29:21,327 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1111 is not exist!
+23:29:21,328 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1110 is not exist!
+23:29:21,328 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1109 is not exist!
+23:29:21,328 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1108 is not exist!
+23:29:21,328 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1107 is not exist!
+23:29:21,328 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1106 is not exist!
+23:29:21,328 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1105 is not exist!
+23:29:21,328 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1104 is not exist!
+23:29:21,328 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1103 is not exist!
+23:29:21,328 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1102 is not exist!
+23:29:21,328 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1101 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1100 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1099 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1098 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1097 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1096 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1095 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1094 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1093 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1092 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1091 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1090 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1089 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1088 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1087 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1086 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1085 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1084 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1083 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1082 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1078 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1076 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1075 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1074 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1073 is not exist!
+23:29:21,329 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1072 is not exist!
+23:29:21,331 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1071 is not exist!
+23:29:21,331 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1068 is not exist!
+23:29:21,331 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1067 is not exist!
+23:29:21,331 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1066 is not exist!
+23:29:21,331 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1065 is not exist!
+23:29:21,331 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1064 is not exist!
+23:29:21,331 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1063 is not exist!
+23:29:21,331 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1062 is not exist!
+23:29:21,331 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1061 is not exist!
+23:29:21,331 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1060 is not exist!
+23:29:21,332 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1059 is not exist!
+23:29:21,332 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1058 is not exist!
+23:29:21,332 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1057 is not exist!
+23:29:21,332 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1056 is not exist!
+23:29:21,332 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1055 is not exist!
+23:29:21,332 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1054 is not exist!
+23:29:21,332 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1053 is not exist!
+23:29:21,332 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1052 is not exist!
+23:29:21,332 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1051 is not exist!
+23:29:21,333 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1050 is not exist!
+23:29:21,333 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1049 is not exist!
+23:29:21,333 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1048 is not exist!
+23:29:21,333 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1047 is not exist!
+23:29:21,333 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1046 is not exist!
+23:29:21,333 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1045 is not exist!
+23:29:21,333 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1044 is not exist!
+23:29:21,333 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1043 is not exist!
+23:29:21,333 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1042 is not exist!
+23:29:21,334 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1041 is not exist!
+23:29:21,334 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1040 is not exist!
+23:29:21,334 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1039 is not exist!
+23:29:21,334 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1038 is not exist!
+23:29:21,334 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1037 is not exist!
+23:29:21,334 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1036 is not exist!
+23:29:21,334 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1035 is not exist!
+23:29:21,334 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1034 is not exist!
+23:29:21,334 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1033 is not exist!
+23:29:21,334 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1032 is not exist!
+23:29:21,334 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1031 is not exist!
+23:29:21,335 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1030 is not exist!
+23:29:21,335 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1029 is not exist!
+23:29:21,335 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1028 is not exist!
+23:29:21,335 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1027 is not exist!
+23:29:21,335 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1026 is not exist!
+23:29:21,335 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1025 is not exist!
+23:29:21,335 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1024 is not exist!
+23:29:21,335 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1023 is not exist!
+23:29:21,335 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1021 is not exist!
+23:29:21,335 - [MAIN] - ERROR - Game.Logic.MapMgr - Map's file1020 is not exist!
+23:29:21,335 - [MAIN] - ERROR - Game.Logic.MapMgr - 23:31:26,637 - [MAIN] - INFO  - Bussiness.GameProperties - Refreshing game properties!
+23:31:26,897 - [MAIN] - INFO  - Game.Server.GameServer - Recompile Scripts: True
+23:31:26,898 - [MAIN] - INFO  - Game.Server.GameServer - Server rules: true
+23:31:26,988 - [MAIN] - INFO  - Game.Server.GameServer - Registering global event handlers: true
+23:31:26,989 - [MAIN] - INFO  - Game.Server.GameServer - Script components: True
+23:31:26,989 - [MAIN] - INFO  - Game.Server.GameServer - Edition:36000: True
+23:31:26,990 - [MAIN] - INFO  - Game.Server.GameServer - InitSocket Port:9200: True
+23:31:27,006 - [MAIN] - INFO  - Game.Server.GameServer - AllocatePacketBuffers(): True
+23:31:27,086 - [MAIN] - INFO  - Game.Server.GameServer - LogMgr Init: True
+23:31:27,231 - [MAIN] - INFO  - Game.Server.GameServer - WorldMgr Init: True
+23:31:27,234 - [MAIN] - INFO  - Game.Server.GameServer - ServerEventMgr Init: True
+23:31:32,318 - [MAIN] - INFO  - Game.Server.GameServer - MapMgr Init: True
+23:31:32,459 - [MAIN] - ERROR - Bussiness.BaseBussiness - Init
+System.MissingMethodException: 找不到方法:“Void SqlDataProvider.Data.ItemTemplateInfo.set_SuitId(Int32)”。
+   在 Bussiness.ProduceBussiness.InitItemTemplateInfo(SqlDataReader reader)
+   在 Bussiness.ProduceBussiness.GetAllGoods() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Bussiness\ProduceBussiness.cs:行号 24
+23:31:32,481 - [MAIN] - INFO  - Game.Server.GameServer - ItemMgr Init: True
+23:31:32,501 - [MAIN] - INFO  - Game.Server.GameServer - ItemBox Init: True
+23:31:32,516 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+23:31:32,628 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+23:31:32,628 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+23:31:32,628 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+23:31:32,637 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+23:31:32,637 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+23:31:32,637 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+23:31:32,691 - [MAIN] - INFO  - Game.Server.GameServer - BallMgr Init: True
+23:31:32,697 - [MAIN] - INFO  - Game.Server.GameServer - BallConfigMgr Init: True
+23:31:32,707 - [MAIN] - INFO  - Game.Server.GameServer - FusionMgr Init: True
+23:31:32,749 - [MAIN] - INFO  - Game.Server.GameServer - AwardMgr Init: True
+23:31:32,758 - [MAIN] - INFO  - Game.Server.GameServer - NPCInfoMgr Init: True
+23:31:32,761 - [MAIN] - INFO  - Game.Server.GameServer - MissionInfoMgr Init: True
+23:31:32,770 - [MAIN] - INFO  - Game.Server.GameServer - PveInfoMgr Init: True
+23:31:32,784 - [MAIN] - INFO  - Game.Server.GameServer - Drop Init: True
+23:31:32,789 - [MAIN] - INFO  - Game.Server.GameServer - FightRateMgr Init: True
+23:31:32,797 - [MAIN] - INFO  - Game.Server.GameServer - Init ConsortiaLevelMgr: True
+23:31:32,802 - [MAIN] - INFO  - Game.Server.GameServer - StrengthenMgr Init: True
+23:31:32,927 - [MAIN] - ERROR - Bussiness.BaseBussiness - Init
+System.MissingMethodException: 找不到方法:“Void SqlDataProvider.Data.ItemTemplateInfo.set_SuitId(Int32)”。
+   在 Bussiness.ProduceBussiness.InitItemTemplateInfo(SqlDataReader reader)
+   在 Bussiness.ProduceBussiness.GetSingleCategory(Int32 CategoryID) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Bussiness\ProduceBussiness.cs:行号 91
+23:31:32,928 - [MAIN] - INFO  - Game.Server.GameServer - PropItemMgr Init: True
+23:31:32,997 - [MAIN] - INFO  - Game.Server.GameServer - ShopMgr Init: True
+23:31:33,025 - [MAIN] - INFO  - Game.Server.GameServer - QuestMgr Init: True
+23:31:33,026 - [MAIN] - INFO  - Game.Server.GameServer - RoomMgr.Setup: True
+23:31:33,026 - [MAIN] - INFO  - Game.Server.GameServer - GameMgr.Start(): True
+23:31:33,033 - [MAIN] - INFO  - Game.Server.GameServer - ConsortiaMgr Init: True
+23:31:33,035 - [MAIN] - INFO  - Game.Server.GameServer - LanguageMgr Init: True
+23:31:33,038 - [MAIN] - INFO  - Game.Server.GameServer - ExperienceRateMgr Init: Tru23:34:51,499 - [MAIN] - INFO  - Bussiness.GameProperties - Refreshing game properties!
+23:34:51,724 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:34:51,755 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 意外的字符“$”
+23:34:51,755 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷王城\SimpleCaptainAi.cs Line:89 Col:22
+23:34:51,756 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:34:51,756 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 应为 { 或 ;
+23:34:51,756 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\黑暗堡垒\FourHardBlowArmsNpc.cs Line:31 Col:17
+23:34:51,763 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:34:51,763 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 意外的字符“$”
+23:34:51,763 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\黑暗堡垒\FourHardCattleBoss.cs Line:401 Col:39
+23:34:51,763 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:34:51,763 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 应为 { 或 ;
+23:34:51,765 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\黑暗堡垒\FourNormalBlowArmsNpc.cs Line:31 Col:17
+23:34:51,765 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:34:51,765 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 意外的字符“$”
+23:34:51,765 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\黑暗堡垒\FourNormalCattleBoss.cs Line:401 Col:39
+23:34:51,765 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:34:51,765 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 应为 { 或 ;
+23:34:51,765 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\黑暗堡垒\FourTerrorBlowArmsNpc.cs Line:31 Col:8
+23:34:51,765 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:34:51,765 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Game”已经包含了“Game34”的定义
+23:34:51,765 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AIs\Game\Game44.cs Line:6 Col:18
+23:34:51,765 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:34:51,765 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“Mission1101”的定义
+23:34:51,765 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AIs\Mission\Mission1101.cs Line:8 Col:18
+23:34:51,765 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:34:51,765 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“Mission1102”的定义
+23:34:51,765 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AIs\Mission\Mission1102.cs Line:7 Col:18
+23:34:51,765 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:34:51,766 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“Mission1201”的定义
+23:34:51,766 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AIs\Mission\Mission1201.cs Line:8 Col:18
+23:34:51,766 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script co23:35:30,011 - [MAIN] - INFO  - Bussiness.GameProperties - Refreshing game properties!
+23:35:30,156 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:35:30,194 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 意外的字符“$”
+23:35:30,194 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\波谷王城\SimpleCaptainAi.cs Line:89 Col:22
+23:35:30,194 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:35:30,194 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 应为 { 或 ;
+23:35:30,194 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\黑暗堡垒\FourHardBlowArmsNpc.cs Line:31 Col:17
+23:35:30,202 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:35:30,202 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 意外的字符“$”
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\黑暗堡垒\FourHardCattleBoss.cs Line:401 Col:39
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 应为 { 或 ;
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\黑暗堡垒\FourNormalBlowArmsNpc.cs Line:31 Col:17
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 意外的字符“$”
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\黑暗堡垒\FourNormalCattleBoss.cs Line:401 Col:39
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 应为 { 或 ;
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AI\NPC\黑暗堡垒\FourTerrorBlowArmsNpc.cs Line:31 Col:8
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Game”已经包含了“Game34”的定义
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AIs\Game\Game44.cs Line:6 Col:18
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“Mission1101”的定义
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AIs\Mission\Mission1101.cs Line:8 Col:18
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:35:30,203 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“Mission1102”的定义
+23:35:30,204 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AIs\Mission\Mission1102.cs Line:7 Col:18
+23:35:30,204 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script compilation failed because: 
+23:35:30,204 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - 命名空间“GameServerScript.AI.Messions”已经包含了“Mission1201”的定义
+23:35:30,204 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr -    d:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\scripts\AIs\Mission\Mission1201.cs Line:8 Col:18
+23:35:30,204 - [MAIN] - ERROR - Game.Server.Managers.ScriptMgr - Script co23:37:51,992 - [MAIN] - INFO  - Bussiness.GameProperties - Refreshing game properties!
+23:37:52,025 - [MAIN] - INFO  - Game.Server.GameServer - Recompile Scripts: True
+23:37:52,026 - [MAIN] - INFO  - Game.Server.GameServer - Server rules: true
+23:37:52,105 - [MAIN] - INFO  - Game.Server.GameServer - Registering global event handlers: true
+23:37:52,106 - [MAIN] - INFO  - Game.Server.GameServer - Script components: True
+23:37:52,107 - [MAIN] - INFO  - Game.Server.GameServer - Edition:36000: True
+23:37:52,108 - [MAIN] - INFO  - Game.Server.GameServer - InitSocket Port:9200: True
+23:37:52,124 - [MAIN] - INFO  - Game.Server.GameServer - AllocatePacketBuffers(): True
+23:37:52,195 - [MAIN] - INFO  - Game.Server.GameServer - LogMgr Init: True
+23:37:52,329 - [MAIN] - INFO  - Game.Server.GameServer - WorldMgr Init: True
+23:37:52,332 - [MAIN] - INFO  - Game.Server.GameServer - ServerEventMgr Init: True
+23:37:52,438 - [MAIN] - INFO  - Game.Server.GameServer - MapMgr Init: True
+23:37:52,493 - [MAIN] - INFO  - Game.Server.GameServer - ItemMgr Init: True
+23:37:52,515 - [MAIN] - INFO  - Game.Server.GameServer - ItemBox Init: True
+23:37:52,526 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+23:37:52,646 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+23:37:52,647 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+23:37:52,647 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+23:37:52,647 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+23:37:52,647 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+23:37:52,647 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+23:37:52,700 - [MAIN] - INFO  - Game.Server.GameServer - BallMgr Init: True
+23:37:52,705 - [MAIN] - INFO  - Game.Server.GameServer - BallConfigMgr Init: True
+23:37:52,709 - [MAIN] - INFO  - Game.Server.GameServer - FusionMgr Init: True
+23:37:52,737 - [MAIN] - INFO  - Game.Server.GameServer - AwardMgr Init: True
+23:37:52,743 - [MAIN] - INFO  - Game.Server.GameServer - NPCInfoMgr Init: True
+23:37:52,746 - [MAIN] - INFO  - Game.Server.GameServer - MissionInfoMgr Init: True
+23:37:52,750 - [MAIN] - INFO  - Game.Server.GameServer - PveInfoMgr Init: True
+23:37:52,762 - [MAIN] - INFO  - Game.Server.GameServer - Drop Init: True
+23:37:52,764 - [MAIN] - INFO  - Game.Server.GameServer - FightRateMgr Init: True
+23:37:52,769 - [MAIN] - INFO  - Game.Server.GameServer - Init ConsortiaLevelMgr: True
+23:37:52,775 - [MAIN] - INFO  - Game.Server.GameServer - StrengthenMgr Init: True
+23:37:52,778 - [MAIN] - INFO  - Game.Server.GameServer - PropItemMgr Init: True
+23:37:52,836 - [MAIN] - INFO  - Game.Server.GameServer - ShopMgr Init: True
+23:37:52,856 - [MAIN] - INFO  - Game.Server.GameServer - QuestMgr Init: True
+23:37:52,857 - [MAIN] - INFO  - Game.Server.GameServer - RoomMgr.Setup: True
+23:37:52,857 - [MAIN] - INFO  - Game.Server.GameServer - GameMgr.Start(): True
+23:37:52,862 - [MAIN] - INFO  - Game.Server.GameServer - ConsortiaMgr Init: True
+23:37:52,895 - [MAIN] - INFO  - Game.Server.GameServer - LanguageMgr Init: True
+23:37:52,897 - [MAIN] - INFO  - Game.Server.GameServer - ExperienceRateMgr Init: True
+23:37:52,898 - [MAIN] - INFO  - Game.Server.GameServer - MacroDropMgr Init: True
+23:37:52,986 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Battle server 192.168.0.10:9208 loaded...
+23:37:52,986 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Total 1 battle server loaded.
+23:37:52,986 - [MAIN] - INFO  - Game.Server.GameServer - BattleMgr Setup: True
+23:37:52,988 - [MAIN] - INFO  - Game.Server.GameServer - Init Global Timers: True
+23:37:52,992 - [MAIN] - INFO  - Game.Server.GameServer - MarryRoomMgr Init: True
+23:37:53,002 - [MAIN] - INFO  - Game.Server.GameServer - AchievementMgr Init: True
+23:37:53,004 - [MAIN] - INFO  - Game.Server.GameServer - LevelMgr Init: True
+23:37:53,006 - [MAIN] - INFO  - Game.Server.GameServer - ExerciseMgr.Init: True
+23:37:53,009 - 23:38:56,024 - [MAIN] - INFO  - Bussiness.GameProperties - Refreshing game properties!
+23:38:56,077 - [MAIN] - INFO  - Game.Server.GameServer - Recompile Scripts: True
+23:38:56,077 - [MAIN] - INFO  - Game.Server.GameServer - Server rules: true
+23:38:56,159 - [MAIN] - INFO  - Game.Server.GameServer - Registering global event handlers: true
+23:38:56,159 - [MAIN] - INFO  - Game.Server.GameServer - Script components: True
+23:38:56,160 - [MAIN] - INFO  - Game.Server.GameServer - Edition:36000: True
+23:38:56,162 - [MAIN] - INFO  - Game.Server.GameServer - InitSocket Port:9200: True
+23:38:56,177 - [MAIN] - INFO  - Game.Server.GameServer - AllocatePacketBuffers(): True
+23:38:56,244 - [MAIN] - INFO  - Game.Server.GameServer - LogMgr Init: True
+23:38:56,498 - [MAIN] - INFO  - Game.Server.GameServer - WorldMgr Init: True
+23:38:56,502 - [MAIN] - INFO  - Game.Server.GameServer - ServerEventMgr Init: True
+23:38:56,615 - [MAIN] - INFO  - Game.Server.GameServer - MapMgr Init: True
+23:38:56,670 - [MAIN] - INFO  - Game.Server.GameServer - ItemMgr Init: True
+23:38:56,691 - [MAIN] - INFO  - Game.Server.GameServer - ItemBox Init: True
+23:38:56,701 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+23:38:56,818 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+23:38:56,818 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+23:38:56,818 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+23:38:56,820 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+23:38:56,820 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+23:38:56,820 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+23:38:56,875 - [MAIN] - INFO  - Game.Server.GameServer - BallMgr Init: True
+23:38:56,879 - [MAIN] - INFO  - Game.Server.GameServer - BallConfigMgr Init: True
+23:38:56,883 - [MAIN] - INFO  - Game.Server.GameServer - FusionMgr Init: True
+23:38:56,906 - [MAIN] - INFO  - Game.Server.GameServer - AwardMgr Init: True
+23:38:56,913 - [MAIN] - INFO  - Game.Server.GameServer - NPCInfoMgr Init: True
+23:38:56,916 - [MAIN] - INFO  - Game.Server.GameServer - MissionInfoMgr Init: True
+23:38:56,920 - [MAIN] - INFO  - Game.Server.GameServer - PveInfoMgr Init: True
+23:38:56,932 - [MAIN] - INFO  - Game.Server.GameServer - Drop Init: True
+23:38:56,934 - [MAIN] - INFO  - Game.Server.GameServer - FightRateMgr Init: True
+23:38:56,938 - [MAIN] - INFO  - Game.Server.GameServer - Init ConsortiaLevelMgr: True
+23:38:56,945 - [MAIN] - INFO  - Game.Server.GameServer - StrengthenMgr Init: True
+23:38:56,947 - [MAIN] - INFO  - Game.Server.GameServer - PropItemMgr Init: True
+23:38:57,007 - [MAIN] - INFO  - Game.Server.GameServer - ShopMgr Init: True
+23:38:57,029 - [MAIN] - INFO  - Game.Server.GameServer - QuestMgr Init: True
+23:38:57,030 - [MAIN] - INFO  - Game.Server.GameServer - RoomMgr.Setup: True
+23:38:57,030 - [MAIN] - INFO  - Game.Server.GameServer - GameMgr.Start(): True
+23:38:57,035 - [MAIN] - INFO  - Game.Server.GameServer - ConsortiaMgr Init: True
+23:38:57,064 - [MAIN] - INFO  - Game.Server.GameServer - LanguageMgr Init: True
+23:38:57,068 - [MAIN] - INFO  - Game.Server.GameServer - ExperienceRateMgr Init: True
+23:38:57,068 - [MAIN] - INFO  - Game.Server.GameServer - MacroDropMgr Init: True
+23:38:57,155 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Battle server 127.0.0.1:9208 loaded...
+23:38:57,157 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Total 1 battle server loaded.
+23:38:57,157 - [MAIN] - INFO  - Game.Server.GameServer - BattleMgr Setup: True
+23:38:57,158 - [MAIN] - INFO  - Game.Server.GameServer - Init Global Timers: True
+23:38:57,161 - [MAIN] - INFO  - Game.Server.GameServer - MarryRoomMgr Init: True
+23:38:57,171 - [MAIN] - INFO  - Game.Server.GameServer - AchievementMgr Init: True
+23:38:57,173 - [MAIN] - INFO  - Game.Server.GameServer - LevelMgr Init: True
+23:38:57,175 - [MAIN] - INFO  - Game.Server.GameServer - ExerciseMgr.Init: True
+23:38:57,178 - [MA23:40:48,726 - [MAIN] - INFO  - Bussiness.GameProperties - Refreshing game properties!
+23:40:48,754 - [MAIN] - INFO  - Game.Server.GameServer - Recompile Scripts: True
+23:40:48,754 - [MAIN] - INFO  - Game.Server.GameServer - Server rules: true
+23:40:48,834 - [MAIN] - INFO  - Game.Server.GameServer - Registering global event handlers: true
+23:40:48,834 - [MAIN] - INFO  - Game.Server.GameServer - Script components: True
+23:40:48,834 - [MAIN] - INFO  - Game.Server.GameServer - Edition:36000: True
+23:40:48,837 - [MAIN] - INFO  - Game.Server.GameServer - InitSocket Port:9200: True
+23:40:48,853 - [MAIN] - INFO  - Game.Server.GameServer - AllocatePacketBuffers(): True
+23:40:48,933 - [MAIN] - INFO  - Game.Server.GameServer - LogMgr Init: True
+23:40:49,055 - [MAIN] - INFO  - Game.Server.GameServer - WorldMgr Init: True
+23:40:49,057 - [MAIN] - INFO  - Game.Server.GameServer - ServerEventMgr Init: True
+23:40:49,172 - [MAIN] - INFO  - Game.Server.GameServer - MapMgr Init: True
+23:40:49,220 - [MAIN] - INFO  - Game.Server.GameServer - ItemMgr Init: True
+23:40:49,241 - [MAIN] - INFO  - Game.Server.GameServer - ItemBox Init: True
+23:40:49,249 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+23:40:49,371 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+23:40:49,371 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+23:40:49,372 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+23:40:49,372 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+23:40:49,372 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+23:40:49,372 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+23:40:49,426 - [MAIN] - INFO  - Game.Server.GameServer - BallMgr Init: True
+23:40:49,427 - [MAIN] - INFO  - Game.Server.GameServer - BallConfigMgr Init: True
+23:40:49,430 - [MAIN] - INFO  - Game.Server.GameServer - FusionMgr Init: True
+23:40:49,454 - [MAIN] - INFO  - Game.Server.GameServer - AwardMgr Init: True
+23:40:49,458 - [MAIN] - INFO  - Game.Server.GameServer - NPCInfoMgr Init: True
+23:40:49,461 - [MAIN] - INFO  - Game.Server.GameServer - MissionInfoMgr Init: True
+23:40:49,465 - [MAIN] - INFO  - Game.Server.GameServer - PveInfoMgr Init: True
+23:40:49,475 - [MAIN] - INFO  - Game.Server.GameServer - Drop Init: True
+23:40:49,478 - [MAIN] - INFO  - Game.Server.GameServer - FightRateMgr Init: True
+23:40:49,480 - [MAIN] - INFO  - Game.Server.GameServer - Init ConsortiaLevelMgr: True
+23:40:49,486 - [MAIN] - INFO  - Game.Server.GameServer - StrengthenMgr Init: True
+23:40:49,488 - [MAIN] - INFO  - Game.Server.GameServer - PropItemMgr Init: True
+23:40:49,547 - [MAIN] - INFO  - Game.Server.GameServer - ShopMgr Init: True
+23:40:49,570 - [MAIN] - INFO  - Game.Server.GameServer - QuestMgr Init: True
+23:40:49,571 - [MAIN] - INFO  - Game.Server.GameServer - RoomMgr.Setup: True
+23:40:49,571 - [MAIN] - INFO  - Game.Server.GameServer - GameMgr.Start(): True
+23:40:49,577 - [MAIN] - INFO  - Game.Server.GameServer - ConsortiaMgr Init: True
+23:40:49,612 - [MAIN] - INFO  - Game.Server.GameServer - LanguageMgr Init: True
+23:40:49,616 - [MAIN] - INFO  - Game.Server.GameServer - ExperienceRateMgr Init: True
+23:40:49,616 - [MAIN] - INFO  - Game.Server.GameServer - MacroDropMgr Init: True
+23:40:49,702 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Battle server 127.0.0.1:9208 loaded...
+23:40:49,702 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Total 1 battle server loaded.
+23:40:49,702 - [MAIN] - INFO  - Game.Server.GameServer - BattleMgr Setup: True
+23:40:49,703 - [MAIN] - INFO  - Game.Server.GameServer - Init Global Timers: True
+23:40:49,706 - [MAIN] - INFO  - Game.Server.GameServer - MarryRoomMgr Init: True
+23:40:49,716 - [MAIN] - INFO  - Game.Server.GameServer - AchievementMgr Init: True
+23:40:49,717 - [MAIN] - INFO  - Game.Server.GameServer - LevelMgr Init: True
+23:40:49,719 - [MAIN] - INFO  - Game.Server.GameServer - ExerciseMgr.Init: True
+23:40:49,720 - [MA23:41:34,087 - [MAIN] - INFO  - Bussiness.GameProperties - Refreshing game properties!
+23:41:34,117 - [MAIN] - INFO  - Game.Server.GameServer - Recompile Scripts: True
+23:41:34,118 - [MAIN] - INFO  - Game.Server.GameServer - Server rules: true
+23:41:34,204 - [MAIN] - INFO  - Game.Server.GameServer - Registering global event handlers: true
+23:41:34,204 - [MAIN] - INFO  - Game.Server.GameServer - Script components: True
+23:41:34,204 - [MAIN] - INFO  - Game.Server.GameServer - Edition:36000: True
+23:41:34,206 - [MAIN] - INFO  - Game.Server.GameServer - InitSocket Port:9200: True
+23:41:34,220 - [MAIN] - INFO  - Game.Server.GameServer - AllocatePacketBuffers(): True
+23:41:34,298 - [MAIN] - INFO  - Game.Server.GameServer - LogMgr Init: True
+23:41:34,414 - [MAIN] - INFO  - Game.Server.GameServer - WorldMgr Init: True
+23:41:34,416 - [MAIN] - INFO  - Game.Server.GameServer - ServerEventMgr Init: True
+23:41:34,530 - [MAIN] - INFO  - Game.Server.GameServer - MapMgr Init: True
+23:41:34,583 - [MAIN] - INFO  - Game.Server.GameServer - ItemMgr Init: True
+23:41:34,604 - [MAIN] - INFO  - Game.Server.GameServer - ItemBox Init: True
+23:41:34,614 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+23:41:34,730 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+23:41:34,730 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+23:41:34,730 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+23:41:34,730 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+23:41:34,730 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+23:41:34,730 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+23:41:34,787 - [MAIN] - INFO  - Game.Server.GameServer - BallMgr Init: True
+23:41:34,791 - [MAIN] - INFO  - Game.Server.GameServer - BallConfigMgr Init: True
+23:41:34,795 - [MAIN] - INFO  - Game.Server.GameServer - FusionMgr Init: True
+23:41:34,822 - [MAIN] - INFO  - Game.Server.GameServer - AwardMgr Init: True
+23:41:34,829 - [MAIN] - INFO  - Game.Server.GameServer - NPCInfoMgr Init: True
+23:41:34,833 - [MAIN] - INFO  - Game.Server.GameServer - MissionInfoMgr Init: True
+23:41:34,837 - [MAIN] - INFO  - Game.Server.GameServer - PveInfoMgr Init: True
+23:41:34,848 - [MAIN] - INFO  - Game.Server.GameServer - Drop Init: True
+23:41:34,850 - [MAIN] - INFO  - Game.Server.GameServer - FightRateMgr Init: True
+23:41:34,854 - [MAIN] - INFO  - Game.Server.GameServer - Init ConsortiaLevelMgr: True
+23:41:34,861 - [MAIN] - INFO  - Game.Server.GameServer - StrengthenMgr Init: True
+23:41:34,864 - [MAIN] - INFO  - Game.Server.GameServer - PropItemMgr Init: True
+23:41:34,923 - [MAIN] - INFO  - Game.Server.GameServer - ShopMgr Init: True
+23:41:34,946 - [MAIN] - INFO  - Game.Server.GameServer - QuestMgr Init: True
+23:41:34,947 - [MAIN] - INFO  - Game.Server.GameServer - RoomMgr.Setup: True
+23:41:34,947 - [MAIN] - INFO  - Game.Server.GameServer - GameMgr.Start(): True
+23:41:34,952 - [MAIN] - INFO  - Game.Server.GameServer - ConsortiaMgr Init: True
+23:41:34,983 - [MAIN] - INFO  - Game.Server.GameServer - LanguageMgr Init: True
+23:41:34,985 - [MAIN] - INFO  - Game.Server.GameServer - ExperienceRateMgr Init: True
+23:41:34,985 - [MAIN] - INFO  - Game.Server.GameServer - MacroDropMgr Init: True
+23:41:35,072 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Battle server 127.0.0.1:9200 loaded...
+23:41:35,072 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Total 1 battle server loaded.
+23:41:35,072 - [MAIN] - INFO  - Game.Server.GameServer - BattleMgr Setup: True
+23:41:35,073 - [MAIN] - INFO  - Game.Server.GameServer - Init Global Timers: True
+23:41:35,077 - [MAIN] - INFO  - Game.Server.GameServer - MarryRoomMgr Init: True
+23:41:35,085 - [MAIN] - INFO  - Game.Server.GameServer - AchievementMgr Init: True
+23:41:35,087 - [MAIN] - INFO  - Game.Server.GameServer - LevelMgr Init: True
+23:41:35,088 - [MAIN] - INFO  - Game.Server.GameServer - ExerciseMgr.Init: True
+23:41:35,090 - [MA23:41:57,982 - [MAIN] - INFO  - Bussiness.GameProperties - Refreshing game properties!
+23:41:58,019 - [MAIN] - INFO  - Game.Server.GameServer - Recompile Scripts: True
+23:41:58,019 - [MAIN] - INFO  - Game.Server.GameServer - Server rules: true
+23:41:58,097 - [MAIN] - INFO  - Game.Server.GameServer - Registering global event handlers: true
+23:41:58,097 - [MAIN] - INFO  - Game.Server.GameServer - Script components: True
+23:41:58,097 - [MAIN] - INFO  - Game.Server.GameServer - Edition:36000: True
+23:41:58,100 - [MAIN] - INFO  - Game.Server.GameServer - InitSocket Port:9200: True
+23:41:58,113 - [MAIN] - INFO  - Game.Server.GameServer - AllocatePacketBuffers(): True
+23:41:58,194 - [MAIN] - INFO  - Game.Server.GameServer - LogMgr Init: True
+23:41:58,280 - [MAIN] - INFO  - Game.Server.GameServer - WorldMgr Init: True
+23:41:58,281 - [MAIN] - INFO  - Game.Server.GameServer - ServerEventMgr Init: True
+23:41:58,421 - [MAIN] - INFO  - Game.Server.GameServer - MapMgr Init: True
+23:41:58,475 - [MAIN] - INFO  - Game.Server.GameServer - ItemMgr Init: True
+23:41:58,496 - [MAIN] - INFO  - Game.Server.GameServer - ItemBox Init: True
+23:41:58,509 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+23:41:58,629 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+23:41:58,630 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+23:41:58,630 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+23:41:58,630 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+23:41:58,630 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+23:41:58,630 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+23:41:58,684 - [MAIN] - INFO  - Game.Server.GameServer - BallMgr Init: True
+23:41:58,686 - [MAIN] - INFO  - Game.Server.GameServer - BallConfigMgr Init: True
+23:41:58,687 - [MAIN] - INFO  - Game.Server.GameServer - FusionMgr Init: True
+23:41:58,698 - [MAIN] - INFO  - Game.Server.GameServer - AwardMgr Init: True
+23:41:58,702 - [MAIN] - INFO  - Game.Server.GameServer - NPCInfoMgr Init: True
+23:41:58,704 - [MAIN] - INFO  - Game.Server.GameServer - MissionInfoMgr Init: True
+23:41:58,706 - [MAIN] - INFO  - Game.Server.GameServer - PveInfoMgr Init: True
+23:41:58,716 - [MAIN] - INFO  - Game.Server.GameServer - Drop Init: True
+23:41:58,718 - [MAIN] - INFO  - Game.Server.GameServer - FightRateMgr Init: True
+23:41:58,724 - [MAIN] - INFO  - Game.Server.GameServer - Init ConsortiaLevelMgr: True
+23:41:58,731 - [MAIN] - INFO  - Game.Server.GameServer - StrengthenMgr Init: True
+23:41:58,732 - [MAIN] - INFO  - Game.Server.GameServer - PropItemMgr Init: True
+23:41:58,798 - [MAIN] - INFO  - Game.Server.GameServer - ShopMgr Init: True
+23:41:58,814 - [MAIN] - INFO  - Game.Server.GameServer - QuestMgr Init: True
+23:41:58,815 - [MAIN] - INFO  - Game.Server.GameServer - RoomMgr.Setup: True
+23:41:58,816 - [MAIN] - INFO  - Game.Server.GameServer - GameMgr.Start(): True
+23:41:58,818 - [MAIN] - INFO  - Game.Server.GameServer - ConsortiaMgr Init: True
+23:41:58,862 - [MAIN] - INFO  - Game.Server.GameServer - LanguageMgr Init: True
+23:41:58,865 - [MAIN] - INFO  - Game.Server.GameServer - ExperienceRateMgr Init: True
+23:41:58,865 - [MAIN] - INFO  - Game.Server.GameServer - MacroDropMgr Init: True
+23:41:58,952 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Battle server 127.0.0.1:8002 loaded...
+23:41:58,952 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Total 1 battle server loaded.
+23:41:58,952 - [MAIN] - INFO  - Game.Server.GameServer - BattleMgr Setup: True
+23:41:58,953 - [MAIN] - INFO  - Game.Server.GameServer - Init Global Timers: True
+23:41:58,955 - [MAIN] - INFO  - Game.Server.GameServer - MarryRoomMgr Init: True
+23:41:58,960 - [MAIN] - INFO  - Game.Server.GameServer - AchievementMgr Init: True
+23:41:58,962 - [MAIN] - INFO  - Game.Server.GameServer - LevelMgr Init: True
+23:41:58,963 - [MAIN] - INFO  - Game.Server.GameServer - ExerciseMgr.Init: True
+23:41:58,968 - [MAIN] - INFO  - Game.Server.GameServer - GoldEquipMgr.Init: True
+23:41:58,971 - [MAIN] - INFO  - Game.Server.GameServer - UserBoxMgr Init: True
+23:41:58,971 - [MAIN] - INFO  - Game.Server.GameServer - AcademyMgr Setup: True
+23:41:58,975 - [MAIN] - INFO  - Game.Server.GameServer - RankMgr Init: True
+23:41:59,017 - [MAIN] - INFO  - Game.Server.Managers.TaskMgr - LittleGame timer initialized!
+23:41:59,018 - [MAIN] - INFO  - Game.Server.GameServer - TaskMgr Init: True
+23:41:59,018 - [33] - WARN  - Game.Server.LittleGame.LittleGameWorldMgr - LittleGame Closed
+23:41:59,025 - [MAIN] - INFO  - Game.Server.GameServer - CardMgr Init: True
+23:41:59,026 - [MAIN] - INFO  - Game.Server.GameServer - QQTipsMgr Init: True
+23:41:59,028 - [MAIN] - INFO  - Game.Server.GameServer - ConsortiaTaskMgr Init: True
+23:41:59,101 - [MAIN] - INFO  - Game.Server.GameServer - WindMgr Init: True
+23:41:59,122 - [MAIN] - INFO  - Game.Server.GameServer - PetMgr Init: True
+23:41:59,124 - [MAIN] - INFO  - Game.Base.BaseConnector - Connected to 127.0.0.1:8002
+23:41:59,134 - [MAIN] - INFO  - Game.Server.GameServer - RingStationMgr Init: True
+23:41:59,136 - [MAIN] - INFO  - Game.Server.GameServer - CardBuffMgr Init: True
+23:41:59,144 - [MAIN] - INFO  - Game.Server.GameServer - SpaRoomMgr Init: True
+23:41:59,660 - [MAIN] - INFO  - Game.Server.GameServer - RobotManager Init: True
+23:41:59,671 - [MAIN] - INFO  - Game.Server.GameServer - EliteGameMgr Init: True
+23:41:59,695 - [MAIN] - INFO  - Game.Server.GameServer - NewTitleMgr Init: True
+23:41:59,698 - [MAIN] - INFO  - Game.Server.GameServer - TotemMgr Init: True
+23:41:59,699 - [MAIN] - INFO  - Game.Server.GameServer - TotemHonorMgr Init: True
+23:41:59,932 - [MAIN] - INFO  - Game.Server.GameServer - GmActivityMgr Init: True
+23:41:59,936 - [MAIN] - INFO  - Game.Server.GameServer - TemplateDataMgr Init: True
+23:41:59,939 - [MAIN] - INFO  - Game.Server.GameServer - EmblemMgr Init: True
+23:41:59,943 - [MAIN] - INFO  - Game.Server.GameServer - ActiveMgr Init: True
+23:41:59,946 - [MAIN] - INFO  - Game.Server.GameServer - EventRewardMgr Init: True
+23:41:59,950 - [MAIN] - INFO  - Game.Server.GameServer - AvatarColectionMgr Init: True
+23:41:59,955 - [MAIN] - INFO  - Game.Server.GameServer - GypsyShopMgr Init: True
+23:41:59,959 - [MAIN] - INFO  - Game.Server.GameServer - EveryDaySignInMgr Init: True
+23:41:59,987 - [MAIN] - INFO  - Game.Server.GameServer - MarkMgr Init: True
+23:41:59,990 - [MAIN] - INFO  - Game.Server.GameServer - NewActivityMgr Init: True
+23:41:59,995 - [MAIN] - INFO  - Game.Server.GameServer - BoguTurnMgr Init: True
+23:42:00,000 - [MAIN] - INFO  - Game.Base.Packets.PacketProcessor - PacketProcessor: Loaded 171 handlers from GameServer Assembly!
+23:42:00,003 - [MAIN] - INFO  - Game.Base.CommandMgr - Loaded 7 commands!
+23:42:00,006 - [MAIN] - INFO  - Game.Logic.Spells.SpellMgr - SpellMgr: Loaded 24 spell handlers from GameServer Assembly!
+23:42:00,006 - [MAIN] - INFO  - Game.Base.BaseConnector - Connected to 127.0.0.1:8001
+23:42:00,006 - [MAIN] - INFO  - Game.Server.GameServer - Login To CenterServer: True
+23:42:00,107 - [MAIN] - INFO  - Game.Base.BaseConnector - Connected to 127.0.0.1:8002
+23:42:00,113 - [29] - WARN  - Game.Server.Rooms.RoomMgr - RoomMgr action spent too much times:Game.Server.Rooms.RobotRoomAction,67ms!
+23:42:00,117 - [29] - WARN  - Game.Server.Rooms.RoomMgr - Room Mgr is spent too much times: 106 ms,count:1
+23:42:00,130 - [MAIN] - INFO  - Game.Server.GameServer - base.Start(): True
+23:42:00,144 - [MAIN] - INFO  - Game.Server.GameServer - GameServer is now open for connections!
+23:42:58,185 - [41] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:49345
+23:42:58,190 - [38] - INFO  - Game.Base.BaseClient - Disconnecting client (127.0.0.1:49345), received bytes=0
+23:42:58,212 - [38] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:49346
+23:42:58,986 - [32] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:42:59,330 - [32] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:42:59,330 - [32] - INFO  - Game.Server.GameServer - Buff all 0 players in 344ms
+23:42:59,330 - [32] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:42:59,331 - [32] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:42:59,331 - [32] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:42:59,739 - [39] - ERROR - Game.Server.GameObjects.GamePlayer - Error Login!
+System.IO.FileNotFoundException: 未能找到文件“D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\背包神器.txt”。
+文件名:“D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\背包神器.txt”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.StreamReader..ctor(String path, Encoding encoding, Boolean detectEncodingFromByteOrderMarks, Int32 bufferSize, Boolean checkHost)
+   在 System.IO.StreamReader..ctor(String path)
+   在 Game.Server.GameUtils.PlayerEquipInventory.UpdatePlayerProperties() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\GameUtils\PlayerEquipInventory.cs:行号 362
+   在 Game.Server.GameObjects.GamePlayer.Login() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\GameObjects\GamePlayer.cs:行号 2692
+23:42:59,750 - [38] - INFO  - Game.Base.BaseClient - Disconnecting client (not connected), received bytes=0
+23:43:58,990 - [32] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:43:59,230 - [32] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:43:59,230 - [32] - INFO  - Game.Server.GameServer - Buff all 0 players in 234ms
+23:43:59,230 - [32] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:43:59,230 - [32] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:43:59,231 - [32] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:44:04,361 - [38] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:49540
+23:44:04,365 - [72] - INFO  - Game.Base.BaseClient - Disconnecting client (127.0.0.1:49540), received bytes=0
+23:44:04,422 - [38] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:49541
+23:44:40,601 - [74] - INFO  - Game.Base.BaseClient - Disconnecting client (127.0.0.1:49541), received bytes=0
+23:44:58,959 - [32] - INFO  - Game.Server.GameServer - Begin ping check....
+23:44:58,960 - [32] - INFO  - Game.Server.GameServer - End ping check....
+23:44:58,960 - [32] - INFO  - Game.Server.GameServer - Begin ping center check....
+23:44:58,960 - [32] - INFO  - Game.Server.GameServer - End ping center check....
+23:44:59,004 - [55] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:44:59,227 - [55] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:44:59,227 - [55] - INFO  - Game.Server.GameServer - Buff all 0 players in 219ms
+23:44:59,227 - [55] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:44:59,232 - [55] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:44:59,232 - [55] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:45:09,640 - [73] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:49705
+23:45:09,641 - [73] - INFO  - Game.Base.BaseClient - Disconnecting client (127.0.0.1:49705), received bytes=0
+23:45:09,671 - [73] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:49706
+23:45:53,688 - [73] - INFO  - Game.Base.BaseClient - Disconnecting client (127.0.0.1:49706), received bytes=0
+23:45:59,043 - [32] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:45:59,268 - [32] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:45:59,271 - [32] - INFO  - Game.Server.GameServer - Buff all 0 players in 218ms
+23:45:59,272 - [32] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:45:59,272 - [32] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:45:59,272 - [32] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:46:58,969 - [32] - INFO  - Game.Server.GameServer - QQTips Scaning ...
+23:46:58,970 - [95] - INFO  - Game.Server.GameServer - Saving Record...
+23:46:58,997 - [32] - INFO  - Game.Server.GameServer - QQTips Scan complete!
+23:46:59,015 - [95] - INFO  - Game.Server.GameServer - Saving Record complete!
+23:46:59,075 - [93] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:46:59,338 - [93] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:46:59,338 - [93] - INFO  - Game.Server.GameServer - Buff all 0 players in 265ms
+23:46:59,340 - [93] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:46:59,340 - [93] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:46:59,340 - [93] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:47:58,969 - [32] - INFO  - Game.Server.GameServer - Begin ping check....
+23:47:58,970 - [32] - INFO  - Game.Server.GameServer - End ping check....
+23:47:58,971 - [32] - INFO  - Game.Server.GameServer - Begin ping center check....
+23:47:58,971 - [32] - INFO  - Game.Server.GameServer - End ping center check....
+23:47:59,109 - [32] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:48:03,742 - [32] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:48:03,742 - [32] - INFO  - Game.Server.GameServer - Buff all 0 players in 4641ms
+23:48:03,742 - [32] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:48:03,742 - [32] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:48:03,742 - [32] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:48:59,114 - [32] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:48:59,348 - [32] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:48:59,348 - [32] - INFO  - Game.Server.GameServer - Buff all 0 players in 234ms
+23:48:59,348 - [32] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:48:59,349 - [32] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:48:59,349 - [32] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:49:59,129 - [32] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:49:59,362 - [32] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:49:59,362 - [32] - INFO  - Game.Server.GameServer - Buff all 0 players in 219ms
+23:49:59,362 - [32] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:49:59,362 - [32] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:49:59,362 - [32] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:50:58,985 - [32] - INFO  - Game.Server.GameServer - Begin ping check....
+23:50:58,986 - [32] - INFO  - Game.Server.GameServer - End ping check....
+23:50:58,986 - [32] - INFO  - Game.Server.GameServer - Begin ping center check....
+23:50:58,986 - [32] - INFO  - Game.Server.GameServer - End ping center check....
+23:50:59,170 - [32] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:51:01,462 - [32] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:51:01,462 - [32] - INFO  - Game.Server.GameServer - Buff all 0 players in 2296ms
+23:51:01,462 - [32] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:51:01,462 - [32] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:51:01,463 - [32] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:51:57,004 - [116] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:50649
+23:51:57,008 - [120] - INFO  - Game.Base.BaseClient - Disconnecting client (127.0.0.1:50649), received bytes=0
+23:51:57,046 - [116] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:50650
+23:51:58,964 - [32] - INFO  - Game.Server.GameServer - Saving database...
+23:51:58,980 - [117] - INFO  - Game.Server.GameServer - QQTips Scaning ...
+23:51:58,980 - [112] - INFO  - Game.Server.GameServer - Saving Record...
+23:51:58,982 - [117] - INFO  - Game.Server.GameServer - QQTips Scan complete!
+23:51:58,982 - [112] - INFO  - Game.Server.GameServer - Saving Record complete!
+23:51:59,047 - [32] - INFO  - Game.Server.GameServer - Saving database complete!
+23:51:59,048 - [32] - INFO  - Game.Server.GameServer - Saved all databases and 1 players in 79ms
+23:51:59,199 - [112] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:51:59,397 - [112] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:51:59,398 - [112] - INFO  - Game.Server.GameServer - Buff all 1 players in 203ms
+23:51:59,398 - [112] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:51:59,398 - [112] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:51:59,398 - [112] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:52:21,702 - [118] - INFO  - Game.Base.BaseClient - Disconnecting client (127.0.0.1:50650), received bytes=0
+23:52:52,636 - [127] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:50775
+23:52:52,639 - [124] - INFO  - Game.Base.BaseClient - Disconnecting client (127.0.0.1:50775), received bytes=0
+23:52:52,666 - [127] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:50776
+23:52:59,200 - [32] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:52:59,413 - [32] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:52:59,413 - [32] - INFO  - Game.Server.GameServer - Buff all 1 players in 219ms
+23:52:59,413 - [32] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:52:59,413 - [32] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:52:59,414 - [32] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:53:58,998 - [32] - INFO  - Game.Server.GameServer - Begin ping check....
+23:53:58,998 - [32] - INFO  - Game.Server.GameServer - End ping check....
+23:53:58,999 - [32] - INFO  - Game.Server.GameServer - Begin ping center check....
+23:53:58,999 - [32] - INFO  - Game.Server.GameServer - End ping center check....
+23:53:59,246 - [32] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:53:59,531 - [32] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:53:59,532 - [32] - INFO  - Game.Server.GameServer - Buff all 1 players in 281ms
+23:53:59,532 - [32] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:53:59,532 - [32] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:53:59,532 - [32] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:54:59,266 - [32] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:54:59,479 - [32] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:54:59,480 - [32] - INFO  - Game.Server.GameServer - Buff all 1 players in 219ms
+23:54:59,480 - [32] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:54:59,480 - [32] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:54:59,480 - [32] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:55:59,272 - [32] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:55:59,507 - [32] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:55:59,508 - [32] - INFO  - Game.Server.GameServer - Buff all 1 players in 234ms
+23:55:59,508 - [32] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:55:59,508 - [32] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:55:59,508 - [32] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:56:58,983 - [32] - INFO  - Game.Server.GameServer - QQTips Scaning ...
+23:56:58,983 - [32] - INFO  - Game.Server.GameServer - QQTips Scan complete!
+23:56:58,985 - [156] - INFO  - Game.Server.GameServer - Saving Record...
+23:56:58,987 - [156] - INFO  - Game.Server.GameServer - Saving Record complete!
+23:56:59,029 - [164] - INFO  - Game.Server.GameServer - Begin ping check....
+23:56:59,029 - [164] - INFO  - Game.Server.GameServer - End ping check....
+23:56:59,029 - [164] - INFO  - Game.Server.GameServer - Begin ping center check....
+23:56:59,030 - [164] - INFO  - Game.Server.GameServer - End ping center check....
+23:56:59,275 - [32] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:56:59,542 - [32] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:56:59,542 - [32] - INFO  - Game.Server.GameServer - Buff all 1 players in 266ms
+23:56:59,542 - [32] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:56:59,542 - [32] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:56:59,542 - [32] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:57:59,309 - [163] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:57:59,577 - [163] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:57:59,578 - [163] - INFO  - Game.Server.GameServer - Buff all 1 players in 266ms
+23:57:59,578 - [163] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:57:59,578 - [163] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:57:59,578 - [163] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:58:59,322 - [32] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:59:03,495 - [32] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:59:03,496 - [32] - INFO  - Game.Server.GameServer - Buff all 1 players in 4172ms
+23:59:03,496 - [32] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:59:03,496 - [32] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:59:03,496 - [32] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:59:59,036 - [32] - INFO  - Game.Server.GameServer - Begin ping check....
+23:59:59,036 - [32] - INFO  - Game.Server.GameServer - End ping check....
+23:59:59,037 - [32] - INFO  - Game.Server.GameServer - Begin ping center check....
+23:59:59,039 - [32] - INFO  - Game.Server.GameServer - End ping center check....
+23:59:59,378 - [150] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:59:59,454 - [150] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:59:59,454 - [150] - INFO  - Game.Server.GameServer - Buff all 1 players in 78ms
+23:59:59,454 - [150] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:59:59,455 - [150] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:59:59,455 - [150] - INFO  - Game.Server.GameServer - GameMgr Scan complete!

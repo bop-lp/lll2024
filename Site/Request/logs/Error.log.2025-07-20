@@ -1,0 +1,2109 @@
+2025-07-20 14:22:17,131 - [36] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 14:22:17,145 - [36] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 14:32:08,722 - [78] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 14:32:08,723 - [78] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 14:32:13,461 - [60] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 14:32:13,462 - [60] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 14:52:19,339 - [129] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 14:52:19,339 - [129] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 14:57:05,312 - [144] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 14:57:05,312 - [144] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 15:09:06,243 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 15:09:06,243 - [66] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 15:35:18,377 - [277] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.GetAuctionPage(Int32 page, String name, Int32 type, Int32 pay, Int32& total, Int32 userID, Int32 buyID, Int32 order, Boolean sort, Int32 size, String AuctionIDs)
+2025-07-20 15:35:18,632 - [279] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.GetAuctionPage(Int32 page, String name, Int32 type, Int32 pay, Int32& total, Int32 userID, Int32 buyID, Int32 order, Boolean sort, Int32 size, String AuctionIDs)
+2025-07-20 15:37:13,802 - [294] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 15:37:13,802 - [294] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 15:42:05,260 - [254] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 15:42:05,260 - [254] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 15:42:08,894 - [240] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 15:42:08,894 - [240] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 15:45:49,583 - [287] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 15:45:49,583 - [287] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 15:46:58,438 - [213] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 15:46:58,438 - [213] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 15:49:43,265 - [11] - ERROR - Tank.Request.Login - User Login error
+System.Security.Cryptography.CryptographicException: 不正确的数据。
+
+   在 System.Security.Cryptography.CryptographicException.ThrowCryptographicException(Int32 hr)
+   在 System.Security.Cryptography.RSACryptoServiceProvider.DecryptKey(SafeKeyHandle pKeyContext, Byte[] pbEncryptedKey, Int32 cbEncryptedKey, Boolean fOAEP, ObjectHandleOnStack ohRetDecryptedKey)
+   在 System.Security.Cryptography.RSACryptoServiceProvider.Decrypt(Byte[] rgb, Boolean fOAEP)
+   在 Road.Flash.CryptoHelper.RsaDecryt2(RSACryptoServiceProvider rsa, String src)
+   在 Tank.Request.Login.ProcessRequest(HttpContext context)
+2025-07-20 15:51:20,683 - [29] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 15:51:32,832 - [269] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 15:51:32,832 - [269] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 15:51:35,768 - [244] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 15:51:35,768 - [244] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 15:56:20,707 - [9] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 16:01:20,718 - [43] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 16:03:23,079 - [128] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 16:03:23,079 - [128] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 16:06:20,729 - [148] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 16:11:20,751 - [72] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 16:16:20,764 - [111] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 16:17:35,933 - [144] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 16:17:35,933 - [144] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 16:17:36,948 - [132] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 16:17:36,948 - [132] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 16:21:20,787 - [304] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 16:26:20,812 - [175] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 16:31:20,837 - [64] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 16:36:20,847 - [169] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 16:41:20,858 - [276] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 16:42:08,365 - [289] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 16:42:08,365 - [289] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 16:46:20,881 - [267] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 16:49:21,580 - [279] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 16:49:21,580 - [279] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 16:49:21,944 - [178] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 16:49:21,945 - [178] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 16:51:20,890 - [104] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 16:55:55,053 - [285] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 16:55:55,053 - [285] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 16:56:20,901 - [150] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 17:01:20,926 - [228] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 17:06:20,950 - [304] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 17:11:20,960 - [23] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 17:11:40,383 - [133] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 17:11:40,383 - [133] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 17:16:20,970 - [152] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 17:21:20,981 - [166] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 17:26:21,006 - [205] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 17:31:21,032 - [110] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 17:36:21,042 - [177] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 17:41:21,052 - [114] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 17:44:03,977 - [296] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 17:44:03,977 - [296] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 17:44:13,503 - [83] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 17:44:13,503 - [83] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 17:46:21,073 - [45] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 17:46:44,638 - [285] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 17:46:44,638 - [285] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 17:51:21,084 - [299] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 17:56:21,099 - [173] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 17:58:01,940 - [72] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 17:58:01,940 - [72] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:00:15,885 - [143] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:00:15,885 - [143] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:01:21,120 - [299] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 18:04:08,093 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:04:08,094 - [66] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:06:21,135 - [73] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 18:11:21,158 - [139] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 18:14:10,467 - [73] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:14:10,467 - [73] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:16:20,322 - [36] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:16:20,322 - [36] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:16:21,177 - [179] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 18:21:21,196 - [193] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 18:26:21,211 - [282] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 18:30:22,546 - [179] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:30:22,546 - [179] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:31:21,221 - [158] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 18:31:21,333 - [185] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:31:21,333 - [185] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:31:21,783 - [111] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:31:21,783 - [111] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:36:21,239 - [179] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 18:41:21,261 - [104] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 18:42:14,405 - [24] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:42:14,405 - [24] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:44:36,170 - [125] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:44:36,170 - [125] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:46:03,888 - [145] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:46:03,888 - [145] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:46:13,507 - [203] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:46:13,507 - [203] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:46:21,282 - [269] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 18:46:56,064 - [61] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:46:56,064 - [61] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:47:54,961 - [197] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:47:54,961 - [197] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:51:21,291 - [45] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 18:51:25,166 - [203] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:51:25,166 - [203] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:51:28,801 - [143] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:51:28,801 - [143] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:52:01,551 - [257] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:52:01,551 - [257] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:53:55,725 - [286] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:53:55,725 - [286] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:55:37,254 - [295] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:55:37,254 - [295] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:56:21,309 - [7] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 18:59:52,992 - [268] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:59:52,993 - [268] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 18:59:54,515 - [113] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 18:59:54,515 - [113] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:01:21,325 - [285] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 19:02:59,507 - [116] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:02:59,507 - [116] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:05:56,143 - [106] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:05:56,143 - [106] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:06:21,350 - [151] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 19:06:40,593 - [64] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:06:40,593 - [64] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:08:09,832 - [44] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:08:09,832 - [44] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:08:52,528 - [196] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.GetAuctionPage(Int32 page, String name, Int32 type, Int32 pay, Int32& total, Int32 userID, Int32 buyID, Int32 order, Boolean sort, Int32 size, String AuctionIDs)
+2025-07-20 19:08:52,944 - [165] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.GetAuctionPage(Int32 page, String name, Int32 type, Int32 pay, Int32& total, Int32 userID, Int32 buyID, Int32 order, Boolean sort, Int32 size, String AuctionIDs)
+2025-07-20 19:09:38,374 - [138] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:09:38,374 - [138] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:11:04,223 - [56] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:11:04,223 - [56] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:11:21,362 - [109] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 19:11:39,871 - [151] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:11:39,871 - [151] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:13:16,090 - [138] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:13:16,091 - [138] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:16:17,938 - [163] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:16:17,939 - [163] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:16:21,373 - [114] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 19:21:21,393 - [302] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 19:26:16,366 - [23] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:26:16,366 - [23] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:26:21,413 - [40] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 19:27:45,994 - [185] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:27:45,994 - [185] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:31:21,436 - [283] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 19:36:21,453 - [105] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 19:37:18,293 - [168] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:37:18,294 - [168] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:40:08,446 - [119] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:40:08,446 - [119] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:41:21,463 - [234] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 19:44:29,576 - [283] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:44:29,576 - [283] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:46:21,473 - [79] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 19:47:09,452 - [160] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:47:09,452 - [160] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:49:36,893 - [54] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:49:36,893 - [54] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:50:37,494 - [163] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:50:37,494 - [163] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:51:21,497 - [194] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 19:51:22,898 - [296] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:51:22,898 - [296] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:51:35,066 - [78] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:51:35,066 - [78] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:51:42,381 - [90] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:51:42,382 - [90] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:52:20,179 - [130] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:52:20,179 - [130] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:53:08,627 - [235] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:53:08,627 - [235] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:53:35,564 - [188] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:53:35,564 - [188] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:53:41,898 - [198] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:53:41,899 - [198] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:53:46,290 - [90] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:53:46,290 - [90] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:53:54,755 - [96] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:53:54,755 - [96] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 19:56:21,522 - [271] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 19:59:05,658 - [161] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 19:59:05,658 - [161] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:00:56,214 - [257] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:00:56,214 - [257] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:01:21,531 - [188] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 20:05:36,047 - [197] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:05:36,047 - [197] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:06:21,542 - [234] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 20:06:47,514 - [252] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:06:47,514 - [252] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:10:10,020 - [188] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:10:10,020 - [188] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:11:21,552 - [255] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 20:16:21,576 - [130] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 20:21:21,586 - [89] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 20:23:45,064 - [241] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:23:45,064 - [241] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:23:49,699 - [79] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:23:49,699 - [79] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:26:21,597 - [173] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 20:27:45,933 - [305] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:27:45,933 - [305] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:31:21,606 - [89] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 20:36:21,616 - [148] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 20:41:21,626 - [109] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 20:41:44,074 - [209] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:41:44,074 - [209] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:43:43,639 - [168] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:43:43,639 - [168] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:43:45,843 - [109] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:43:45,843 - [109] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:43:47,177 - [272] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:43:47,177 - [272] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:46:21,651 - [142] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 20:48:19,149 - [155] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:48:19,149 - [155] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:49:34,408 - [140] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:49:34,408 - [140] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:50:03,552 - [190] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:50:03,553 - [190] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:50:23,678 - [188] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:50:23,678 - [188] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:51:16,945 - [108] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:51:16,945 - [108] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:51:21,673 - [77] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 20:51:28,004 - [123] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:51:28,004 - [123] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:56:13,539 - [201] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:56:13,539 - [201] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:56:15,495 - [172] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:56:15,495 - [172] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:56:21,698 - [155] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 20:58:25,124 - [201] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:58:25,124 - [201] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:58:27,630 - [70] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:58:27,630 - [70] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:58:31,061 - [294] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:58:31,061 - [294] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:58:37,546 - [237] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:58:37,546 - [237] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:58:38,949 - [286] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:58:38,949 - [286] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:58:42,960 - [261] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:58:42,960 - [261] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:58:44,463 - [70] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:58:44,463 - [70] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:58:48,109 - [172] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:58:48,109 - [172] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:58:50,568 - [151] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:58:50,568 - [151] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:58:51,688 - [124] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:58:51,689 - [124] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:58:55,392 - [23] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:58:55,392 - [23] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:58:56,524 - [256] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:58:56,524 - [256] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:58:59,979 - [261] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:58:59,979 - [261] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:59:01,790 - [256] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:59:01,790 - [256] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:59:02,179 - [124] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:59:02,179 - [124] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:59:05,733 - [188] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:59:05,733 - [188] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:59:14,919 - [58] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:59:14,919 - [58] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:59:18,291 - [261] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:59:18,292 - [261] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:59:23,662 - [302] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:59:23,662 - [302] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:59:33,070 - [64] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:59:33,071 - [64] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 20:59:38,032 - [286] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 20:59:38,032 - [286] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:00:52,711 - [302] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:00:52,711 - [302] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:01:12,864 - [152] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:01:12,864 - [152] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:01:21,708 - [172] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 21:06:21,733 - [242] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 21:09:56,746 - [275] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:09:56,746 - [275] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:11:21,743 - [277] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 21:15:43,742 - [123] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:15:43,742 - [123] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:16:21,758 - [302] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 21:16:56,110 - [242] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:16:56,110 - [242] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:20:58,639 - [265] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:20:58,639 - [265] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:21:21,778 - [286] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 21:21:49,171 - [186] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:21:49,171 - [186] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:24:59,174 - [141] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:24:59,174 - [141] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:26:21,802 - [248] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 21:28:27,147 - [261] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:28:27,148 - [261] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:29:39,358 - [140] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:29:39,359 - [140] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:31:21,816 - [175] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 21:32:23,379 - [153] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:32:23,379 - [153] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:32:41,496 - [110] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:32:41,496 - [110] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:36:07,947 - [136] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:36:07,947 - [136] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:36:21,839 - [261] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 21:41:17,509 - [250] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:41:17,509 - [250] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:41:21,857 - [248] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 21:42:20,727 - [113] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:42:20,727 - [113] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:42:58,925 - [228] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:42:58,925 - [228] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:43:30,880 - [248] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:43:30,880 - [248] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:44:34,542 - [175] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:44:34,542 - [175] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:46:21,879 - [54] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 21:48:36,947 - [109] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:48:36,947 - [109] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:49:00,873 - [119] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 21:49:00,873 - [119] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 21:51:21,902 - [178] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 21:56:21,924 - [228] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 22:01:21,933 - [228] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 22:06:01,842 - [120] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 22:06:01,842 - [120] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 22:06:21,945 - [61] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 22:06:23,256 - [280] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-07-20 22:06:23,303 - [92] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 22:06:23,303 - [92] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 22:08:22,129 - [120] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 22:08:22,129 - [120] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 22:08:55,217 - [179] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 22:08:55,217 - [179] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 22:11:21,968 - [191] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 22:16:21,991 - [111] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 22:21:22,004 - [274] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 22:25:36,644 - [191] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 22:25:36,644 - [191] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 22:26:22,015 - [129] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 22:31:22,040 - [82] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 22:35:14,311 - [283] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 22:35:14,311 - [283] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 22:36:22,065 - [191] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 22:36:27,624 - [164] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 22:36:27,624 - [164] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 22:41:22,089 - [57] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 22:46:22,098 - [135] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 22:47:05,685 - [87] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 22:47:05,685 - [87] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 22:50:13,626 - [62] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 22:50:13,626 - [62] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 22:51:22,108 - [88] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 22:55:56,720 - [146] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 22:55:56,720 - [146] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 22:56:22,119 - [138] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 22:57:04,147 - [302] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 22:57:04,147 - [302] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:00:39,881 - [153] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:00:39,881 - [153] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:01:22,130 - [257] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 23:04:51,790 - [22] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:04:51,791 - [22] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:06:22,152 - [88] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 23:06:49,387 - [204] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:06:49,387 - [204] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:07:46,546 - [235] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:07:46,546 - [235] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:11:22,162 - [179] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 23:13:16,147 - [71] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:13:16,147 - [71] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:14:17,624 - [242] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:14:17,624 - [242] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:15:39,570 - [110] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:15:39,570 - [110] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:16:22,173 - [110] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 23:16:28,636 - [282] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:16:28,636 - [282] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:17:34,617 - [44] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:17:34,618 - [44] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:18:55,880 - [302] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:18:55,880 - [302] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:21:22,195 - [138] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 23:24:10,170 - [180] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:24:10,170 - [180] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:25:46,156 - [51] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:25:46,157 - [51] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:26:22,205 - [70] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 23:31:22,216 - [282] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 23:34:51,068 - [183] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:34:51,068 - [183] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:35:43,347 - [153] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:35:43,347 - [153] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:36:22,240 - [44] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 23:39:54,497 - [159] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:39:54,497 - [159] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:41:22,250 - [62] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 23:42:19,022 - [90] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:42:19,022 - [90] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:46:22,261 - [213] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 23:48:11,684 - [153] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:48:11,684 - [153] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:51:22,270 - [123] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-07-20 23:52:48,096 - [60] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:52:48,097 - [60] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:52:49,948 - [64] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:52:49,948 - [64] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:52:50,564 - [90] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:52:50,564 - [90] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:52:50,866 - [85] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:52:50,867 - [85] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:52:51,240 - [137] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:52:51,240 - [137] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:52:54,167 - [273] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:52:54,167 - [273] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:52:54,613 - [127] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:52:54,613 - [127] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:52:55,611 - [65] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:52:55,611 - [65] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:52:57,103 - [60] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:52:57,103 - [60] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:52:59,241 - [207] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:52:59,241 - [207] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:53:00,199 - [56] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:53:00,200 - [56] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:53:01,193 - [123] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:53:01,193 - [123] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:53:02,524 - [22] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:53:02,524 - [22] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:53:03,718 - [183] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:53:03,718 - [183] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:54:00,589 - [7] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-07-20 23:54:00,589 - [7] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-07-20 23:56:22,279 - [88] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250720.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)

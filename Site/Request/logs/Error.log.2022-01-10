@@ -1,0 +1,847 @@
+2022-01-10 19:42:58,752 - [7] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 19:43:51,816 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 19:43:51,820 - [66] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 19:47:58,759 - [27] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 19:52:58,774 - [138] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 19:57:58,774 - [65] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 20:02:54,563 - [178] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 20:02:54,564 - [178] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 20:02:58,789 - [131] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 20:05:08,929 - [225] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 20:05:08,930 - [225] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 20:07:58,789 - [257] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 20:12:58,802 - [205] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 20:17:58,805 - [63] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 20:22:58,820 - [114] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 20:24:25,179 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,181 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,184 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,186 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,188 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,191 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,193 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,196 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,199 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,201 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,203 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,206 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,208 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,223 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,226 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,228 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,231 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,234 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,237 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,239 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,242 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,244 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,246 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:24:25,248 - [126] - ERROR - Bussiness.CrossBussiness - InitAreaConfigInfo
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.AreaBussiness.GetAllAreaConfig() 位置 D:\Game\36\Source\Source\Bussiness\AreaBussiness.cs:行号 17
+2022-01-10 20:27:58,834 - [81] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 20:29:57,423 - [69] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 20:29:57,424 - [69] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 20:32:58,847 - [80] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 20:37:22,545 - [56] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 20:37:22,545 - [56] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 20:37:58,858 - [40] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 20:42:58,870 - [22] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 20:47:58,879 - [309] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 20:52:58,894 - [82] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 20:57:58,910 - [160] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 21:02:58,910 - [258] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 21:07:58,922 - [230] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 21:09:31,938 - [171] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 21:09:31,939 - [171] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 21:12:58,923 - [352] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 21:17:58,922 - [226] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 21:22:58,925 - [241] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 21:24:32,495 - [243] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 21:24:32,495 - [243] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 21:27:58,938 - [66] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 21:28:42,704 - [268] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 21:28:42,704 - [268] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 21:32:10,552 - [328] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 21:32:10,552 - [328] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 21:32:30,357 - [256] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 21:32:30,358 - [256] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 21:32:58,952 - [66] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 21:35:14,504 - [230] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 21:35:14,504 - [230] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 21:36:19,971 - [240] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 21:36:19,971 - [240] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 21:37:58,966 - [132] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 21:39:54,392 - [266] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 21:39:54,392 - [266] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 21:42:58,966 - [333] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 21:44:32,200 - [341] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 21:44:32,200 - [341] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 21:47:58,967 - [225] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 21:48:41,847 - [225] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 21:48:41,847 - [225] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 21:52:58,982 - [333] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 21:57:58,981 - [232] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 22:01:11,728 - [153] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 22:01:11,728 - [153] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 22:02:58,992 - [335] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 22:03:30,741 - [153] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 22:03:30,741 - [153] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 22:07:59,005 - [153] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 22:12:59,015 - [131] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 22:16:23,473 - [153] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 22:16:23,473 - [153] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 22:17:59,017 - [185] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 22:21:17,723 - [274] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 22:21:17,723 - [274] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 22:22:48,435 - [10] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 22:22:48,435 - [10] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 22:22:59,028 - [145] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 22:24:55,165 - [134] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 22:24:55,165 - [134] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 22:27:59,039 - [153] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 22:32:59,041 - [141] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 22:36:10,943 - [255] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 22:36:10,943 - [255] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 22:37:59,042 - [185] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 22:38:04,939 - [141] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 22:38:04,939 - [141] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 22:42:59,054 - [187] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 22:43:38,926 - [175] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 22:43:38,926 - [175] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 22:45:57,743 - [179] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 22:45:57,743 - [179] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 22:47:59,069 - [144] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 22:49:28,472 - [274] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 22:49:28,472 - [274] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 22:51:29,817 - [144] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 22:51:29,817 - [144] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 22:52:59,069 - [350] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 22:57:59,068 - [144] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 23:02:59,083 - [202] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 23:07:59,083 - [137] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 23:10:56,245 - [333] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:10:56,246 - [333] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:12:34,679 - [191] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:12:34,679 - [191] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:12:59,083 - [137] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 23:13:10,904 - [324] - ERROR - Tank.Request.Login - User Login error
+System.FormatException: Base-64 字符数组或字符串的长度无效。
+   在 System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   在 System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   在 System.Convert.FromBase64String(String s)
+   在 Tank.Request.Login.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\Login.ashx.cs:行号 28
+2022-01-10 23:14:08,568 - [345] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.PlayerBussiness.GetUserLoginList(String userName) 位置 D:\Game\36\Source\Source\Bussiness\PlayerBussiness.cs:行号 357
+2022-01-10 23:14:09,946 - [148] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:14:09,946 - [148] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:16:36,643 - [266] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:16:36,644 - [266] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:17:00,706 - [134] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString) 位置 D:\Game\36\Source\Source\Tank.Request\csFunction.cs:行号 47
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\ConsortiaList.ashx.cs:行号 24
+2022-01-10 23:17:45,042 - [322] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:17:45,042 - [322] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:17:59,098 - [163] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 23:18:17,695 - [330] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString) 位置 D:\Game\36\Source\Source\Tank.Request\csFunction.cs:行号 47
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\ConsortiaList.ashx.cs:行号 24
+2022-01-10 23:18:30,299 - [347] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:18:30,299 - [347] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:22:46,182 - [345] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:22:46,182 - [345] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:22:59,113 - [192] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 23:24:45,913 - [356] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString) 位置 D:\Game\36\Source\Source\Tank.Request\csFunction.cs:行号 47
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\ConsortiaList.ashx.cs:行号 24
+2022-01-10 23:27:59,114 - [160] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 23:29:27,065 - [286] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.PlayerBussiness.GetUserLoginList(String userName) 位置 D:\Game\36\Source\Source\Bussiness\PlayerBussiness.cs:行号 357
+2022-01-10 23:32:16,017 - [152] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:32:16,018 - [152] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:32:59,130 - [172] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 23:34:53,670 - [141] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString) 位置 D:\Game\36\Source\Source\Tank.Request\csFunction.cs:行号 47
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\ConsortiaList.ashx.cs:行号 24
+2022-01-10 23:35:06,903 - [192] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:35:06,903 - [192] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:36:36,424 - [266] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString) 位置 D:\Game\36\Source\Source\Tank.Request\csFunction.cs:行号 47
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\ConsortiaList.ashx.cs:行号 24
+2022-01-10 23:37:27,303 - [207] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.GetAuctionPage(Int32 page, String name, Int32 type, Int32 pay, Int32& total, Int32 userID, Int32 buyID, Int32 order, Boolean sort, Int32 size, String AuctionIDs) 位置 D:\Game\36\Source\Source\Bussiness\PlayerBussiness.cs:行号 3042
+2022-01-10 23:37:27,684 - [190] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.GetAuctionPage(Int32 page, String name, Int32 type, Int32 pay, Int32& total, Int32 userID, Int32 buyID, Int32 order, Boolean sort, Int32 size, String AuctionIDs) 位置 D:\Game\36\Source\Source\Bussiness\PlayerBussiness.cs:行号 3042
+2022-01-10 23:37:59,146 - [250] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 23:39:32,688 - [163] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.PlayerBussiness.GetUserLoginList(String userName) 位置 D:\Game\36\Source\Source\Bussiness\PlayerBussiness.cs:行号 357
+2022-01-10 23:42:28,686 - [144] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:42:28,686 - [144] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:42:59,161 - [201] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 23:43:25,415 - [227] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString) 位置 D:\Game\36\Source\Source\Tank.Request\csFunction.cs:行号 47
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\ConsortiaList.ashx.cs:行号 24
+2022-01-10 23:44:20,541 - [278] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString) 位置 D:\Game\36\Source\Source\Tank.Request\csFunction.cs:行号 47
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\ConsortiaList.ashx.cs:行号 24
+2022-01-10 23:47:55,213 - [172] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString) 位置 D:\Game\36\Source\Source\Tank.Request\csFunction.cs:行号 47
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\ConsortiaList.ashx.cs:行号 24
+2022-01-10 23:47:59,172 - [200] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 23:48:43,121 - [262] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:48:43,121 - [262] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:48:46,736 - [131] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:48:46,736 - [131] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:49:18,022 - [131] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString) 位置 D:\Game\36\Source\Source\Tank.Request\csFunction.cs:行号 47
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\ConsortiaList.ashx.cs:行号 24
+2022-01-10 23:49:23,767 - [330] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:49:23,767 - [330] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:50:02,361 - [324] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString) 位置 D:\Game\36\Source\Source\Tank.Request\csFunction.cs:行号 47
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\ConsortiaList.ashx.cs:行号 24
+2022-01-10 23:50:14,488 - [145] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:50:14,488 - [145] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:50:56,758 - [158] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.GetAuctionPage(Int32 page, String name, Int32 type, Int32 pay, Int32& total, Int32 userID, Int32 buyID, Int32 order, Boolean sort, Int32 size, String AuctionIDs) 位置 D:\Game\36\Source\Source\Bussiness\PlayerBussiness.cs:行号 3042
+2022-01-10 23:50:57,278 - [266] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.GetAuctionPage(Int32 page, String name, Int32 type, Int32 pay, Int32& total, Int32 userID, Int32 buyID, Int32 order, Boolean sort, Int32 size, String AuctionIDs) 位置 D:\Game\36\Source\Source\Bussiness\PlayerBussiness.cs:行号 3042
+2022-01-10 23:51:42,007 - [242] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:51:42,007 - [242] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:51:49,264 - [134] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:51:49,264 - [134] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:52:59,173 - [281] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 23:53:20,225 - [242] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString) 位置 D:\Game\36\Source\Source\Tank.Request\csFunction.cs:行号 47
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\ConsortiaList.ashx.cs:行号 24
+2022-01-10 23:53:22,580 - [281] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:53:22,580 - [281] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:53:22,946 - [266] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString) 位置 D:\Game\36\Source\Source\Tank.Request\csFunction.cs:行号 47
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\ConsortiaList.ashx.cs:行号 24
+2022-01-10 23:54:02,158 - [326] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString) 位置 D:\Game\36\Source\Source\Tank.Request\csFunction.cs:行号 47
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\ConsortiaList.ashx.cs:行号 24
+2022-01-10 23:54:29,690 - [172] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:54:29,690 - [172] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:57:06,187 - [330] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString) 位置 D:\Game\36\Source\Source\Tank.Request\csFunction.cs:行号 47
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\ConsortiaList.ashx.cs:行号 24
+2022-01-10 23:57:34,733 - [281] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString) 位置 D:\Game\36\Source\Source\Tank.Request\csFunction.cs:行号 47
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\ConsortiaList.ashx.cs:行号 24
+2022-01-10 23:57:55,977 - [254] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:57:55,977 - [254] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-10 23:57:59,187 - [148] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20220110.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\Game\36\Source\Source\Tank.Request\StaticsMgr.cs:行号 83
+2022-01-10 23:58:32,041 - [184] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-10 23:58:32,041 - [184] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32

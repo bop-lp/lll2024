@@ -1,0 +1,82 @@
+2023-06-24 08:43:58,362 - [7] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaFightPower is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 E:\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-06-24 08:43:58,385 - [7] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaRiches is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 E:\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-06-24 08:43:58,389 - [7] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaDayRiches is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 E:\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-06-24 08:43:58,394 - [7] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaWeekRiches is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 E:\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-06-24 08:43:58,398 - [7] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaGiftGp is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 E:\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-06-24 08:43:58,402 - [7] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaDayGiftGp is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 E:\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-06-24 08:43:58,406 - [7] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaWeekGiftGp is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 E:\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-06-24 08:43:58,409 - [7] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaHonor is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 E:\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-06-24 08:43:58,414 - [7] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaDayHonor is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 E:\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-06-24 08:43:58,418 - [7] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaWeekHonor is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 E:\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-06-24 08:43:58,422 - [7] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaLevel is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 E:\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-06-24 08:44:24,297 - [21] - ERROR - Tank.Request.Login - User Login error
+System.Security.Cryptography.CryptographicException: 不正确的数据。
+
+   在 System.Security.Cryptography.CryptographicException.ThrowCryptographicException(Int32 hr)
+   在 System.Security.Cryptography.RSACryptoServiceProvider.DecryptKey(SafeKeyHandle pKeyContext, Byte[] pbEncryptedKey, Int32 cbEncryptedKey, Boolean fOAEP, ObjectHandleOnStack ohRetDecryptedKey)
+   在 System.Security.Cryptography.RSACryptoServiceProvider.Decrypt(Byte[] rgb, Boolean fOAEP)
+   在 Road.Flash.CryptoHelper.RsaDecryt2(RSACryptoServiceProvider rsa, String src)
+   在 Tank.Request.Login.ProcessRequest(HttpContext context) 位置 E:\52DDTank\Source-Server\Tank.Request\Login.ashx.cs:行号 44
+2023-06-24 08:44:44,180 - [14] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2023-06-24 08:44:44,183 - [14] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 E:\52DDTank\Source-Server\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32

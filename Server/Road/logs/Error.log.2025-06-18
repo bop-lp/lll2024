@@ -1,0 +1,10 @@
+09:36:48,672 - [297] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.LotteryOpenBoxHandler  client: 123.234.87.43:24568)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.Managers.ItemBoxMgr.FindLotteryItemBoxByRand(Int32 DateId, Int32 countSelect) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Bussiness\Managers\ItemBoxMgr.cs:行号 361
+   在 Game.Server.Packets.Client.LotteryOpenBoxHandler.AlternateLotteryOpen(GamePlayer m_player, Int32 lotteryId) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\LotteryOpenBoxHandler.cs:行号 227
+   在 Game.Server.Packets.Client.LotteryOpenBoxHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\LotteryOpenBoxHandler.cs:行号 45
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+09:36:48,674 - [297] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 05 07 00 1A 00 00 03 F0 00 00 00 00   q...............
+0010: 00 00 00 00 01 00 00 00 06 FF FF FF FF            .............   
+

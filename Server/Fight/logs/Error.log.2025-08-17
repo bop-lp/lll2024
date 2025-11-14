@@ -1,0 +1,60 @@
+2025-08-17 01:34:43,647 - [6] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.UpdatePublicPlayer(String tempStyle) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Fighting.Server\GameObjects\ProxyPlayer.cs:行号 552
+   在 Game.Logic.PetSkills.PassiveSkills.ChangeSuitStyle.OnAttachedToPlayer(Player player)
+   在 Game.Logic.PetEffects.BasePetEffect.OnAttached(Living living)
+   在 Game.Logic.PetEffects.PetEffectList.Add(AbstractPetEffect effect)
+   在 Game.Logic.PetEffects.AbstractPetEffect.Start(Living living)
+   在 Game.Logic.PetEffects.BasePetEffect.Start(Living living)
+   在 Game.Logic.PetSkills.PassiveSkills.ChangeSuitStyle.Start(Living living)
+   在 Game.Logic.Actions.LivingDelayPetEffectAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+2025-08-17 01:39:39,746 - [6] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.UpdatePublicPlayer(String tempStyle) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Fighting.Server\GameObjects\ProxyPlayer.cs:行号 552
+   在 Game.Logic.PetSkills.PassiveSkills.ChangeSuitStyle.OnAttachedToPlayer(Player player)
+   在 Game.Logic.PetEffects.BasePetEffect.OnAttached(Living living)
+   在 Game.Logic.PetEffects.PetEffectList.Add(AbstractPetEffect effect)
+   在 Game.Logic.PetEffects.AbstractPetEffect.Start(Living living)
+   在 Game.Logic.PetEffects.BasePetEffect.Start(Living living)
+   在 Game.Logic.PetSkills.PassiveSkills.ChangeSuitStyle.Start(Living living)
+   在 Game.Logic.Actions.LivingDelayPetEffectAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+2025-08-17 12:30:57,359 - [6] - ERROR - Game.Logic.Actions.ProcessPacketAction - Player Id: 0  cmd:0x54
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.Phy.Object.Player.SetCurrentWeapon(ItemInfo item)
+   在 Game.Logic.Phy.Object.Player.UseSecondWeapon()
+   在 Game.Logic.Cmd.SecondWeaponCommand.HandleCommand(BaseGame game, Player player, GSPacketIn packet)
+   在 Game.Logic.Actions.ProcessPacketAction.Execute(BaseGame game, Int64 tick)
+2025-08-17 12:44:47,774 - [6] - ERROR - Game.Logic.Actions.ProcessPacketAction - Player Id: 0  cmd:0x54
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.Phy.Object.Player.SetCurrentWeapon(ItemInfo item)
+   在 Game.Logic.Phy.Object.Player.UseSecondWeapon()
+   在 Game.Logic.Cmd.SecondWeaponCommand.HandleCommand(BaseGame game, Player player, GSPacketIn packet)
+   在 Game.Logic.Actions.ProcessPacketAction.Execute(BaseGame game, Int64 tick)
+2025-08-17 21:52:13,529 - [6] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.UpdatePublicPlayer(String tempStyle) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Fighting.Server\GameObjects\ProxyPlayer.cs:行号 552
+   在 Game.Logic.PetSkills.PassiveSkills.ChangeSuitStyle.OnAttachedToPlayer(Player player)
+   在 Game.Logic.PetEffects.BasePetEffect.OnAttached(Living living)
+   在 Game.Logic.PetEffects.PetEffectList.Add(AbstractPetEffect effect)
+   在 Game.Logic.PetEffects.AbstractPetEffect.Start(Living living)
+   在 Game.Logic.PetEffects.BasePetEffect.Start(Living living)
+   在 Game.Logic.PetSkills.PassiveSkills.ChangeSuitStyle.Start(Living living)
+   在 Game.Logic.Actions.LivingDelayPetEffectAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+2025-08-17 21:56:03,931 - [6] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.UpdatePublicPlayer(String tempStyle) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Fighting.Server\GameObjects\ProxyPlayer.cs:行号 552
+   在 Game.Logic.PetSkills.PassiveSkills.ChangeSuitStyle.OnAttachedToPlayer(Player player)
+   在 Game.Logic.PetEffects.BasePetEffect.OnAttached(Living living)
+   在 Game.Logic.PetEffects.PetEffectList.Add(AbstractPetEffect effect)
+   在 Game.Logic.PetEffects.AbstractPetEffect.Start(Living living)
+   在 Game.Logic.PetEffects.BasePetEffect.Start(Living living)
+   在 Game.Logic.PetSkills.PassiveSkills.ChangeSuitStyle.Start(Living living)
+   在 Game.Logic.Actions.LivingDelayPetEffectAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)

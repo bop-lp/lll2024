@@ -1,0 +1,15 @@
+18:16:24,663 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+18:16:25,194 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+18:16:25,285 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+18:16:25,286 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+18:16:25,286 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+18:16:25,286 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+18:16:25,287 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+18:16:25,287 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+18:18:19,292 - [59] - ERROR - Game.Server.GameServer - RsaCryptor
+System.Security.Cryptography.CryptographicException: 不正确的数据。
+
+   在 System.Security.Cryptography.CryptographicException.ThrowCryptographicException(Int32 hr)
+   在 System.Security.Cryptography.RSACryptoServiceProvider.DecryptKey(SafeKeyHandle pKeyContext, Byte[] pbEncryptedKey, Int32 cbEncryptedKey, Boolean fOAEP, ObjectHandleOnStack ohRetDecryptedKey)
+   在 System.Security.Cryptography.RSACryptoServiceProvider.Decrypt(Byte[] rgb, Boolean fOAEP)
+   在 Game.Server.Packets.Client.UserLoginHandler.HandlePacket(GameClient client, GSPacketIn packet)

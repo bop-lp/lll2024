@@ -1,0 +1,102 @@
+2020-12-21 18:47:34,700 - [165] - ERROR - Tank.Request.MailSenderList - MailSenderList
+System.ArgumentNullException: 值不能为 null。
+参数名: String
+   在 System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   在 System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   在 Tank.Request.MailSenderList.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\MailSenderList.ashx.cs:行号 30
+2020-12-21 21:03:50,104 - [149] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20201221.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DanDanTang\06. - Source\Tank.Request\StaticsMgr.cs:行号 83
+2020-12-21 21:08:50,104 - [116] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20201221.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DanDanTang\06. - Source\Tank.Request\StaticsMgr.cs:行号 83
+2020-12-21 21:13:50,118 - [156] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20201221.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DanDanTang\06. - Source\Tank.Request\StaticsMgr.cs:行号 83
+2020-12-21 21:18:50,117 - [155] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20201221.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DanDanTang\06. - Source\Tank.Request\StaticsMgr.cs:行号 83
+2020-12-21 21:23:50,133 - [164] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20201221.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DanDanTang\06. - Source\Tank.Request\StaticsMgr.cs:行号 83
+2020-12-21 21:28:50,149 - [168] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20201221.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DanDanTang\06. - Source\Tank.Request\StaticsMgr.cs:行号 83
+2020-12-21 21:33:50,149 - [27] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20201221.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DanDanTang\06. - Source\Tank.Request\StaticsMgr.cs:行号 83
+2020-12-21 21:38:50,164 - [173] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20201221.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DanDanTang\06. - Source\Tank.Request\StaticsMgr.cs:行号 83
+2020-12-21 21:39:43,311 - [158] - ERROR - Tank.Request.MailSenderList - MailSenderList
+System.ArgumentNullException: 值不能为 null。
+参数名: String
+   在 System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   在 System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   在 Tank.Request.MailSenderList.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\MailSenderList.ashx.cs:行号 30
+2020-12-21 21:43:50,175 - [148] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20201221.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DanDanTang\06. - Source\Tank.Request\StaticsMgr.cs:行号 83
+2020-12-21 21:48:50,189 - [177] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20201221.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DanDanTang\06. - Source\Tank.Request\StaticsMgr.cs:行号 83
+2020-12-21 21:53:50,195 - [148] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20201221.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DanDanTang\06. - Source\Tank.Request\StaticsMgr.cs:行号 83
+2020-12-21 21:58:50,199 - [75] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20201221.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DanDanTang\06. - Source\Tank.Request\StaticsMgr.cs:行号 83
+2020-12-21 22:03:50,210 - [170] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20201221.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DanDanTang\06. - Source\Tank.Request\StaticsMgr.cs:行号 83
+2020-12-21 22:08:50,210 - [202] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20201221.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DanDanTang\06. - Source\Tank.Request\StaticsMgr.cs:行号 83
+2020-12-21 22:13:33,600 - [147] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\GameLog\reg-010110-20201221.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DanDanTang\06. - Source\Tank.Request\StaticsMgr.cs:行号 83

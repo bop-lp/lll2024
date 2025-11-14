@@ -1,0 +1,21 @@
+23:35:53,524 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\136014.bomb
+23:35:53,760 - [MAIN] - ERROR - Game.Logic.BallMgr - Trying to build bomb files, please wait a moment...
+23:35:54,017 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetAllSetsBuildTemp
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ProduceBussiness.GetAllSpirit()
+23:37:14,292 - [7] - ERROR - Game.Base.Packets.StreamProcessor - HandlePacket(pak)::
+System.ArgumentOutOfRangeException: 年、月和日参数描述无法表示的 DateTime。
+   在 System.DateTime.DateToTicks(Int32 year, Int32 month, Int32 day)
+   在 System.DateTime..ctor(Int32 year, Int32 month, Int32 day, Int32 hour, Int32 minute, Int32 second)
+   在 Game.Base.PacketIn.ReadDateTime()
+   在 Fighting.Server.ServerClient.HandleGameRoomCreate(GSPacketIn pkg)
+   在 Fighting.Server.ServerClient.OnRecvPacket(GSPacketIn pkg)
+   在 Game.Base.Packets.StreamProcessor.ReceiveBytes(Int32 numBytes)
+23:37:30,785 - [7] - ERROR - Game.Base.Packets.StreamProcessor - HandlePacket(pak)::
+System.ArgumentOutOfRangeException: 年、月和日参数描述无法表示的 DateTime。
+   在 System.DateTime.DateToTicks(Int32 year, Int32 month, Int32 day)
+   在 System.DateTime..ctor(Int32 year, Int32 month, Int32 day, Int32 hour, Int32 minute, Int32 second)
+   在 Game.Base.PacketIn.ReadDateTime()
+   在 Fighting.Server.ServerClient.HandleGameRoomCreate(GSPacketIn pkg)
+   在 Fighting.Server.ServerClient.OnRecvPacket(GSPacketIn pkg)
+   在 Game.Base.Packets.StreamProcessor.ReceiveBytes(Int32 numBytes)

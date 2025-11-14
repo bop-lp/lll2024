@@ -1,0 +1,131 @@
+17:35:22,841 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+17:35:23,182 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+17:35:23,327 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+17:35:23,327 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+17:35:23,327 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+17:35:23,327 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+17:35:23,328 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+17:35:23,328 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+17:35:53,466 - [31] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 127.0.0.1:56914)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendAllPlayerList(UserGuildBattleInfo ex, Boolean toAll, GSPacketIn gSPacketIn) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\ConsortiaWar\Manager\GuildBattleMgr.cs:行号 694
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\ConsortiaWarHandler.cs:行号 36
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+17:35:53,473 - [31] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 0E 00 94 00 00 00 01 00 00 00 00   q...............
+0010: 00 00 00 00 02                                    .....           
+
+17:36:23,336 - [44] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 127.0.0.1:56929)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendAllPlayerList(UserGuildBattleInfo ex, Boolean toAll, GSPacketIn gSPacketIn) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\ConsortiaWar\Manager\GuildBattleMgr.cs:行号 694
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\ConsortiaWarHandler.cs:行号 36
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+17:36:23,337 - [44] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 7A 00 94 00 00 03 EA 00 00 00 00   q....z..........
+0010: 00 00 00 00 02                                    .....           
+
+17:36:32,209 - [29] - ERROR - Game.Server.Rooms.RoomMgr - RoomMgr execute action error:
+System.ArgumentOutOfRangeException: 索引超出范围。必须为非负值并小于集合大小。
+参数名: index
+   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 Game.Server.Rooms.StartConsortiaBattleRoomAction.Execute() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Rooms\StartConsortiaBattleRoomAction.cs:行号 38
+   在 Game.Server.Rooms.RoomMgr.ExecuteActions() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Rooms\RoomMgr.cs:行号 151
+17:38:38,401 - [29] - ERROR - Game.Server.Rooms.RoomMgr - RoomMgr execute action error:
+System.ArgumentOutOfRangeException: 索引超出范围。必须为非负值并小于集合大小。
+参数名: index
+   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 Game.Server.Rooms.StartConsortiaBattleRoomAction.Execute()
+   在 Game.Server.Rooms.RoomMgr.ExecuteActions()
+17:39:56,881 - [29] - ERROR - Game.Server.Rooms.RoomMgr - RoomMgr execute action error:
+System.ArgumentOutOfRangeException: 索引超出范围。必须为非负值并小于集合大小。
+参数名: index
+   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 Game.Server.Rooms.StartConsortiaBattleRoomAction.Execute()
+   在 Game.Server.Rooms.RoomMgr.ExecuteActions()
+17:41:50,445 - [29] - ERROR - Game.Server.Rooms.RoomMgr - RoomMgr execute action error:
+System.ArgumentOutOfRangeException: 索引超出范围。必须为非负值并小于集合大小。
+参数名: index
+   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 Game.Server.Rooms.StartConsortiaBattleRoomAction.Execute()
+   在 Game.Server.Rooms.RoomMgr.ExecuteActions()
+17:43:56,213 - [29] - ERROR - Game.Server.Rooms.RoomMgr - RoomMgr execute action error:
+System.ArgumentOutOfRangeException: 索引超出范围。必须为非负值并小于集合大小。
+参数名: index
+   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 Game.Server.Rooms.StartConsortiaBattleRoomAction.Execute()
+   在 Game.Server.Rooms.RoomMgr.ExecuteActions()
+17:45:38,342 - [29] - ERROR - Game.Server.Rooms.RoomMgr - RoomMgr execute action error:
+System.ArgumentOutOfRangeException: 索引超出范围。必须为非负值并小于集合大小。
+参数名: index
+   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 Game.Server.Rooms.StartConsortiaBattleRoomAction.Execute()
+   在 Game.Server.Rooms.RoomMgr.ExecuteActions()
+17:45:59,689 - [29] - ERROR - Game.Server.Rooms.RoomMgr - RoomMgr execute action error:
+System.ArgumentOutOfRangeException: 索引超出范围。必须为非负值并小于集合大小。
+参数名: index
+   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 Game.Server.Rooms.StartConsortiaBattleRoomAction.Execute()
+   在 Game.Server.Rooms.RoomMgr.ExecuteActions()
+17:47:04,603 - [29] - ERROR - Game.Server.Rooms.RoomMgr - RoomMgr execute action error:
+System.ArgumentOutOfRangeException: 索引超出范围。必须为非负值并小于集合大小。
+参数名: index
+   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 Game.Server.Rooms.StartConsortiaBattleRoomAction.Execute()
+   在 Game.Server.Rooms.RoomMgr.ExecuteActions()
+17:51:17,983 - [29] - ERROR - Game.Server.Rooms.RoomMgr - RoomMgr execute action error:
+System.ArgumentOutOfRangeException: 索引超出范围。必须为非负值并小于集合大小。
+参数名: index
+   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 Game.Server.Rooms.StartConsortiaBattleRoomAction.Execute()
+   在 Game.Server.Rooms.RoomMgr.ExecuteActions()
+17:51:32,762 - [29] - ERROR - Game.Server.Rooms.RoomMgr - RoomMgr execute action error:
+System.ArgumentOutOfRangeException: 索引超出范围。必须为非负值并小于集合大小。
+参数名: index
+   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 Game.Server.Rooms.StartConsortiaBattleRoomAction.Execute()
+   在 Game.Server.Rooms.RoomMgr.ExecuteActions()
+17:53:25,291 - [29] - ERROR - Game.Server.Rooms.RoomMgr - RoomMgr execute action error:
+System.ArgumentOutOfRangeException: 索引超出范围。必须为非负值并小于集合大小。
+参数名: index
+   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 Game.Server.Rooms.StartConsortiaBattleRoomAction.Execute()
+   在 Game.Server.Rooms.RoomMgr.ExecuteActions()
+17:53:37,363 - [29] - ERROR - Game.Server.Rooms.RoomMgr - RoomMgr execute action error:
+System.ArgumentOutOfRangeException: 索引超出范围。必须为非负值并小于集合大小。
+参数名: index
+   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 Game.Server.Rooms.StartConsortiaBattleRoomAction.Execute()
+   在 Game.Server.Rooms.RoomMgr.ExecuteActions()
+17:55:01,770 - [29] - ERROR - Game.Server.Rooms.RoomMgr - RoomMgr execute action error:
+System.ArgumentOutOfRangeException: 索引超出范围。必须为非负值并小于集合大小。
+参数名: index
+   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 Game.Server.Rooms.StartConsortiaBattleRoomAction.Execute()
+   在 Game.Server.Rooms.RoomMgr.ExecuteActions()
+18:02:23,122 - [29] - ERROR - Game.Server.Rooms.RoomMgr - RoomMgr execute action error:
+System.ArgumentOutOfRangeException: 索引超出范围。必须为非负值并小于集合大小。
+参数名: index
+   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 Game.Server.Rooms.StartConsortiaBattleRoomAction.Execute()
+   在 Game.Server.Rooms.RoomMgr.ExecuteActions()
+18:02:25,764 - [29] - ERROR - Game.Server.Rooms.RoomMgr - RoomMgr execute action error:
+System.ArgumentOutOfRangeException: 索引超出范围。必须为非负值并小于集合大小。
+参数名: index
+   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 Game.Server.Rooms.StartConsortiaBattleRoomAction.Execute()
+   在 Game.Server.Rooms.RoomMgr.ExecuteActions()

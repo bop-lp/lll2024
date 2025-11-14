@@ -1,0 +1,9 @@
+2020-12-18 20:10:19,541 - [28] - ERROR - Tank.Request.MailSenderList - MailSenderList
+System.ArgumentNullException: 值不能为 null。
+参数名: String
+   在 System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   在 System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   在 Tank.Request.MailSenderList.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\MailSenderList.ashx.cs:行号 30
+2020-12-18 20:17:22,163 - [130] - ERROR - Bussiness.BaseBussiness - Custome Page queryStr@V_Consortia_Apply_Users,queryWhere@ IsExist=1  and UserID ='3' ,pageCurrent@1,pageSize@1000,fdShow@*,fdOrder@ID,fdKey@ID
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.BaseBussiness.GetPage(String queryStr, String queryWhere, Int32 pageCurrent, Int32 pageSize, String fdShow, String fdOreder, String fdKey, Int32& total) 位置 D:\DanDanTang\06. - Source\Bussiness\BaseBussiness.cs:行号 42

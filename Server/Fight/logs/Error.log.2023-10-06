@@ -1,0 +1,15 @@
+13:27:07,152 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 C:\Users\24041\Desktop\小贱の文件夹\Source-Server\Game.Logic\DropInventory.cs:行号 437
+13:27:28,037 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 C:\Users\24041\Desktop\小贱の文件夹\Source-Server\Game.Logic\DropInventory.cs:行号 437
+13:27:49,324 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 C:\Users\24041\Desktop\小贱の文件夹\Source-Server\Game.Logic\DropInventory.cs:行号 437
+13:28:02,364 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 C:\Users\24041\Desktop\小贱の文件夹\Source-Server\Game.Logic\DropInventory.cs:行号 437
+13:28:18,745 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 C:\Users\24041\Desktop\小贱の文件夹\Source-Server\Game.Logic\DropInventory.cs:行号 437

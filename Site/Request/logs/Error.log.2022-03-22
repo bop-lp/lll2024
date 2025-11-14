@@ -1,0 +1,4 @@
+2022-03-22 22:38:16,663 - [11] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString)
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context)

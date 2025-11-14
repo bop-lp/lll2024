@@ -1,0 +1,27 @@
+05:54:40,465 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+06:01:20,470 - [93] - ERROR - Game.Server.GameRoom.GameRoomLogicProcessor - IP:171.116.206.117:26088, OnGameData is Error: System.FormatException: 输入字符串的格式不正确。
+   在 System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   在 System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   在 SqlDataProvider.Data.PveInfo.GetPrice(Int32 hardlevel)
+   在 Game.Server.GameRoom.Handle.SetupChange.CommandHandler(GamePlayer Player, GSPacketIn packet)
+   在 Game.Server.GameRoom.GameRoomLogicProcessor.OnGameData(GamePlayer player, GSPacketIn packet)
+06:11:39,006 - [142] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 摆摊丶卖回忆, player.gp : 5183526, add gp : 180000  ======== gp > 100000
+06:24:41,617 - [204] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+06:28:21,287 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+06:29:10,029 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+06:29:41,600 - [217] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+06:33:48,571 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!

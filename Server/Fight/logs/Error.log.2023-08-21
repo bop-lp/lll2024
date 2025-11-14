@@ -1,0 +1,22 @@
+21:48:00,998 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+21:48:03,280 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+21:48:03,295 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+21:48:03,295 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+21:48:03,295 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+21:48:03,295 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+21:48:03,295 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+23:27:29,748 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 C:\Users\24041\Desktop\小贱の文件夹\Source-Server\Game.Logic\DropInventory.cs:行号 409
+23:27:42,956 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 C:\Users\24041\Desktop\小贱の文件夹\Source-Server\Game.Logic\DropInventory.cs:行号 409
+23:27:50,912 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 C:\Users\24041\Desktop\小贱の文件夹\Source-Server\Game.Logic\DropInventory.cs:行号 409
+23:28:08,428 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Cards @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 C:\Users\24041\Desktop\小贱の文件夹\Source-Server\Game.Logic\DropInventory.cs:行号 409
+23:28:15,893 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Cards @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 C:\Users\24041\Desktop\小贱の文件夹\Source-Server\Game.Logic\DropInventory.cs:行号 409

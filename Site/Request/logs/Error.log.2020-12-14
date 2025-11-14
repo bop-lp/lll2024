@@ -1,0 +1,62 @@
+2020-12-14 18:42:38,112 - [5] - ERROR - Tank.Request.LoadUserMail - LoadUserMail
+System.ServiceModel.CommunicationObjectFaultedException: 通信对象 System.ServiceModel.Channels.ServiceChannel 无法用于通信，因为其处于“出错”状态。
+
+Server stack trace: 
+   在 System.ServiceModel.Channels.CommunicationObject.Close(TimeSpan timeout)
+
+Exception rethrown at [0]: 
+   在 System.Runtime.Remoting.Proxies.RealProxy.HandleReturnMessage(IMessage reqMsg, IMessage retMsg)
+   在 System.Runtime.Remoting.Proxies.RealProxy.PrivateInvoke(MessageData& msgData, Int32 type)
+   在 System.ServiceModel.ICommunicationObject.Close(TimeSpan timeout)
+   在 System.ServiceModel.ClientBase`1.System.ServiceModel.ICommunicationObject.Close(TimeSpan timeout)
+   在 System.ServiceModel.ClientBase`1.Close()
+   在 System.ServiceModel.ClientBase`1.System.IDisposable.Dispose()
+   在 Tank.Request.LoadUserMail.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\LoadUserMail.ashx.cs:行号 78
+2020-12-14 18:42:38,113 - [125] - ERROR - Tank.Request.MailSenderList - MailSenderList
+System.ArgumentNullException: 值不能为 null。
+参数名: String
+   在 System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   在 System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   在 Tank.Request.MailSenderList.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\MailSenderList.ashx.cs:行号 30
+2020-12-14 18:42:51,652 - [137] - ERROR - Tank.Request.LoadUserMail - LoadUserMail
+System.ServiceModel.CommunicationObjectFaultedException: 通信对象 System.ServiceModel.Channels.ServiceChannel 无法用于通信，因为其处于“出错”状态。
+
+Server stack trace: 
+   在 System.ServiceModel.Channels.CommunicationObject.Close(TimeSpan timeout)
+
+Exception rethrown at [0]: 
+   在 System.Runtime.Remoting.Proxies.RealProxy.HandleReturnMessage(IMessage reqMsg, IMessage retMsg)
+   在 System.Runtime.Remoting.Proxies.RealProxy.PrivateInvoke(MessageData& msgData, Int32 type)
+   在 System.ServiceModel.ICommunicationObject.Close(TimeSpan timeout)
+   在 System.ServiceModel.ClientBase`1.System.ServiceModel.ICommunicationObject.Close(TimeSpan timeout)
+   在 System.ServiceModel.ClientBase`1.Close()
+   在 System.ServiceModel.ClientBase`1.System.IDisposable.Dispose()
+   在 Tank.Request.LoadUserMail.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\LoadUserMail.ashx.cs:行号 78
+2020-12-14 18:42:51,905 - [142] - ERROR - Tank.Request.LoadUserMail - LoadUserMail
+System.ServiceModel.CommunicationObjectFaultedException: 通信对象 System.ServiceModel.Channels.ServiceChannel 无法用于通信，因为其处于“出错”状态。
+
+Server stack trace: 
+   在 System.ServiceModel.Channels.CommunicationObject.Close(TimeSpan timeout)
+
+Exception rethrown at [0]: 
+   在 System.Runtime.Remoting.Proxies.RealProxy.HandleReturnMessage(IMessage reqMsg, IMessage retMsg)
+   在 System.Runtime.Remoting.Proxies.RealProxy.PrivateInvoke(MessageData& msgData, Int32 type)
+   在 System.ServiceModel.ICommunicationObject.Close(TimeSpan timeout)
+   在 System.ServiceModel.ClientBase`1.System.ServiceModel.ICommunicationObject.Close(TimeSpan timeout)
+   在 System.ServiceModel.ClientBase`1.Close()
+   在 System.ServiceModel.ClientBase`1.System.IDisposable.Dispose()
+   在 Tank.Request.LoadUserMail.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\LoadUserMail.ashx.cs:行号 78
+2020-12-14 18:53:26,942 - [166] - ERROR - Tank.Request.LoadUserMail - LoadUserMail
+System.ServiceModel.CommunicationObjectFaultedException: 通信对象 System.ServiceModel.Channels.ServiceChannel 无法用于通信，因为其处于“出错”状态。
+
+Server stack trace: 
+   在 System.ServiceModel.Channels.CommunicationObject.Close(TimeSpan timeout)
+
+Exception rethrown at [0]: 
+   在 System.Runtime.Remoting.Proxies.RealProxy.HandleReturnMessage(IMessage reqMsg, IMessage retMsg)
+   在 System.Runtime.Remoting.Proxies.RealProxy.PrivateInvoke(MessageData& msgData, Int32 type)
+   在 System.ServiceModel.ICommunicationObject.Close(TimeSpan timeout)
+   在 System.ServiceModel.ClientBase`1.System.ServiceModel.ICommunicationObject.Close(TimeSpan timeout)
+   在 System.ServiceModel.ClientBase`1.Close()
+   在 System.ServiceModel.ClientBase`1.System.IDisposable.Dispose()
+   在 Tank.Request.LoadUserMail.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\LoadUserMail.ashx.cs:行号 78

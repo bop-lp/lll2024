@@ -1,0 +1,45 @@
+05:47:43,812 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property TotemMaxLevel,keep it default value!
+05:47:43,812 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property BossBufferAddBaseDamage,keep it default value!
+05:47:43,812 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property WorldBossCount,keep it default value!
+05:47:43,812 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property BuyBossBufferMoney,keep it default value!
+05:47:43,812 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property FirstVIPGiftTemplateID,keep it default value!
+05:47:43,812 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property FashionOpenConfig,keep it default value!
+05:47:43,812 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property FashionVoteCost,keep it default value!
+05:47:43,812 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property FashionVoteGetCoin,keep it default value!
+05:47:43,812 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property FashionSignCost,keep it default value!
+05:47:43,812 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property FashionVoteSingleUpdateCost,keep it default value!
+05:47:43,812 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property FashionVoteFreshCount,keep it default value!
+05:47:43,812 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property BuyFashionVoteCountCost,keep it default value!
+05:47:43,828 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property FashionSignLevelLimit,keep it default value!
+05:47:43,828 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property FashionSignVIPLevelLimit,keep it default value!
+05:47:43,828 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property FashionVoteLevelLimit,keep it default value!
+05:47:43,828 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property FashionVoteVIPLevelLimit,keep it default value!
+05:47:43,828 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property FashionVoteSingleLimit,keep it default value!
+05:47:43,828 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property FashionVoteGiftBoy,keep it default value!
+05:47:43,828 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property FashionVoteGiftGirl,keep it default value!
+05:47:43,828 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property NewFashionOpenConfig,keep it default value!
+05:47:43,828 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property NewFashionRankReward,keep it default value!
+05:47:43,828 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property NewFashionVoteLevelLimit,keep it default value!
+05:47:43,828 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property NewFashionVoteVIPLevelLimit,keep it default value!
+05:47:43,828 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property NewFashionVoteFreshCount,keep it default value!
+05:47:43,828 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property NewFashionVoteCost,keep it default value!
+05:47:43,828 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property NewFashionVoteGetCoin,keep it default value!
+05:47:43,828 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property NewFashionPriceSpecialVote,keep it default value!
+05:47:43,828 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property BuyNewFashionVoteCountCost,keep it default value!
+05:47:43,828 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+05:47:44,421 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+05:47:44,515 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+05:47:44,515 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+05:47:44,515 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+05:47:44,515 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+05:47:44,515 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+05:47:44,515 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+05:47:45,203 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetTotemAll
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ProduceBussiness.GetAllNewTotem() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Bussiness\ProduceBussiness.cs:行号 3849
+17:00:00,626 - [38] - ERROR - Bussiness.BaseBussiness - GetRankWeekRichesConsortias
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ConsortiaBussiness.GetRankWeekRichesConsortias() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Bussiness\ConsortiaBussiness.cs:行号 2666
+20:00:00,777 - [38] - ERROR - Bussiness.BaseBussiness - GetRankWeekRichesConsortias
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ConsortiaBussiness.GetRankWeekRichesConsortias() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Bussiness\ConsortiaBussiness.cs:行号 2666

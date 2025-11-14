@@ -1,0 +1,241 @@
+18:28:59,721 - [MAIN] - INFO  - Bussiness.GameProperties - Refreshing game properties!
+18:28:59,762 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+18:28:59,765 - [MAIN] - INFO  - Game.Server.GameServer - Recompile Scripts: True
+18:28:59,766 - [MAIN] - INFO  - Game.Server.GameServer - Server rules: true
+18:28:59,840 - [MAIN] - INFO  - Game.Server.GameServer - Registering global event handlers: true
+18:28:59,840 - [MAIN] - INFO  - Game.Server.GameServer - Script components: True
+18:28:59,840 - [MAIN] - INFO  - Game.Server.GameServer - Edition:36000: True
+18:28:59,841 - [MAIN] - INFO  - Game.Server.GameServer - InitSocket Port:9200: True
+18:28:59,856 - [MAIN] - INFO  - Game.Server.GameServer - AllocatePacketBuffers(): True
+18:28:59,861 - [MAIN] - INFO  - Game.Server.GameServer - LogMgr Init: True
+18:28:59,983 - [MAIN] - INFO  - Game.Server.GameServer - WorldMgr Init: True
+18:28:59,989 - [MAIN] - INFO  - Game.Server.GameServer - ServerEventMgr Init: True
+18:29:00,231 - [MAIN] - INFO  - Game.Server.GameServer - MapMgr Init: True
+18:29:00,260 - [MAIN] - INFO  - Game.Server.GameServer - ItemMgr Init: True
+18:29:00,286 - [MAIN] - INFO  - Game.Server.GameServer - ItemBox Init: True
+18:29:00,296 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+18:29:00,677 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+18:29:00,677 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+18:29:00,677 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+18:29:00,677 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+18:29:00,678 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+18:29:00,678 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+18:29:00,838 - [MAIN] - INFO  - Game.Server.GameServer - BallMgr Init: True
+18:29:00,844 - [MAIN] - INFO  - Game.Server.GameServer - BallConfigMgr Init: True
+18:29:00,849 - [MAIN] - INFO  - Game.Server.GameServer - FusionMgr Init: True
+18:29:00,889 - [MAIN] - INFO  - Game.Server.GameServer - AwardMgr Init: True
+18:29:00,890 - [MAIN] - INFO  - Game.Server.GameServer - NPCInfoMgr Init: True
+18:29:00,894 - [MAIN] - INFO  - Game.Server.GameServer - MissionInfoMgr Init: True
+18:29:00,903 - [MAIN] - INFO  - Game.Server.GameServer - PveInfoMgr Init: True
+18:29:00,912 - [MAIN] - INFO  - Game.Server.GameServer - Drop Init: True
+18:29:00,914 - [MAIN] - INFO  - Game.Server.GameServer - FightRateMgr Init: True
+18:29:00,918 - [MAIN] - INFO  - Game.Server.GameServer - Init ConsortiaLevelMgr: True
+18:29:00,924 - [MAIN] - INFO  - Game.Server.GameServer - StrengthenMgr Init: True
+18:29:00,924 - [MAIN] - INFO  - Game.Server.GameServer - PropItemMgr Init: True
+18:29:00,963 - [MAIN] - INFO  - Game.Server.GameServer - ShopMgr Init: True
+18:29:00,993 - [MAIN] - INFO  - Game.Server.GameServer - QuestMgr Init: True
+18:29:00,993 - [MAIN] - INFO  - Game.Server.GameServer - RoomMgr.Setup: True
+18:29:00,993 - [MAIN] - INFO  - Game.Server.GameServer - GameMgr.Start(): True
+18:29:00,999 - [MAIN] - INFO  - Game.Server.GameServer - ConsortiaMgr Init: True
+18:29:01,003 - [MAIN] - INFO  - Game.Server.GameServer - LanguageMgr Init: True
+18:29:01,003 - [MAIN] - INFO  - Game.Server.GameServer - ExperienceRateMgr Init: True
+18:29:01,003 - [MAIN] - INFO  - Game.Server.GameServer - MacroDropMgr Init: True
+18:29:01,009 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Battle server 127.0.0.1:8002 loaded...
+18:29:01,009 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Total 1 battle server loaded.
+18:29:01,009 - [MAIN] - INFO  - Game.Server.GameServer - BattleMgr Setup: True
+18:29:01,009 - [MAIN] - INFO  - Game.Server.GameServer - Init Global Timers: True
+18:29:01,014 - [MAIN] - INFO  - Game.Server.GameServer - MarryRoomMgr Init: True
+18:29:01,025 - [MAIN] - INFO  - Game.Server.GameServer - AchievementMgr Init: True
+18:29:01,028 - [MAIN] - INFO  - Game.Server.GameServer - LevelMgr Init: True
+18:29:01,031 - [MAIN] - INFO  - Game.Server.GameServer - ExerciseMgr.Init: True
+18:29:01,032 - [MAIN] - INFO  - Game.Server.GameServer - GoldEquipMgr.Init: True
+18:29:01,034 - [MAIN] - INFO  - Game.Server.GameServer - UserBoxMgr Init: True
+18:29:01,035 - [MAIN] - INFO  - Game.Server.GameServer - AcademyMgr Setup: True
+18:29:01,038 - [MAIN] - INFO  - Game.Server.GameServer - RankMgr Init: True
+18:29:01,044 - [MAIN] - INFO  - Game.Server.Managers.TaskMgr - LittleGame timer initialized!
+18:29:01,044 - [MAIN] - INFO  - Game.Server.GameServer - TaskMgr Init: True
+18:29:01,053 - [MAIN] - INFO  - Game.Server.GameServer - CardMgr Init: True
+18:29:01,055 - [MAIN] - INFO  - Game.Server.GameServer - QQTipsMgr Init: True
+18:29:01,077 - [MAIN] - INFO  - Game.Server.GameServer - ConsortiaTaskMgr Init: True
+18:29:01,106 - [MAIN] - INFO  - Game.Server.GameServer - WindMgr Init: True
+18:29:01,124 - [MAIN] - INFO  - Game.Server.GameServer - PetMgr Init: True
+18:29:01,124 - [MAIN] - INFO  - Game.Base.BaseConnector - Connected to 127.0.0.1:8002
+18:29:01,129 - [MAIN] - INFO  - Game.Server.GameServer - RingStationMgr Init: True
+18:29:01,129 - [MAIN] - INFO  - Game.Server.GameServer - CardBuffMgr Init: True
+18:29:01,137 - [MAIN] - INFO  - Game.Server.GameServer - SpaRoomMgr Init: True
+18:29:01,209 - [MAIN] - INFO  - Game.Server.GameServer - RobotManager Init: True
+18:29:01,219 - [MAIN] - INFO  - Game.Server.GameServer - EliteGameMgr Init: True
+18:29:01,228 - [MAIN] - INFO  - Game.Server.GameServer - NewTitleMgr Init: True
+18:29:01,229 - [MAIN] - INFO  - Game.Server.GameServer - TotemMgr Init: True
+18:29:01,233 - [MAIN] - INFO  - Game.Server.GameServer - EmblemMgr Init: True
+18:29:01,233 - [MAIN] - INFO  - Game.Server.GameServer - ActiveMgr Init: True
+18:29:01,241 - [MAIN] - INFO  - Game.Server.GameServer - EventRewardMgr Init: True
+18:29:01,245 - [MAIN] - INFO  - Game.Server.GameServer - AvatarColectionMgr Init: True
+18:29:01,249 - [MAIN] - INFO  - Game.Server.GameServer - GypsyShopMgr Init: True
+18:29:01,252 - [MAIN] - INFO  - Game.Server.GameServer - EveryDaySignInMgr Init: True
+18:29:01,279 - [MAIN] - INFO  - Game.Server.GameServer - MarkMgr Init: True
+18:29:01,282 - [MAIN] - INFO  - Game.Server.GameServer - NewActivityMgr Init: True
+18:29:01,286 - [MAIN] - INFO  - Game.Server.GameServer - BoguTurnMgr Init: True
+18:29:02,604 - [MAIN] - INFO  - Game.Server.GameServer - 新版世界boss Init: True
+18:29:02,619 - [MAIN] - INFO  - Game.Server.GameServer - 弹弹选秀 Init: True
+18:29:02,633 - [MAIN] - INFO  - Game.Base.Packets.PacketProcessor - PacketProcessor: Loaded 173 handlers from GameServer Assembly!
+18:29:02,633 - [MAIN] - INFO  - Game.Base.CommandMgr - Loaded 7 commands!
+18:29:02,639 - [MAIN] - INFO  - Game.Logic.Spells.SpellMgr - SpellMgr: Loaded 24 spell handlers from GameServer Assembly!
+18:29:02,649 - [MAIN] - INFO  - Game.Base.BaseConnector - Connected to 127.0.0.1:8001
+18:29:02,649 - [MAIN] - INFO  - Game.Server.GameServer - Login To CenterServer: True
+18:29:02,659 - [MAIN] - INFO  - Game.Base.BaseConnector - Connected to 127.0.0.1:8002
+18:29:02,664 - [MAIN] - INFO  - Game.Server.GameServer - base.Start(): True
+18:29:02,683 - [MAIN] - INFO  - Game.Server.GameServer - GameServer is now open for connections!
+18:30:01,015 - [32] - INFO  - Game.Server.GameServer - Buff Scaning ...
+18:30:01,054 - [36] - INFO  - Game.Server.LittleGame.LittleGameWorldMgr - LittleGame Scaning ...
+18:30:01,059 - [36] - INFO  - Game.Server.LittleGame.LittleGameWorldMgr - LittleGame Scan complete!
+18:30:01,059 - [36] - INFO  - Game.Server.LittleGame.LittleGameWorldMgr - ScenariObjects count 0. Player count 0
+18:30:01,143 - [32] - INFO  - Game.Server.GameServer - Buff Scan complete!
+18:30:01,143 - [32] - INFO  - Game.Server.GameServer - Buff all 0 players in 125ms
+18:30:01,145 - [32] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+18:30:01,145 - [32] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+18:30:01,145 - [32] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+18:31:01,041 - [32] - INFO  - Game.Server.GameServer - Buff Scaning ...
+18:31:01,058 - [43] - INFO  - Game.Server.LittleGame.LittleGameWorldMgr - LittleGame Scaning ...
+18:31:01,058 - [43] - INFO  - Game.Server.LittleGame.LittleGameWorldMgr - LittleGame Scan complete!
+18:31:01,058 - [43] - INFO  - Game.Server.LittleGame.LittleGameWorldMgr - ScenariObjects count 0. Player count 0
+18:31:01,226 - [32] - INFO  - Game.Server.GameServer - Buff Scan complete!
+18:31:01,226 - [32] - INFO  - Game.Server.GameServer - Buff all 0 players in 187ms
+18:31:01,226 - [32] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+18:31:01,226 - [32] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+18:31:01,227 - [32] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+18:32:01,012 - [32] - INFO  - Game.Server.GameServer - Begin ping check....
+18:32:01,012 - [32] - INFO  - Game.Server.GameServer - End ping check....
+18:32:01,012 - [32] - INFO  - Game.Server.GameServer - Begin ping center check....
+18:32:01,012 - [32] - INFO  - Game.Server.GameServer - End ping center check....
+18:32:01,052 - [42] - INFO  - Game.Server.GameServer - Buff Scaning ...
+18:32:01,067 - [32] - INFO  - Game.Server.LittleGame.LittleGameWorldMgr - LittleGame Scaning ...
+18:32:01,067 - [32] - INFO  - Game.Server.LittleGame.LittleGameWorldMgr - LittleGame Scan complete!
+18:32:01,067 - [32] - INFO  - Game.Server.LittleGame.LittleGameWorldMgr - ScenariObjects count 0. Player count 0
+18:32:01,298 - [42] - INFO  - Game.Server.GameServer - Buff Scan complete!
+18:32:01,303 - [42] - INFO  - Game.Server.GameServer - Buff all 0 players in 250ms
+18:32:01,305 - [42] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+18:32:01,309 - [42] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+18:32:01,317 - [42] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+18:33:01,064 - [51] - INFO  - Game.Server.GameServer - Buff Scaning ...
+18:33:01,084 - [46] - INFO  - Game.Server.LittleGame.LittleGameWorldMgr - LittleGame Scaning ...
+18:33:01,084 - [46] - INFO  - Game.Server.LittleGame.LittleGameWorldMgr - LittleGame Scan complete!
+18:33:01,084 - [46] - INFO  - Game.Server.LittleGame.LittleGameWorldMgr - ScenariObjects count 0. Player count 0
+18:33:01,248 - [51] - INFO  - Game.Server.GameServer - Buff Scan complete!
+18:33:01,248 - [51] - INFO  - Game.Server.GameServer - Buff all 0 players in 188ms
+18:33:01,248 - [51] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+18:33:01,249 - [51] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+18:33:01,249 - [51] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+18:34:01,023 - [32] - INFO  - Game.Server.GameServer - QQTips Scaning ...
+18:34:01,023 - [52] - INFO  - Game.Server.GameServer - Saving Record...
+18:34:01,023 - [32] - INFO  - Game.Server.GameServer - QQTips Scan complete!
+18:34:01,029 - [52] - INFO  - Game.Server.GameServer - Saving Record complete!
+18:34:01,068 - [55] - INFO  - Game.Server.GameServer - Buff Scaning ...
+18:34:01,095 - [32] - INFO  - Game.Server.LittleGame.LittleGameWorldMgr - LittleGame Scaning ...
+18:34:01,095 - [32] - INFO  - Game.Server.LittleGame.LittleGameWorldMgr - LittleGame Scan complete!
+18:34:01,095 - [32] - INFO  - Game.Server.LittleGame.LittleGameWorldMgr - ScenariObjects count 0. Player count 0
+18:34:01,253 - [55] - INFO  - Game.Server.GameServer - Buff Scan complete!
+18:34:01,253 - [55] - INFO  - Game.Server.GameServer - Buff all 0 players in 188ms
+18:34:01,253 - [55] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+18:34:01,253 - [55] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+18:34:01,253 - [55] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+18:35:01,026 - [32] - INFO  - Game.Server.GameServer - Begin ping check....
+18:35:01,026 - [32] - INFO  - Game.Server.GameServer - End ping check....
+18:35:01,026 - [32] - INFO  - Game.Server.GameServer - Begin ping center check....
+18:35:01,026 - [32] - INFO  - Game.Server.GameServer - End ping center check....
+18:35:01,084 - [58] - INFO  - Game.Server.GameSer19:09:23,598 - [MAIN] - INFO  - Bussiness.GameProperties - Refreshing game properties!
+19:09:23,640 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+19:09:23,648 - [MAIN] - INFO  - Game.Server.GameServer - Recompile Scripts: True
+19:09:23,653 - [MAIN] - INFO  - Game.Server.GameServer - Server rules: true
+19:09:23,681 - [MAIN] - INFO  - Game.Server.GameServer - Registering global event handlers: true
+19:09:23,685 - [MAIN] - INFO  - Game.Server.GameServer - Script components: True
+19:09:23,685 - [MAIN] - INFO  - Game.Server.GameServer - Edition:36000: True
+19:09:23,686 - [MAIN] - INFO  - Game.Server.GameServer - InitSocket Port:9200: True
+19:09:23,700 - [MAIN] - INFO  - Game.Server.GameServer - AllocatePacketBuffers(): True
+19:09:23,705 - [MAIN] - INFO  - Game.Server.GameServer - LogMgr Init: True
+19:09:23,797 - [MAIN] - INFO  - Game.Server.GameServer - WorldMgr Init: True
+19:09:23,799 - [MAIN] - INFO  - Game.Server.GameServer - ServerEventMgr Init: True
+19:09:23,914 - [MAIN] - INFO  - Game.Server.GameServer - MapMgr Init: True
+19:09:23,945 - [MAIN] - INFO  - Game.Server.GameServer - ItemMgr Init: True
+19:09:23,971 - [MAIN] - INFO  - Game.Server.GameServer - ItemBox Init: True
+19:09:23,982 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+19:09:24,093 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+19:09:24,094 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+19:09:24,094 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+19:09:24,094 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+19:09:24,095 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+19:09:24,095 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+19:09:24,157 - [MAIN] - INFO  - Game.Server.GameServer - BallMgr Init: True
+19:09:24,161 - [MAIN] - INFO  - Game.Server.GameServer - BallConfigMgr Init: True
+19:09:24,166 - [MAIN] - INFO  - Game.Server.GameServer - FusionMgr Init: True
+19:09:24,191 - [MAIN] - INFO  - Game.Server.GameServer - AwardMgr Init: True
+19:09:24,196 - [MAIN] - INFO  - Game.Server.GameServer - NPCInfoMgr Init: True
+19:09:24,200 - [MAIN] - INFO  - Game.Server.GameServer - MissionInfoMgr Init: True
+19:09:24,205 - [MAIN] - INFO  - Game.Server.GameServer - PveInfoMgr Init: True
+19:09:24,217 - [MAIN] - INFO  - Game.Server.GameServer - Drop Init: True
+19:09:24,220 - [MAIN] - INFO  - Game.Server.GameServer - FightRateMgr Init: True
+19:09:24,225 - [MAIN] - INFO  - Game.Server.GameServer - Init ConsortiaLevelMgr: True
+19:09:24,231 - [MAIN] - INFO  - Game.Server.GameServer - StrengthenMgr Init: True
+19:09:24,233 - [MAIN] - INFO  - Game.Server.GameServer - PropItemMgr Init: True
+19:09:24,276 - [MAIN] - INFO  - Game.Server.GameServer - ShopMgr Init: True
+19:09:24,303 - [MAIN] - INFO  - Game.Server.GameServer - QuestMgr Init: True
+19:09:24,303 - [MAIN] - INFO  - Game.Server.GameServer - RoomMgr.Setup: True
+19:09:24,304 - [MAIN] - INFO  - Game.Server.GameServer - GameMgr.Start(): True
+19:09:24,310 - [MAIN] - INFO  - Game.Server.GameServer - ConsortiaMgr Init: True
+19:09:24,312 - [MAIN] - INFO  - Game.Server.GameServer - LanguageMgr Init: True
+19:09:24,314 - [MAIN] - INFO  - Game.Server.GameServer - ExperienceRateMgr Init: True
+19:09:24,316 - [MAIN] - INFO  - Game.Server.GameServer - MacroDropMgr Init: True
+19:09:24,321 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Battle server 127.0.0.1:8002 loaded...
+19:09:24,321 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Total 1 battle server loaded.
+19:09:24,322 - [MAIN] - INFO  - Game.Server.GameServer - BattleMgr Setup: True
+19:09:24,322 - [MAIN] - INFO  - Game.Server.GameServer - Init Global Timers: True
+19:09:24,326 - [MAIN] - INFO  - Game.Server.GameServer - MarryRoomMgr Init: True
+19:09:24,336 - [MAIN] - INFO  - Game.Server.GameServer - AchievementMgr Init: True
+19:09:24,338 - [MAIN] - INFO  - Game.Server.GameServer - LevelMgr Init: True
+19:09:24,340 - [MAIN] - INFO  - Game.Server.GameServer - ExerciseMgr.Init: True
+19:09:24,343 - [MAIN] - INFO  - Game.Server.GameServer - GoldEquipMgr.Init: True
+19:09:24,345 - [MAIN] - INFO  - Game.Server.GameServer - UserBoxMgr Init: True
+19:09:24,345 - [MAIN] - INFO  - Game.Server.GameServer - AcademyMgr Setup: True
+19:09:24,351 - [MAIN] - INFO  - Game.Server.GameServer - RankMgr Init: True
+19:09:24,357 - [MAIN] - INFO  - Game.Server.Managers.TaskMgr - LittleGame timer initialized!
+19:09:24,357 - [MAIN] - INFO  - Game.Server.GameServer - TaskMgr Init: True
+19:09:24,370 - [MAIN] - INFO  - Game.Server.GameServer - CardMgr Init: True
+19:09:24,372 - [MAIN] - INFO  - Game.Server.GameServer - QQTipsMgr Init: True
+19:09:24,396 - [MAIN] - INFO  - Game.Server.GameServer - ConsortiaTaskMgr Init: True
+19:09:24,424 - [MAIN] - INFO  - Game.Server.GameServer - WindMgr Init: True
+19:09:24,453 - [MAIN] - INFO  - Game.Server.GameServer - PetMgr Init: True
+19:09:24,957 - [MAIN] - INFO  - Game.Base.BaseConnector - Connected to 127.0.0.1:8002
+19:09:24,959 - [MAIN] - INFO  - Game.Server.GameServer - RingStationMgr Init: True
+19:09:24,962 - [MAIN] - INFO  - Game.Server.GameServer - CardBuffMgr Init: True
+19:09:24,967 - [MAIN] - INFO  - Game.Server.GameServer - SpaRoomMgr Init: True
+19:09:25,018 - [MAIN] - INFO  - Game.Server.GameServer - RobotManager Init: True
+19:09:25,025 - [MAIN] - INFO  - Game.Server.GameServer - EliteGameMgr Init: True
+19:09:25,032 - [MAIN] - INFO  - Game.Server.GameServer - NewTitleMgr Init: True
+19:09:25,034 - [MAIN] - INFO  - Game.Server.GameServer - TotemMgr Init: True
+19:09:25,037 - [MAIN] - INFO  - Game.Server.GameServer - EmblemMgr Init: True
+19:09:25,041 - [MAIN] - INFO  - Game.Server.GameServer - ActiveMgr Init: True
+19:09:25,045 - [MAIN] - INFO  - Game.Server.GameServer - EventRewardMgr Init: True
+19:09:25,050 - [MAIN] - INFO  - Game.Server.GameServer - AvatarColectionMgr Init: True
+19:09:25,053 - [MAIN] - INFO  - Game.Server.GameServer - GypsyShopMgr Init: True
+19:09:25,056 - [MAIN] - INFO  - Game.Server.GameServer - EveryDaySignInMgr Init: True
+19:09:25,079 - [MAIN] - INFO  - Game.Server.GameServer - MarkMgr Init: True
+19:09:25,082 - [MAIN] - INFO  - Game.Server.GameServer - NewActivityMgr Init: True
+19:09:25,086 - [MAIN] - INFO  - Game.Server.GameServer - BoguTurnMgr Init: True
+19:09:26,337 - [MAIN] - INFO  - Game.Server.GameServer - 新版世界boss Init: True
+19:09:26,343 - [MAIN] - INFO  - Game.Server.GameServer - 弹弹选秀 Init: True
+19:09:26,348 - [MAIN] - INFO  - Game.Base.Packets.PacketProcessor - PacketProcessor: Loaded 173 handlers from GameServer Assembly!
+19:09:26,349 - [MAIN] - INFO  - Game.Base.CommandMgr - Loaded 7 commands!
+19:09:26,353 - [MAIN] - INFO  - Game.Logic.Spells.SpellMgr - SpellMgr: Loaded 24 spell handlers from GameServer Assembly!
+19:09:26,353 - [MAIN] - INFO  - Game.Base.BaseConnector - Connected to 127.0.0.1:8001
+19:09:26,353 - [MAIN] - INFO  - Game.Server.GameServer - Login To CenterServer: True
+19:09:26,353 - [MAIN] - INFO  - Game.Base.BaseConnector - Connected to 127.0.0.1:8002
+19:09:26,358 - [MAIN] - INFO  - Game.Server.GameServer - base.Start(): True
+19:09:26,374 - [MAIN] - INFO  - Game.Server.GameServer - GameServer is now open for connections!
+19:09:44,089 - [4] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:62711
+19:09:44,089 - [45] - INFO  - Game.Base.BaseClient - Disconnecting client (127.0.0.1:62711), received bytes=0
+19:09:44,116 - [4] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:62712
+19:10:22,888 - [47] - WARN  - Game.Base.Packets.PacketProcessor - (127.0.0.1:62712) Handle packet Thread 47 Game.Server.Packets.Client.ConsortiaWarHandler took 8704ms!
+19:10:24,337 - [32] - INFO  - Game.Server.GameServer - Buff Scaning ...
+19:10:24,368 - [48] - INFO  - Game.Server.LittleGame.LittleGameWorldMgr - LittleGame Scaning ...
+19:10:24,368 - [48] - INFO  - Game.Server.LittleGame.LittleGameWorldMgr - LittleGame Scan complete!
+19:10:24,368 - [48] - INFO  - Game.

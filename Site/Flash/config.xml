@@ -1,0 +1,138 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <config>
+    <FLASHSITE value="http://202.189.4.35:2024/flash/" />
+    <BACKUP_FLASHSITE value="http://202.189.4.35:2024/flash/" />
+    <!-- 是否使用md5头校验 -->
+    <USE_MD5 value="false" />
+    <SITE value="http://202.189.4.35:2024/Resource/" />
+    <FIRSTPAGE value="http://202.189.4.35:2024/" />
+    <REGISTER value="http://202.189.4.35:2024/" />
+    <REQUEST_PATH value="http://202.189.4.35:2024/Request/" />
+    <LOGIN_PATH value="http://202.189.4.35:2024/UserLogin.aspx" siteName="弹弹堂经典服" />
+    <FILL_PATH value="" />
+    <POLICY_FILES>
+      <file value="http://202.189.4.35:2024/flash/crossdomain.xml" />
+    </POLICY_FILES>
+    <FIGHTLIB value="true" />
+    <ALLOW_MULTI value="true" />
+    <TRAINER_PATH value="tutorial.swf" />
+    <MUSIC_LIST value="1001,1002,1003,1004,1005,1006,1007,1008,1009,1010,1011,1012,1013,1014,1023,1024,1025,1026,1027,1028,1029,1030,1031,1032,1034,1035,1036,1037,1038,1039,1040,1059,1060,1061,1062,1063,1065,1067,1068,1069,1077" />
+    <LANGUAGE value="zh_cn" />
+    <PARTER_ID value="1002580" />
+    <STATISTIC value="true" />
+    <SUCIDE_TIME value="120" />
+    <!-- 战斗中的箱子显示，1箱子，3粽子，4月饼，5南瓜，6铃铛，7灯笼,8新春灯笼-->
+    <GAME_BOXPIC value="1" />
+    <ISTOPDERIICT value="true" />
+    <COUNT_PATH value="http://assayerhandler.7road.com/" />
+    <PHP isShow="false" link="false" site="http://baidu.com/" infoPath="http://swww.ddt.kaixin001.com.cn//SnsServer/GetSnsUserPortrait?uid={uid}" />
+    <OFFICIAL_SITE value="http://www.7road.com" />
+    <GAME_FORUM value="http://hi.baidu.com" />
+    <COMMUNITY_FRIEND_PATH isUser="false" value="http://d9.the9.com/webgame/ddt/addfriend.php" />
+    <COMMUNITY_INVITE_PATH value="http://d9.the9.com/webgame/ddt/invite.php" />
+    <!-- 社区开关-->
+    <COMMUNITY_FRIEND_LIST_PATH value="http://s57_app1105673153_qqgame_com.7road.net/Request/IMFriendsBbs.ashx" snsPath="http://swww.ddt.kaixin001.com.cn//SnsServer/NotifySnsUserUpgrade" isexist="false" isexistBtnVisble="false" />
+    <COMMUNITY_FRIEND_INVITED_SWITCH value="false" invitedOnline="false" />
+    <!-- 新浪微博第1代，把社区显示为微博-->
+    <COMMUNITY_MICROBLOG value="false" />
+    <!-- 新浪微博第2代-->
+    <COMMUNITY_SINA_SECOND_MICROBLOG value="false" />
+    <ALLOW_POPUP_FAVORITE value="true" />
+    <FILL_JS_COMMAND value="showPayBox" enable="false" />
+    <SHIELD_NOTICE value="false" />
+    <!-- 桌面收藏开关节点 -->
+    <DAILY enable="false" />
+    <!-- 客服系统开关节点-->
+    <FEEDBACK enable="false" />
+    <!-- 客户端下载开关节点-->
+    <DOWNLOAD value="false" />
+    <!-- 跨区大喇叭开关节点 -->
+    <CROSSBUGGlLEBTN enable="true" />
+    <!-- 占卜系统开关节点-->
+    <LOTTERY enable="true" />
+    <!-- 幸运数字的开关节点-->
+    <LUCKY_NUMBER enable="false" />
+    <!--单机版新手引导的开关-->
+    <TRAINER_STANDALONE value="true" />
+    <!--3.3之前的新版新手引导开关-->
+    <USER_GUILD_ENABLE value="true" />
+    <!--远征码头等级限制-->
+    <MINLEVELDUPLICATE value="8" />
+    <!-- DISABLE_TASK_ID 为禁用的任务的ID，如有多个，请用逗号隔开 for example : 1002,1003,1004,新浪需要屏蔽的任务有378,379,380,381,604 -->
+    <DISABLE_TASK_ID value="545,382,383,384,385" />
+    <CLIENT_DOWNLOAD value="" />
+    <STATISTICS enable="true" />
+    <!-- 360游戏统计，包括登陆，进入战斗等-->
+    <EXTERNAL_INTERFACE_360 value="http://s.1360.cn/game_event" enable="false" />
+    <!--小游戏等级限制开关-->
+    <LITTLEGAMEMINLV value="20" />
+    <!-- 交友中心和结婚的开关-->
+    <SHOW_BACKGROUND value="true" />
+    <!--主界面客服QQ-->
+    <QQ_CS value="" />
+    <!-- 游戏边框背景开关 -->
+    <MODULE>
+      <CIVIL enable="true" />
+      <CHURCH enable="true" />
+    </MODULE>
+    <CHAT_FACE>
+      <DISABLED_LIST list="38" />
+    </CHAT_FACE>
+    <GAME_FRAME_CONFIG>
+      <!-- 每帧执行的毫秒数,正常值应为40毫秒,并允许在35至45毫秒之间波动  (游戏内正常帧速为 25帧/秒)-->
+      <FRAME_TIME_OVER_TAG value="67" />
+      <!-- 连续低于上述毫秒的帧数 (游戏内正常帧速为 25帧/秒) -->
+      <FRAME_OVER_COUNT_TAG value="45" />
+    </GAME_FRAME_CONFIG>
+    <RESOURCE_UPFILE_NAME value="resourceUpFile" />
+  </config>
+  <update>
+    <version from="789" to="790">
+      <file value="*" />
+      <file value="flash/*" />
+    </version>
+    <version from="790" to="791">
+      <file value="*" />
+      <file value="flash/*" />
+    </version>
+    <version from="791" to="792">
+      <file value="*" />
+      <file value="flash/*" />
+    </version>
+    <version from="792" to="793">
+      <file value="*" />
+      <file value="ui/*" />
+    </version>
+    <version from="793" to="794">
+      <file value="*" />
+      <file value="ui/*" />
+    </version>
+    <version from="794" to="795">
+      <file value="*" />
+      <file value="ui/*" />
+    </version>
+    <version from="795" to="796">
+      <file value="*.png" />
+      <file value="audio.swf" />
+      <file value="shape.swf" />
+      <file value="image/game/living/*" />
+      <file value="image/map/1181/*" />
+      <file value="image/map/1085/*" />
+      <file value="image/map/1027/*" />
+      <file value="bombs/*" />
+      <file value="image/game/thing/*" />
+    </version>
+    <version from="796" to="797">
+      <file value="*.png" />
+      <file value="audio.swf" />
+      <file value="shape.swf" />
+      <file value="image/game/living/*" />
+      <file value="image/map/1181/*" />
+      <file value="image/map/1085/*" />
+      <file value="image/map/1027/*" />
+      <file value="bombs/*" />
+      <file value="image/game/thing/*" />
+    </version>
+  </update>
+</root>

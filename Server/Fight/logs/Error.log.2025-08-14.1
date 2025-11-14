@@ -1,0 +1,8 @@
+2025-08-14 09:09:57,101 - [6] - ERROR - Game.Logic.Actions.ProcessPacketAction - Player Id: 1  cmd:0x8F
+System.ArgumentOutOfRangeException: 索引超出范围。必须为非负值并小于集合大小。
+参数名: index
+   在 System.ThrowHelper.ThrowArgumentOutOfRangeException(ExceptionArgument argument, ExceptionResource resource)
+   在 System.Collections.Generic.List`1.get_Item(Int32 index)
+   在 System.Linq.Enumerable.ElementAt[TSource](IEnumerable`1 source, Int32 index)
+   在 Game.Logic.Cmd.BotCommand.HandleCommand(BaseGame game, Player player, GSPacketIn packet)
+   在 Game.Logic.Actions.ProcessPacketAction.Execute(BaseGame game, Int64 tick)

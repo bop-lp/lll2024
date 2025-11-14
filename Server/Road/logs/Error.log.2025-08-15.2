@@ -1,0 +1,62 @@
+12:32:35,933 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+12:32:36,576 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+12:32:36,622 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+12:32:36,622 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+12:32:36,623 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+12:32:36,623 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+12:32:36,623 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+12:32:36,623 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+12:32:36,644 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\136014.bomb
+12:35:36,097 - [88] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : sawakita, player.gp : 41100, add gp : 200000  ======== gp > 100000
+12:35:36,924 - [46] - ERROR - Game.Logic.Actions.ProcessPacketAction - Player Id: 0  cmd:0x54
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.Phy.Object.Player.SetCurrentWeapon(ItemInfo item)
+   在 Game.Logic.Phy.Object.Player.UseSecondWeapon()
+   在 Game.Logic.Cmd.SecondWeaponCommand.HandleCommand(BaseGame game, Player player, GSPacketIn packet)
+   在 Game.Logic.Actions.ProcessPacketAction.Execute(BaseGame game, Int64 tick)
+12:37:02,877 - [82] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : sawakita, player.gp : 241100, add gp : 300000  ======== gp > 100000
+12:37:37,091 - [66] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+12:38:48,195 - [100] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 49.71.108.228:32100)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendPlayerInfoHandler(UserGuildBattleInfo user, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+12:38:48,202 - [100] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 34 00 94 00 00 01 26 00 00 00 00   q....4.....&....
+0010: 00 00 00 00 02                                    .....           
+
+12:38:48,303 - [100] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 49.71.108.228:32100)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendUpdateScore(UserGuildBattleInfo user, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+12:38:48,308 - [100] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 3D 00 94 00 00 01 26 00 00 00 00   q....=.....&....
+0010: 00 00 00 00 0B                                    .....           
+
+12:38:53,582 - [94] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 49.71.108.228:32100)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+12:38:53,588 - [94] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 00 02 B7 00 00 01 26 00 00 00 00   q..........&....
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+12:38:53,615 - [94] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 49.71.108.228:32100)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+12:38:53,621 - [94] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 58 02 B7 00 00 01 26 00 00 00 00   q....X.....&....
+0010: 00 00 00 00 01                                    .....           
+

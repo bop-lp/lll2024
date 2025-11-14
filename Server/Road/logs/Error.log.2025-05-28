@@ -1,0 +1,34 @@
+21:50:51,159 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+21:50:51,589 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+21:50:51,724 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+21:50:51,724 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+21:50:51,724 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+21:50:51,724 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+21:50:51,725 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+21:50:51,725 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+21:51:49,186 - [43] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 127.0.0.1:62842)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendAllPlayerList(UserGuildBattleInfo ex, Boolean toAll, GSPacketIn gSPacketIn) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\ConsortiaWar\Manager\GuildBattleMgr.cs:行号 694
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\ConsortiaWarHandler.cs:行号 33
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+21:51:49,659 - [42] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 127.0.0.1:62843)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendAllPlayerList(UserGuildBattleInfo ex, Boolean toAll, GSPacketIn gSPacketIn) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\ConsortiaWar\Manager\GuildBattleMgr.cs:行号 694
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\ConsortiaWarHandler.cs:行号 33
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+21:51:49,665 - [43] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 7A 00 94 00 00 03 EA 00 00 00 00   q....z..........
+0010: 00 00 00 00 02                                    .....           
+
+21:51:49,665 - [42] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 0E 00 94 00 00 00 01 00 00 00 00   q...............
+0010: 00 00 00 00 02                                    .....           
+
+21:52:33,405 - [29] - ERROR - Game.Server.Rooms.RoomMgr - RoomMgr execute action error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Rooms.StartGameAction.Execute()
+   在 Game.Server.Rooms.RoomMgr.ExecuteActions()
+21:54:05,965 - [29] - ERROR - Game.Server.Rooms.RoomMgr - RoomMgr execute action error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Rooms.StartConsortiaBattleRoomAction.Execute()
+   在 Game.Server.Rooms.RoomMgr.ExecuteActions()

@@ -1,0 +1,27 @@
+18:09:47,296 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+18:09:47,844 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+18:09:47,892 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+18:09:47,893 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+18:09:47,893 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+18:09:47,894 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+18:09:47,894 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+18:09:47,894 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+18:09:47,911 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\136014.bomb
+18:22:26,471 - [130] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 121.34.222.98:16242)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendPlayerInfoHandler(UserGuildBattleInfo user, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+18:22:26,474 - [130] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 41 00 94 00 00 04 B0 00 00 00 00   q....A..........
+0010: 00 00 00 00 02                                    .....           
+
+18:22:26,510 - [130] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 121.34.222.98:16242)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendUpdateScore(UserGuildBattleInfo user, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+18:22:26,511 - [130] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 4A 00 94 00 00 04 B0 00 00 00 00   q....J..........
+0010: 00 00 00 00 0B                                    .....           
+

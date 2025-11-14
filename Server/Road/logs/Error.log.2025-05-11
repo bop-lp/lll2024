@@ -1,0 +1,31 @@
+23:39:37,191 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+23:39:37,322 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+23:39:37,322 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+23:39:37,322 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+23:39:37,322 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+23:39:37,323 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+23:39:37,323 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+23:43:32,279 - [30] - ERROR - Game.Logic.PVEGame - game ai script SessionPrepared error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.Messions.AC30001.OnPrepareNewSession()
+   在 Game.Logic.PVEGame.PrepareNewSession() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\PVEGame.cs:行号 778
+23:43:33,698 - [30] - ERROR - Game.Logic.PVEGame - System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.SendStartLoading(Int32 maxTime) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\BaseGame.cs:行号 2013
+   在 Game.Logic.PVEGame.StartLoading(Player np) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\PVEGame.cs:行号 900
+23:44:13,828 - [30] - ERROR - Game.Logic.PVEGame - game ai script SessionPrepared error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.Messions.AC30001.OnPrepareNewSession()
+   在 Game.Logic.PVEGame.PrepareNewSession() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\PVEGame.cs:行号 778
+23:44:14,755 - [30] - ERROR - Game.Logic.PVEGame - System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.SendStartLoading(Int32 maxTime) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\BaseGame.cs:行号 2013
+   在 Game.Logic.PVEGame.StartLoading(Player np) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\PVEGame.cs:行号 900
+23:44:26,340 - [30] - ERROR - Game.Logic.PVEGame - game ai script SessionPrepared error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.Messions.AC30001.OnPrepareNewSession()
+   在 Game.Logic.PVEGame.PrepareNewSession() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\PVEGame.cs:行号 778
+23:44:26,896 - [30] - ERROR - Game.Logic.PVEGame - System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.SendStartLoading(Int32 maxTime) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\BaseGame.cs:行号 2013
+   在 Game.Logic.PVEGame.StartLoading(Player np) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\PVEGame.cs:行号 900
+23:47:14,873 - [30] - ERROR - Game.Logic.PVEGame - game ai script Playing error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.Messions.AC30001.OnStartGame()
+   在 Game.Logic.PVEGame.PrepareNewGame() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\PVEGame.cs:行号 1031
+23:47:43,736 - [30] - ERROR - Game.Logic.PVEGame - game ai script Playing error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.Messions.AC30001.OnStartGame()
+   在 Game.Logic.PVEGame.PrepareNewGame() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\PVEGame.cs:行号 1031

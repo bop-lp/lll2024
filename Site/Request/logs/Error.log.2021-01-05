@@ -1,0 +1,64 @@
+2021-01-05 18:52:28,448 - [9] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DanDanTang\06. - Source\Bussiness\FeedbackBussiness.cs:行号 146
+2021-01-05 18:52:28,468 - [9] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 23
+2021-01-05 18:56:39,332 - [65] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DanDanTang\06. - Source\Bussiness\FeedbackBussiness.cs:行号 146
+2021-01-05 18:56:39,332 - [65] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 23
+2021-01-05 19:04:30,982 - [89] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DanDanTang\06. - Source\Bussiness\FeedbackBussiness.cs:行号 146
+2021-01-05 19:04:30,982 - [89] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 23
+2021-01-05 19:06:07,848 - [129] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DanDanTang\06. - Source\Bussiness\FeedbackBussiness.cs:行号 146
+2021-01-05 19:06:07,848 - [129] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 23
+2021-01-05 19:08:39,288 - [127] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DanDanTang\06. - Source\Bussiness\FeedbackBussiness.cs:行号 146
+2021-01-05 19:08:39,288 - [127] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 23
+2021-01-05 19:23:47,665 - [252] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DanDanTang\06. - Source\Bussiness\FeedbackBussiness.cs:行号 146
+2021-01-05 19:23:47,666 - [252] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 23
+2021-01-05 19:26:03,053 - [303] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DanDanTang\06. - Source\Bussiness\FeedbackBussiness.cs:行号 146
+2021-01-05 19:26:03,053 - [303] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 23
+2021-01-05 19:30:18,657 - [321] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DanDanTang\06. - Source\Bussiness\FeedbackBussiness.cs:行号 146
+2021-01-05 19:30:18,657 - [321] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 23

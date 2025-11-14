@@ -1,0 +1,33 @@
+19:28:23,873 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+19:28:24,437 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+19:28:24,483 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+19:28:24,483 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+19:28:24,484 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+19:28:24,484 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+19:28:24,484 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+19:28:24,484 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+19:28:24,505 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\136014.bomb
+19:28:25,191 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetTotemAll
+System.IndexOutOfRangeException: ID
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.ProduceBussiness.GetAllNewTotem()
+19:28:58,600 - [56] - ERROR - Game.Server.GameObjects.GamePlayer - Error Login!
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.Managers.TotemNewMgr.GetTotemProp(Int32 id, String typeOf, Double ratePlus)
+   在 Game.Server.GameUtils.PlayerEquipInventory.AddBaseTotemProperty(Int32 totemId, Int32& attack, Int32& defence, Int32& agility, Int32& lucky, Int32& blood)
+   在 Game.Server.GameUtils.PlayerEquipInventory.UpdatePlayerProperties()
+   在 Game.Server.GameObjects.GamePlayer.Login()
+19:29:23,068 - [57] - ERROR - Game.Server.GameObjects.GamePlayer - Error Login!
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.Managers.TotemNewMgr.GetTotemProp(Int32 id, String typeOf, Double ratePlus)
+   在 Game.Server.GameUtils.PlayerEquipInventory.AddBaseTotemProperty(Int32 totemId, Int32& attack, Int32& defence, Int32& agility, Int32& lucky, Int32& blood)
+   在 Game.Server.GameUtils.PlayerEquipInventory.UpdatePlayerProperties()
+   在 Game.Server.GameObjects.GamePlayer.Login()
+19:29:43,677 - [63] - ERROR - Game.Server.GameObjects.GamePlayer - Error Login!
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.Managers.TotemNewMgr.GetTotemProp(Int32 id, String typeOf, Double ratePlus)
+   在 Game.Server.GameUtils.PlayerEquipInventory.AddBaseTotemProperty(Int32 totemId, Int32& attack, Int32& defence, Int32& agility, Int32& lucky, Int32& blood)
+   在 Game.Server.GameUtils.PlayerEquipInventory.UpdatePlayerProperties()
+   在 Game.Server.GameObjects.GamePlayer.Login()

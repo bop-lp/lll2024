@@ -1,0 +1,33 @@
+20:00:00,944 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+20:00:01,530 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+20:00:01,576 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+20:00:01,577 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+20:00:01,577 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+20:00:01,578 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+20:00:01,578 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+20:00:01,578 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+20:00:01,599 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\136014.bomb
+2025-08-13 20:01:38,597 - [60] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenTwoTotemHandler  client: 171.116.206.117:26351)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.Managers.TotemNewMgr.GetTotemProp(Int32 id, String typeOf, Double ratePlus)
+   在 Game.Server.GameUtils.PlayerEquipInventory.AddBaseTotemProperty(Int32 totemId, Int32& attack, Int32& defence, Int32& agility, Int32& lucky, Int32& blood)
+   在 Game.Server.GameUtils.PlayerEquipInventory.UpdatePlayerProperties()
+   在 Game.Server.Packets.Client.OpenTwoTotemHandler.SendTotemInfo1(GamePlayer player)
+   在 Game.Server.Packets.Client.OpenTwoTotemHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+2025-08-13 20:01:38,610 - [60] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 47 02 B9 00 00 05 0E 00 00 00 00   q....G..........
+0010: 00 00 00 00 02                                    .....           
+
+20:02:55,340 - [48] - ERROR - Game.Server.GameObjects.GamePlayer - Error Login!
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.Managers.TotemNewMgr.GetTotemProp(Int32 id, String typeOf, Double ratePlus)
+   在 Game.Server.GameUtils.PlayerEquipInventory.AddBaseTotemProperty(Int32 totemId, Int32& attack, Int32& defence, Int32& agility, Int32& lucky, Int32& blood)
+   在 Game.Server.GameUtils.PlayerEquipInventory.UpdatePlayerProperties()
+   在 Game.Server.GameObjects.GamePlayer.Login()
+20:03:48,133 - [73] - ERROR - Game.Server.GameObjects.GamePlayer - Error Login!
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.Managers.TotemNewMgr.GetTotemProp(Int32 id, String typeOf, Double ratePlus)
+   在 Game.Server.GameUtils.PlayerEquipInventory.AddBaseTotemProperty(Int32 totemId, Int32& attack, Int32& defence, Int32& agility, Int32& lucky, Int32& blood)
+   在 Game.Server.GameUtils.PlayerEquipInventory.UpdatePlayerProperties()
+   在 Game.Server.GameObjects.GamePlayer.Login()

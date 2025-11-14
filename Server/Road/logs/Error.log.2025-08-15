@@ -1,0 +1,1805 @@
+20:55:14,916 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+20:55:15,502 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+20:55:15,548 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+20:55:15,548 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+20:55:15,549 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+20:55:15,549 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+20:55:15,549 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+20:55:15,549 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+20:55:15,571 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\136014.bomb
+20:57:20,291 - [44] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 123.168.78.154:4818)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+20:57:20,295 - [44] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 33 00 3F 00 00 00 C6 00 00 00 00   q....3.?........
+0010: 00 00 00 00 01 00 00 00 2C 00 00 00 0A            ........,....   
+
+20:57:38,899 - [70] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 123.168.78.154:4818)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+20:57:38,899 - [70] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 5B 00 3F 00 00 00 C6 00 00 00 00   q....[.?........
+0010: 00 00 00 00 01 00 00 00 2C 00 00 00 32            ........,...2   
+
+20:57:40,728 - [70] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 海海, player. : 795, add money : 144000
+20:58:30,112 - [73] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 113.101.41.48:53599)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+20:58:30,113 - [73] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 01 1E 00 F5 00 00 00 23 00 00 00 00   q..........#....
+0010: 00 00 00 00 00 00 00 0F                           ........        
+
+20:59:02,885 - [73] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 粥, player.gp : 250, add gp : 1600000  ======== gp > 100000
+21:00:15,995 - [79] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+21:00:22,538 - [70] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 183.152.13.27:53644)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:00:22,538 - [70] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 13 00 3F 00 00 00 10 00 00 00 00   q......?........
+0010: 00 00 00 00 01 00 00 00 1A 00 00 00 32            ............2   
+
+21:00:26,606 - [44] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 183.152.13.27:53644)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:00:26,607 - [44] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 14 00 3F 00 00 00 10 00 00 00 00   q......?........
+0010: 00 00 00 00 01 00 00 00 1B 00 00 00 32            ............2   
+
+21:01:15,302 - [96] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 果汁, player.gp : 2078729, add gp : 160000  ======== gp > 100000
+21:02:03,038 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+21:02:03,059 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+21:02:03,098 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+21:02:03,098 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+21:02:03,098 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+21:02:03,098 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+21:02:03,098 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+21:02:03,099 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+21:02:03,118 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\136014.bomb
+21:02:03,620 - [80] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 噶人, player.gp : 344433, add gp : 1340000  ======== gp > 100000
+2025-08-15 21:02:13,687 - [88] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : asd312, player.gp : 185979, add gp : 1560000  ======== gp > 100000
+21:02:18,586 - [94] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 124, player.gp : 79097, add gp : 1560000  ======== gp > 100000
+21:04:38,270 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+21:04:38,288 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+21:04:38,328 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+21:04:38,328 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+21:04:38,328 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+21:04:38,328 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+21:04:38,328 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+21:04:38,329 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+21:04:38,348 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\136014.bomb
+21:05:12,014 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+21:05:12,032 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+21:05:12,072 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+21:05:12,072 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+21:05:12,072 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+21:05:12,072 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+21:05:12,073 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+21:05:12,073 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+21:05:12,092 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\136014.bomb
+21:05:15,988 - [64] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+21:06:23,518 - [108] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 嘿嘿嘿, player. : 605, add money : 180000
+21:10:05,149 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 111.49.93.168:17691)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:10:05,150 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 1B 00 31 00 00 00 71 00 00 00 00   q..#...1...q....
+0010: 00 00 00 00 05 00 00 00 00 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:10:11,880 - [126] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 111.49.93.168:17691)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:10:11,881 - [126] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 1C 00 31 00 00 00 71 00 00 00 00   q..#...1...q....
+0010: 00 00 00 00 05 00 00 00 00 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:10:16,022 - [57] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+21:10:58,947 - [122] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 111.49.93.168:17691)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:10:58,948 - [122] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 29 00 31 00 00 00 71 00 00 00 00   q..#.).1...q....
+0010: 00 00 00 00 05 00 00 00 0D 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:10:59,466 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 111.49.93.168:17691)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:10:59,466 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 22 00 31 00 00 00 71 00 00 00 00   q..#.".1...q....
+0010: 00 00 00 00 05 00 00 00 06 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:13:58,770 - [111] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 浩哲一哥, player. : 112802, add money : 400000
+2025-08-15 21:14:18,801 - [121] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 223.8.82.251:8911)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+2025-08-15 21:14:18,802 - [121] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 01 7F 00 F5 00 00 00 04 00 00 00 00   q..............
+0010: 00 00 00 00 00 00 00 0F                           ........        
+
+21:15:16,035 - [100] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+21:15:31,239 - [124] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 摆摊丶卖回忆, player. : 6711, add money : 500000
+21:17:09,282 - [111] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 223.160.237.196:57358)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:17:09,283 - [111] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 02 25 00 F5 00 00 00 AA 00 00 00 00   q....%..........
+0010: 00 00 00 00 00 00 00 0F                           ........        
+
+21:17:46,945 - [124] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 金次次, player. : 12713, add money : 500000
+21:18:01,133 - [124] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 旺仔小乔, player.gp : 21166, add gp : 1580000  ======== gp > 100000
+21:18:14,752 - [121] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 果汁, player. : 3148220, add money : 2000000
+21:18:25,265 - [109] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 寞殇, player. : 68200, add money : 500000
+2025-08-15 21:19:40,784 - [120] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 120.206.24.204:25254)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+2025-08-15 21:19:40,785 - [120] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 50 00 31 00 00 00 19 00 00 00 00   q..#.P.1........
+0010: 00 00 00 00 05 00 00 00 0C 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:19:51,197 - [123] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 果汁, player. : 5357220, add money : 117500
+21:19:54,027 - [121] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 果汁, player. : 5474720, add money : 105500
+21:20:16,046 - [112] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+21:20:43,172 - [84] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : Toyya, player. : 158003, add money : 1000000
+21:22:40,385 - [128] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花花, player. : 357727, add money : 400000
+21:23:12,615 - [69] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 冷酷小胖墩, player. : 1242, add money : 500000
+21:24:28,124 - [70] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 粥, player. : 40000, add money : 1000000
+21:25:10,008 - [69] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : panghu, player. : 8639015, remove money : 300000
+21:25:16,061 - [76] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+21:25:44,756 - [85] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 223.160.237.196:57358)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:25:44,756 - [85] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 55 00 31 00 00 00 AA 00 00 00 00   q..#.U.1........
+0010: 00 00 00 00 05 00 00 00 01 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:25:54,251 - [104] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 粥, player. : 1040000, add money : 330000
+21:26:10,017 - [104] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 海海, player. : 795, add money : 300000
+21:26:15,366 - [104] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 公安, player. : 100402, add money : 900000
+21:26:31,305 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 120.208.124.137:14394)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:26:31,306 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 38 00 3F 00 00 00 39 00 00 00 00   q....8.?...9....
+0010: 00 00 00 00 01 00 00 00 16 00 00 00 32            ............2   
+
+2025-08-15 21:26:42,910 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 61.164.235.66:58485)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+2025-08-15 21:26:42,911 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 01 3F 00 F5 00 00 01 43 00 00 00 00   q....?.....C....
+0010: 00 00 00 00 00 00 00 0F                           ........        
+
+21:26:47,679 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 120.206.24.204:24730)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:26:47,679 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 01 09 00 F5 00 00 00 19 00 00 00 00   q...............
+0010: 00 00 00 00 00 00 00 04                           ........        
+
+2025-08-15 21:28:22,449 - [128] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 九言, player. : 1363, add money : 500000
+21:29:02,200 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 117.143.5.245:13016)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:29:02,200 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 0F 00 3F 00 00 00 83 00 00 00 00   q......?........
+0010: 00 00 00 00 01 00 00 00 23 00 00 00 32            ........#...2   
+
+21:29:29,143 - [70] - ERROR - Game.Server.GameServer - RsaCryptor
+System.Security.Cryptography.CryptographicException: 不正确的数据。
+
+   在 System.Security.Cryptography.CryptographicException.ThrowCryptographicException(Int32 hr)
+   在 System.Security.Cryptography.RSACryptoServiceProvider.DecryptKey(SafeKeyHandle pKeyContext, Byte[] pbEncryptedKey, Int32 cbEncryptedKey, Boolean fOAEP, ObjectHandleOnStack ohRetDecryptedKey)
+   在 System.Security.Cryptography.RSACryptoServiceProvider.Decrypt(Byte[] rgb, Boolean fOAEP)
+   在 Game.Server.Packets.Client.UserLoginHandler.HandlePacket(GameClient client, GSPacketIn packet)
+21:30:05,603 - [69] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 十七公分, player. : 1072462, add money : 1000000
+21:30:16,084 - [103] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+21:31:44,374 - [135] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 111.55.13.161:50352)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:31:44,375 - [135] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 2F 00 3F 00 00 00 1D 00 00 00 00   q..../.?........
+0010: 00 00 00 00 01 00 00 00 29 00 00 00 32            ........)...2   
+
+21:32:10,445 - [108] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 安沐辰, player. : 196401, add money : 500000
+21:33:23,876 - [123] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 重塑, player. : 172748, add money : 330000
+2025-08-15 21:33:38,695 - [81] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 重塑, player. : 502748, add money : 500000
+21:35:09,533 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 海海, player. : 300795, add money : 500000
+21:35:16,087 - [103] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+21:35:32,175 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 11s18, player.gp : 1100, add gp : 1600000  ======== gp > 100000
+21:36:42,089 - [80] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xh1, player. : 100, add money : 500000
+21:37:13,279 - [134] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xh1, player. : 500100, remove money : 500100
+21:37:44,065 - [134] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : lx, player. : 409451, add money : 500100
+21:38:04,428 - [134] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 桐谷华, player. : 274406, add money : 1000000
+21:38:14,122 - [130] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:12924)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:38:14,123 - [130] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 45 00 31 00 00 00 83 00 00 00 00   q..#.E.1........
+0010: 00 00 00 00 05 00 00 00 17 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:38:15,097 - [81] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:12924)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:38:15,097 - [81] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 44 00 31 00 00 00 83 00 00 00 00   q..#.D.1........
+0010: 00 00 00 00 05 00 00 00 16 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:38:15,498 - [134] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:12924)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:38:15,499 - [134] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 45 00 31 00 00 00 83 00 00 00 00   q..#.E.1........
+0010: 00 00 00 00 05 00 00 00 17 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:38:15,658 - [134] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:12924)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:38:15,658 - [134] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 45 00 31 00 00 00 83 00 00 00 00   q..#.E.1........
+0010: 00 00 00 00 05 00 00 00 17 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:38:15,826 - [101] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:12924)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:38:15,827 - [101] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 45 00 31 00 00 00 83 00 00 00 00   q..#.E.1........
+0010: 00 00 00 00 05 00 00 00 17 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:38:16,587 - [123] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:12924)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:38:16,588 - [123] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 45 00 31 00 00 00 83 00 00 00 00   q..#.E.1........
+0010: 00 00 00 00 05 00 00 00 17 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:38:16,744 - [101] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:12924)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:38:16,745 - [101] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 45 00 31 00 00 00 83 00 00 00 00   q..#.E.1........
+0010: 00 00 00 00 05 00 00 00 17 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:38:16,898 - [123] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:12924)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:38:16,898 - [123] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 45 00 31 00 00 00 83 00 00 00 00   q..#.E.1........
+0010: 00 00 00 00 05 00 00 00 17 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:38:18,332 - [129] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:12924)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:38:18,333 - [129] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 49 00 31 00 00 00 83 00 00 00 00   q..#.I.1........
+0010: 00 00 00 00 05 00 00 00 15 00 FF FF FF FF 00 00   ................
+0020: 00 08 00                                          ...             
+
+21:38:18,494 - [129] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:12924)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:38:18,495 - [129] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 49 00 31 00 00 00 83 00 00 00 00   q..#.I.1........
+0010: 00 00 00 00 05 00 00 00 15 00 FF FF FF FF 00 00   ................
+0020: 00 08 00                                          ...             
+
+21:38:19,226 - [130] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:12924)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:38:19,226 - [130] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 3B 00 31 00 00 00 83 00 00 00 00   q..#.;.1........
+0010: 00 00 00 00 05 00 00 00 0D 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:38:23,164 - [130] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:12924)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:38:23,165 - [130] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 49 00 31 00 00 00 83 00 00 00 00   q..#.I.1........
+0010: 00 00 00 00 05 00 00 00 15 00 FF FF FF FF 00 00   ................
+0020: 00 08 00                                          ...             
+
+21:38:23,323 - [130] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:12924)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:38:23,323 - [130] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 49 00 31 00 00 00 83 00 00 00 00   q..#.I.1........
+0010: 00 00 00 00 05 00 00 00 15 00 FF FF FF FF 00 00   ................
+0020: 00 08 00                                          ...             
+
+21:39:20,365 - [137] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 天秘宝哇, player. : 321928, add money : 1000000
+21:39:36,957 - [101] - ERROR - Game.Server.GameServer - RsaCryptor
+System.Security.Cryptography.CryptographicException: 不正确的数据。
+
+   在 System.Security.Cryptography.CryptographicException.ThrowCryptographicException(Int32 hr)
+   在 System.Security.Cryptography.RSACryptoServiceProvider.DecryptKey(SafeKeyHandle pKeyContext, Byte[] pbEncryptedKey, Int32 cbEncryptedKey, Boolean fOAEP, ObjectHandleOnStack ohRetDecryptedKey)
+   在 System.Security.Cryptography.RSACryptoServiceProvider.Decrypt(Byte[] rgb, Boolean fOAEP)
+   在 Game.Server.Packets.Client.UserLoginHandler.HandlePacket(GameClient client, GSPacketIn packet)
+21:39:48,790 - [80] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : tret6, player.gp : 250, add gp : 1600000  ======== gp > 100000
+21:39:49,386 - [80] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 龟龟, player. : 13350, add money : 500000
+21:40:16,094 - [113] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+21:40:26,203 - [80] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : cxvcx12, player.gp : 250, add gp : 1600000  ======== gp > 100000
+21:41:20,915 - [101] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 453f, player.gp : 250, add gp : 1600000  ======== gp > 100000
+21:44:04,128 - [50] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player. : 842, add money : 500000
+21:44:58,776 - [95] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 1.85.139.237:63641)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:44:58,788 - [95] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 02 4E 00 F5 00 00 00 DE 00 00 00 00   q....N..........
+0010: 00 00 00 00 00 00 00 04                           ........        
+
+21:44:59,006 - [101] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 嘿嘿嘿, player. : 194103, add money : 330000
+21:45:16,116 - [77] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+21:46:18,007 - [85] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:13185)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:46:18,008 - [85] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 37 00 31 00 00 00 83 00 00 00 00   q..#.7.1........
+0010: 00 00 00 00 05 00 00 00 09 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:46:18,518 - [85] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:13185)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:46:18,518 - [85] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 3E 00 31 00 00 00 83 00 00 00 00   q..#.>.1........
+0010: 00 00 00 00 05 00 00 00 0D 01 FF FF FF FF 00 00   ................
+0020: 00 04 00                                          ...             
+
+21:46:19,950 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:13185)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:46:19,951 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 42 00 31 00 00 00 83 00 00 00 00   q..#.B.1........
+0010: 00 00 00 00 05 00 00 00 14 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:46:20,108 - [95] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:13185)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:46:20,108 - [95] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 42 00 31 00 00 00 83 00 00 00 00   q..#.B.1........
+0010: 00 00 00 00 05 00 00 00 14 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:46:21,788 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:13185)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:46:21,789 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 42 00 31 00 00 00 83 00 00 00 00   q..#.B.1........
+0010: 00 00 00 00 05 00 00 00 14 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:46:21,931 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.143.5.245:13185)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:46:21,932 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 42 00 31 00 00 00 83 00 00 00 00   q..#.B.1........
+0010: 00 00 00 00 05 00 00 00 14 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+2025-08-15 21:46:26,790 - [95] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 阿啦鱼鱼, player. : 21703, add money : 500000
+21:47:15,134 - [85] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 摆摊丶卖回忆, player.gp : 3650336, add gp : 120000  ======== gp > 100000
+21:48:08,165 - [44] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 61.53.78.10:8873)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:48:08,166 - [44] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 28 00 3F 00 00 01 5C 00 00 00 00   q....(.?...\....
+0010: 00 00 00 00 01 00 00 00 0E 00 00 00 06            .............   
+
+21:48:44,108 - [126] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 周周, player. : 9688, add money : 500000
+21:48:55,580 - [88] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 61.53.78.10:8873)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:48:55,581 - [88] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 60 00 3F 00 00 01 5C 00 00 00 00   q....`.?...\....
+0010: 00 00 00 00 01 00 00 00 1A 00 00 00 32            ............2   
+
+2025-08-15 21:49:44,668 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 120.206.24.204:23942)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+2025-08-15 21:49:44,668 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 01 09 00 F5 00 00 00 19 00 00 00 00   q...............
+0010: 00 00 00 00 00 00 00 04                           ........        
+
+21:50:16,132 - [68] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+2025-08-15 21:52:02,945 - [73] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 欲梦子, player. : 355989, add money : 500000
+21:52:09,864 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 221.215.8.205:55898)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:52:09,864 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 2E 02 B7 00 00 01 54 00 00 00 00   q..........T....
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+21:52:09,949 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 221.215.8.205:55898)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:52:09,949 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 06 02 B7 00 00 01 54 00 00 00 00   q..........T....
+0010: 00 00 00 00 01                                    .....           
+
+21:52:36,977 - [88] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 小可, player. : 116177, add money : 400000
+21:53:07,823 - [126] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 183.247.21.155:2313)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:53:07,823 - [126] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 19 00 3F 00 00 00 05 00 00 00 00   q......?........
+0010: 00 00 00 00 01 00 00 00 2B 00 00 00 32            ........+...2   
+
+21:55:16,129 - [118] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+21:55:50,804 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 101.19.113.33:10780)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:55:50,805 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 7C 00 3F 00 00 00 A4 00 00 00 00   q....|.?........
+0010: 00 00 00 00 01 00 00 00 0D 00 00 00 14            .............   
+
+21:56:04,677 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 14.19.76.202:39697)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+21:56:04,677 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 13 00 31 00 00 00 5A 00 00 00 00   q..#...1...Z....
+0010: 00 00 00 00 05 00 00 00 0E 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+21:56:34,179 - [99] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 大大怪将军, player. : 5623, add money : 500000
+2025-08-15 21:57:21,829 - [133] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 117.165.213.168:52284)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+2025-08-15 21:57:21,829 - [133] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 2A 00 3F 00 00 00 11 00 00 00 00   q....*.?........
+0010: 00 00 00 00 01 00 00 00 30 00 00 00 32            ........0...2   
+
+21:58:11,747 - [73] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 西瓜, player.gp : 250, add gp : 1600000  ======== gp > 100000
+22:00:16,137 - [114] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+22:00:46,125 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 14.19.76.202:40189)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:00:46,125 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 0A 00 31 00 00 00 5A 00 00 00 00   q..#...1...Z....
+0010: 00 00 00 00 05 00 00 00 06 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:02:34,720 - [104] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 摆摊丶卖回忆, player.gp : 3892336, add gp : 140000  ======== gp > 100000
+22:04:10,080 - [87] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 14.19.76.202:40529)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:04:10,081 - [87] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 08 00 31 00 00 00 5A 00 00 00 00   q..#...1...Z....
+0010: 00 00 00 00 05 00 00 00 04 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:05:16,149 - [77] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+22:05:25,628 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 223.65.38.21:1829)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:05:25,628 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 28 00 31 00 00 00 7C 00 00 00 00   q..#.(.1...|....
+0010: 00 00 00 00 05 00 00 00 01 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:07:35,531 - [98] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 221.215.8.205:55898)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:07:35,532 - [98] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 01 50 00 F5 00 00 01 54 00 00 00 00   q....P.....T....
+0010: 00 00 00 00 00 00 00 0F                           ........        
+
+22:09:49,652 - [75] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 36.148.135.111:8492)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:09:49,653 - [75] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 4C 00 3F 00 00 00 BE 00 00 00 00   q....L.?........
+0010: 00 00 00 00 01 00 00 00 25 00 00 00 32            ........%...2   
+
+22:10:00,431 - [128] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 拥有不是幸福, player.gp : 101300, add gp : 200000  ======== gp > 100000
+22:10:16,166 - [116] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+22:11:02,915 - [104] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 西瓜, player. : 0, add money : 330000
+22:11:06,523 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 61.164.235.66:60473)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:11:06,524 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 7B 00 31 00 00 01 43 00 00 00 00   q..#.{.1...C....
+0010: 00 00 00 00 05 00 00 00 06 00 FF FF FF FF 00 00   ................
+0020: 00 08 00                                          ...             
+
+22:11:06,672 - [98] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 61.164.235.66:60473)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:11:06,672 - [98] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 7B 00 31 00 00 01 43 00 00 00 00   q..#.{.1...C....
+0010: 00 00 00 00 05 00 00 00 06 00 FF FF FF FF 00 00   ................
+0020: 00 08 00                                          ...             
+
+22:11:07,418 - [75] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 61.164.235.66:60473)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:11:07,419 - [75] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 7B 00 31 00 00 01 43 00 00 00 00   q..#.{.1...C....
+0010: 00 00 00 00 05 00 00 00 06 00 FF FF FF FF 00 00   ................
+0020: 00 08 00                                          ...             
+
+22:11:07,584 - [98] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 61.164.235.66:60473)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:11:07,584 - [98] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 7B 00 31 00 00 01 43 00 00 00 00   q..#.{.1...C....
+0010: 00 00 00 00 05 00 00 00 06 00 FF FF FF FF 00 00   ................
+0020: 00 08 00                                          ...             
+
+22:11:07,728 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 61.164.235.66:60473)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:11:07,728 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 7B 00 31 00 00 01 43 00 00 00 00   q..#.{.1...C....
+0010: 00 00 00 00 05 00 00 00 06 00 FF FF FF FF 00 00   ................
+0020: 00 08 00                                          ...             
+
+22:11:07,875 - [98] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 61.164.235.66:60473)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:11:07,875 - [98] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 7B 00 31 00 00 01 43 00 00 00 00   q..#.{.1...C....
+0010: 00 00 00 00 05 00 00 00 06 00 FF FF FF FF 00 00   ................
+0020: 00 08 00                                          ...             
+
+22:11:08,025 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 61.164.235.66:60473)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:11:08,026 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 7B 00 31 00 00 01 43 00 00 00 00   q..#.{.1...C....
+0010: 00 00 00 00 05 00 00 00 06 00 FF FF FF FF 00 00   ................
+0020: 00 08 00                                          ...             
+
+22:11:09,206 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 61.164.235.66:60473)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:11:09,207 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 07 00 31 00 00 01 43 00 00 00 00   q..#...1...C....
+0010: 00 00 00 00 05 00 00 00 15 00 FF FF FF FF 00 00   ................
+0020: 00 05 00                                          ...             
+
+22:11:09,357 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 61.164.235.66:60473)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:11:09,357 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 07 00 31 00 00 01 43 00 00 00 00   q..#...1...C....
+0010: 00 00 00 00 05 00 00 00 15 00 FF FF FF FF 00 00   ................
+0020: 00 05 00                                          ...             
+
+22:11:12,863 - [133] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 61.164.235.66:60473)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:11:12,864 - [133] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 7D 00 31 00 00 01 43 00 00 00 00   q..#.}.1...C....
+0010: 00 00 00 00 05 00 00 00 0E 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:11:13,412 - [126] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 61.164.235.66:60473)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:11:13,413 - [126] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 7A 00 31 00 00 01 43 00 00 00 00   q..#.z.1...C....
+0010: 00 00 00 00 05 00 00 00 0B 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:11:51,624 - [98] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 36.132.139.136:7197)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:11:51,625 - [98] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 01 07 00 F5 00 00 00 0C 00 00 00 00   q...............
+0010: 00 00 00 00 00 00 00 0F                           ........        
+
+22:13:38,873 - [75] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : ewr4c, player.gp : 250, add gp : 1600000  ======== gp > 100000
+22:13:59,576 - [133] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : panghu, player. : 8331260, remove money : 150000
+22:14:46,030 - [126] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 3243d, player.gp : 250, add gp : 1600000  ======== gp > 100000
+2025-08-15 22:14:47,722 - [133] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 桐谷华, player.gp : 4732234, add gp : 120000  ======== gp > 100000
+22:15:01,757 - [133] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 九言, player. : 272663, add money : 150000
+22:15:16,171 - [57] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+22:15:33,799 - [132] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : panghu, player. : 8180260, remove money : 300000
+22:15:35,217 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 61.53.78.10:8873)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:15:35,218 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 0C 00 31 00 00 01 5C 00 00 00 00   q..#...1...\....
+0010: 00 00 00 00 05 00 00 00 00 00 FF FF FF FF 00 00   ................
+0020: 00 06 00                                          ...             
+
+22:15:35,629 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 61.53.78.10:8873)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:15:35,630 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 0C 00 31 00 00 01 5C 00 00 00 00   q..#...1...\....
+0010: 00 00 00 00 05 00 00 00 04 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:16:08,036 - [90] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : sadsa2, player.gp : 250, add gp : 1600000  ======== gp > 100000
+22:16:17,614 - [75] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 14.216.83.139:9555)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:16:17,614 - [75] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 02 32 00 F5 00 00 00 B7 00 00 00 00   q....2..........
+0010: 00 00 00 00 00 00 00 0F                           ........        
+
+22:17:02,450 - [75] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 安沐辰, player. : 699201, add money : 300000
+22:17:19,125 - [88] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 安沐辰, player. : 999201, add money : 500000
+22:17:39,865 - [88] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 睡不醒, player. : 1527523, add money : 2000000
+22:18:13,360 - [133] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 120.206.24.204:23942)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:18:13,361 - [133] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 4F 00 31 00 00 00 19 00 00 00 00   q..#.O.1........
+0010: 00 00 00 00 05 00 00 00 0C 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:18:57,646 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 120.206.24.204:23942)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:18:57,647 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 4D 00 31 00 00 00 19 00 00 00 00   q..#.M.1........
+0010: 00 00 00 00 05 00 00 00 0A 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:19:03,156 - [75] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 芙芙, player. : 101700, add money : 400000
+22:19:50,884 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 120.206.24.204:23942)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:19:50,885 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 53 00 31 00 00 00 19 00 00 00 00   q..#.S.1........
+0010: 00 00 00 00 05 00 00 00 10 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:20:11,588 - [132] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 36.148.135.111:8492)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:20:11,589 - [132] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 4C 00 3F 00 00 00 BE 00 00 00 00   q....L.?........
+0010: 00 00 00 00 01 00 00 00 25 00 00 00 32            ........%...2   
+
+22:20:16,169 - [48] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+22:20:23,313 - [75] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 36.148.135.111:8492)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:20:23,314 - [75] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 02 17 02 B7 00 00 00 BE 00 00 00 00   q...............
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+22:20:23,379 - [75] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 36.148.135.111:8492)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:20:23,380 - [75] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 6F 02 B7 00 00 00 BE 00 00 00 00   q....o..........
+0010: 00 00 00 00 01                                    .....           
+
+22:20:45,125 - [132] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 120.206.24.204:23942)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:20:45,126 - [132] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 4F 00 31 00 00 00 19 00 00 00 00   q..#.O.1........
+0010: 00 00 00 00 05 00 00 00 09 01 FF FF FF FF 00 00   ................
+0020: 00 03 00                                          ...             
+
+2025-08-15 22:21:11,790 - [88] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 阿啦鱼鱼, player. : 534137, add money : 520000
+22:23:49,388 - [44] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 拥有不是幸福, player.gp : 561300, add gp : 400000  ======== gp > 100000
+22:24:00,024 - [104] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 拥有不是幸福, player.gp : 961300, add gp : 640000  ======== gp > 100000
+22:24:50,098 - [132] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 36.132.139.136:7197)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:24:50,098 - [132] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 46 00 31 00 00 00 0C 00 00 00 00   q..#.F.1........
+0010: 00 00 00 00 05 00 00 00 0F 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:24:50,234 - [132] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 36.132.139.136:7197)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:24:50,235 - [132] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 46 00 31 00 00 00 0C 00 00 00 00   q..#.F.1........
+0010: 00 00 00 00 05 00 00 00 0F 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:24:51,485 - [126] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 36.132.139.136:7197)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:24:51,486 - [126] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 49 00 31 00 00 00 0C 00 00 00 00   q..#.I.1........
+0010: 00 00 00 00 05 00 00 00 12 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:24:51,858 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 36.132.139.136:7197)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:24:51,859 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 46 00 31 00 00 00 0C 00 00 00 00   q..#.F.1........
+0010: 00 00 00 00 05 00 00 00 0F 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:25:16,175 - [63] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+22:27:36,341 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 111.55.13.161:50352)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:27:36,342 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 01 0D 00 F5 00 00 00 1D 00 00 00 00   q...............
+0010: 00 00 00 00 00 00 00 04                           ........        
+
+22:28:00,154 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.EquipRetrieveHandler  client: 183.152.13.27:64741)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.EquipRetrieveHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:28:00,154 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 14 01 65 00 DE 00 00 00 10 00 00 00 00   q....e..........
+0010: 00 00 00 00                                       ....            
+
+22:28:34,668 - [133] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 61.53.78.10:10238)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:28:34,668 - [133] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 57 00 3F 00 00 01 5C 00 00 00 00   q....W.?...\....
+0010: 00 00 00 00 01 00 00 00 22 00 00 00 21            ........"...!   
+
+22:28:37,734 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 61.53.78.10:10238)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:28:37,735 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 69 00 3F 00 00 01 5C 00 00 00 00   q....i.?...\....
+0010: 00 00 00 00 01 00 00 00 23 00 00 00 32            ........#...2   
+
+2025-08-15 22:28:58,392 - [128] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : panghu, player. : 7884138, remove money : 200000
+22:29:22,914 - [133] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 223.65.38.21:1829)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:29:22,915 - [133] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 36 00 31 00 00 00 7C 00 00 00 00   q..#.6.1...|....
+0010: 00 00 00 00 05 00 00 00 0F 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:30:16,163 - [105] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+2025-08-15 22:30:53,797 - [128] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 欲梦子, player. : 857930, add money : 200000
+22:31:40,818 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 119.117.196.148:52310)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:31:40,819 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 3A 02 B7 00 00 01 60 00 00 00 00   q....:.....`....
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+22:31:40,856 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 119.117.196.148:52310)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:31:40,856 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 12 02 B7 00 00 01 60 00 00 00 00   q..........`....
+0010: 00 00 00 00 01                                    .....           
+
+22:31:42,112 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 119.117.196.148:52310)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaVotePlayerInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:31:42,113 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 13 02 B7 00 00 01 60 00 00 00 00   q..........`....
+0010: 00 00 00 00 02                                    .....           
+
+22:31:42,711 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 119.117.196.148:52310)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:31:42,711 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 3A 02 B7 00 00 01 60 00 00 00 00   q....:.....`....
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+22:31:46,429 - [126] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 119.117.196.148:52310)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:31:46,429 - [126] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 3A 02 B7 00 00 01 60 00 00 00 00   q....:.....`....
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+22:31:46,430 - [75] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 119.117.196.148:52310)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:31:46,431 - [75] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 12 02 B7 00 00 01 60 00 00 00 00   q..........`....
+0010: 00 00 00 00 01                                    .....           
+
+22:31:59,508 - [132] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : panghu, player. : 7682264, remove money : 200000
+22:32:23,885 - [44] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 77, player. : 1999454, add money : 200000
+22:35:16,187 - [71] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+22:35:50,883 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 183.134.206.125:14556)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendPlayerInfoHandler(UserGuildBattleInfo user, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:35:50,883 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 6F 00 94 00 00 01 61 00 00 00 00   q....o.....a....
+0010: 00 00 00 00 02                                    .....           
+
+22:35:50,926 - [44] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 183.134.206.125:14556)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendUpdateScore(UserGuildBattleInfo user, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:35:50,927 - [44] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 78 00 94 00 00 01 61 00 00 00 00   q....x.....a....
+0010: 00 00 00 00 0B                                    .....           
+
+22:35:55,517 - [132] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 183.134.206.125:14556)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:35:55,518 - [132] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 3B 02 B7 00 00 01 61 00 00 00 00   q....;.....a....
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+22:35:55,588 - [132] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 183.134.206.125:14556)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:35:55,588 - [132] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 13 02 B7 00 00 01 61 00 00 00 00   q..........a....
+0010: 00 00 00 00 01                                    .....           
+
+22:37:23,707 - [132] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 亿, player.gp : 250, add gp : 1600000  ======== gp > 100000
+2025-08-15 22:37:28,658 - [90] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : Autumn, player.gp : 391, add gp : 1600000  ======== gp > 100000
+22:37:29,716 - [132] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 万, player.gp : 250, add gp : 1600000  ======== gp > 100000
+2025-08-15 22:37:45,364 - [90] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:37:46,000 - [132] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 冉冉, player.gp : 3299799, add gp : 440000  ======== gp > 100000
+22:37:46,449 - [104] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:37:46,881 - [99] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:37:47,075 - [133] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:37:47,218 - [75] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:37:47,340 - [75] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:38:04,059 - [90] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 千, player.gp : 250, add gp : 1600000  ======== gp > 100000
+22:38:54,028 - [133] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:38:54,990 - [133] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:39:07,801 - [104] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:39:07,885 - [90] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:39:44,975 - [104] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:39:46,549 - [90] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:39:47,622 - [104] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:39:48,532 - [44] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:39:49,078 - [44] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:39:49,312 - [80] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:39:49,525 - [90] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:39:49,784 - [80] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:39:51,732 - [80] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:39:52,470 - [80] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:39:52,876 - [132] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:39:54,315 - [75] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:40:16,206 - [105] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+22:41:17,022 - [75] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 冉冉, player. : 8440, remove RichesOffer : 2500
+22:41:26,815 - [80] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 冉冉, player. : 7190, remove RichesOffer : 2500
+22:41:38,264 - [99] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 冉冉, player. : 5940, remove RichesOffer : 1500
+22:44:35,870 - [75] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.129.40.177:20217)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:44:35,871 - [75] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 71 00 31 00 00 00 37 00 00 00 00   q..#.q.1...7....
+0010: 00 00 00 00 05 00 00 00 0F 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:44:37,066 - [44] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.129.40.177:20217)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:44:37,067 - [44] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 71 00 31 00 00 00 37 00 00 00 00   q..#.q.1...7....
+0010: 00 00 00 00 05 00 00 00 0F 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:44:37,289 - [80] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.129.40.177:20217)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:44:37,291 - [80] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 71 00 31 00 00 00 37 00 00 00 00   q..#.q.1...7....
+0010: 00 00 00 00 05 00 00 00 0F 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:44:44,306 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.129.40.177:20217)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:44:44,307 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 71 00 31 00 00 00 37 00 00 00 00   q..#.q.1...7....
+0010: 00 00 00 00 05 00 00 00 0F 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:44:44,494 - [75] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.129.40.177:20217)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:44:44,495 - [75] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 71 00 31 00 00 00 37 00 00 00 00   q..#.q.1...7....
+0010: 00 00 00 00 05 00 00 00 0F 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:44:45,651 - [132] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.129.40.177:20217)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:44:45,652 - [132] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 71 00 31 00 00 00 37 00 00 00 00   q..#.q.1...7....
+0010: 00 00 00 00 05 00 00 00 0F 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:44:49,054 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.129.40.177:20217)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:44:49,055 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 71 00 31 00 00 00 37 00 00 00 00   q..#.q.1...7....
+0010: 00 00 00 00 05 00 00 00 0F 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:44:49,211 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.129.40.177:20217)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:44:49,212 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 71 00 31 00 00 00 37 00 00 00 00   q..#.q.1...7....
+0010: 00 00 00 00 05 00 00 00 0F 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:44:53,114 - [104] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : panghu, player. : 7477379, add money : 2000000
+22:45:16,211 - [115] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+22:45:21,424 - [132] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 重塑, player. : 953793, add money : 130000
+22:45:27,386 - [80] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 重塑, player. : 1083793, add money : 103500
+22:45:40,703 - [80] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 113.250.235.109:15256)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:45:40,704 - [80] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 01 6E 00 F5 00 00 00 7E 00 00 00 00   q....n.....~....
+0010: 00 00 00 00 00 00 00 04                           ........        
+
+22:49:43,788 - [86] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 221.130.54.184:24033)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:49:43,789 - [86] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 02 01 02 B7 00 00 00 A8 00 00 00 00   q...............
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+22:49:43,823 - [86] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 221.130.54.184:24033)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:49:43,823 - [86] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 59 02 B7 00 00 00 A8 00 00 00 00   q....Y..........
+0010: 00 00 00 00 01                                    .....           
+
+22:49:46,919 - [92] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 重塑, player.gp : 2563033, add gp : 300000  ======== gp > 100000
+22:49:51,670 - [94] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.129.40.177:19489)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:49:51,672 - [94] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 77 00 31 00 00 00 37 00 00 00 00   q..#.w.1...7....
+0010: 00 00 00 00 05 00 00 00 15 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:49:51,832 - [106] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.129.40.177:19489)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:49:51,833 - [106] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 77 00 31 00 00 00 37 00 00 00 00   q..#.w.1...7....
+0010: 00 00 00 00 05 00 00 00 15 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:49:52,149 - [47] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 117.129.40.177:19489)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:49:52,150 - [47] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 77 00 31 00 00 00 37 00 00 00 00   q..#.w.1...7....
+0010: 00 00 00 00 05 00 00 00 15 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:50:16,227 - [68] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+22:50:39,816 - [106] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 117.129.40.177:19581)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:50:39,817 - [106] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 01 32 00 F5 00 00 00 37 00 00 00 00   q....2.....7....
+0010: 00 00 00 00 00 00 00 0F                           ........        
+
+22:54:07,946 - [94] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 4321sz, player.gp : 250, add gp : 1600000  ======== gp > 100000
+22:54:11,675 - [50] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 77, player. : 2199754, add money : 1000000
+22:54:12,904 - [120] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 36.148.135.111:8868)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:54:12,905 - [120] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 6B 00 31 00 00 00 BE 00 00 00 00   q..#.k.1........
+0010: 00 00 00 00 05 00 00 00 02 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:55:16,228 - [105] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+22:55:18,497 - [120] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 221.215.8.205:55308)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:55:18,497 - [120] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 40 00 3F 00 00 01 54 00 00 00 00   q....@.?...T....
+0010: 00 00 00 00 01 00 00 00 02 00 00 00 32            ............2   
+
+22:55:27,678 - [106] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 221.215.8.205:55308)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:55:27,679 - [106] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 3E 00 3F 00 00 01 54 00 00 00 00   q....>.?...T....
+0010: 00 00 00 00 01 00 00 00 01 00 00 00 31            ............1   
+
+22:55:32,770 - [94] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 221.215.8.205:55308)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:55:32,770 - [94] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 3E 00 3F 00 00 01 54 00 00 00 00   q....>.?...T....
+0010: 00 00 00 00 01 00 00 00 00 00 00 00 32            ............2   
+
+22:55:38,935 - [50] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : eqwecf1, player.gp : 250, add gp : 1600000  ======== gp > 100000
+22:56:10,768 - [124] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 223.65.38.21:1829)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:56:10,769 - [124] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 32 00 31 00 00 00 7C 00 00 00 00   q..#.2.1...|....
+0010: 00 00 00 00 05 00 00 00 0C 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+22:57:00,820 - [124] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 117.188.120.62:7607)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+22:57:00,821 - [124] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 01 0A 00 F5 00 00 00 0F 00 00 00 00   q...............
+0010: 00 00 00 00 00 00 00 0F                           ........        
+
+22:57:38,572 - [107] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 5451, player.gp : 250, add gp : 1600000  ======== gp > 100000
+23:00:16,247 - [57] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+23:03:15,571 - [107] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+23:03:31,132 - [107] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : cas, player.gp : 182567, add gp : 1560000  ======== gp > 100000
+23:04:09,448 - [124] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 啊啊, player.gp : 183485, add gp : 1560000  ======== gp > 100000
+23:04:40,959 - [130] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 14.216.83.139:10512)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:04:40,960 - [130] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 6E 00 31 00 00 00 B7 00 00 00 00   q..#.n.1........
+0010: 00 00 00 00 05 00 00 00 0D 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+23:04:41,227 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 14.216.83.139:10512)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:04:41,228 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 6E 00 31 00 00 00 B7 00 00 00 00   q..#.n.1........
+0010: 00 00 00 00 05 00 00 00 0D 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+23:04:41,369 - [130] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 14.216.83.139:10512)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:04:41,369 - [130] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 6E 00 31 00 00 00 B7 00 00 00 00   q..#.n.1........
+0010: 00 00 00 00 05 00 00 00 0D 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+23:04:41,532 - [84] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 14.216.83.139:10512)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:04:41,533 - [84] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 6E 00 31 00 00 00 B7 00 00 00 00   q..#.n.1........
+0010: 00 00 00 00 05 00 00 00 0D 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+23:04:41,647 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 14.216.83.139:10512)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:04:41,648 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 6E 00 31 00 00 00 B7 00 00 00 00   q..#.n.1........
+0010: 00 00 00 00 05 00 00 00 0D 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+23:04:41,789 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 14.216.83.139:10512)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:04:41,790 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 6E 00 31 00 00 00 B7 00 00 00 00   q..#.n.1........
+0010: 00 00 00 00 05 00 00 00 0D 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+23:04:41,930 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 14.216.83.139:10512)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:04:41,931 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 6E 00 31 00 00 00 B7 00 00 00 00   q..#.n.1........
+0010: 00 00 00 00 05 00 00 00 0D 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+23:04:42,070 - [106] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 14.216.83.139:10512)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:04:42,070 - [106] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 6E 00 31 00 00 00 B7 00 00 00 00   q..#.n.1........
+0010: 00 00 00 00 05 00 00 00 0D 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+23:04:43,087 - [106] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 14.216.83.139:10512)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:04:43,088 - [106] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 6E 00 31 00 00 00 B7 00 00 00 00   q..#.n.1........
+0010: 00 00 00 00 05 00 00 00 0D 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+23:04:43,230 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 14.216.83.139:10512)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:04:43,231 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 6E 00 31 00 00 00 B7 00 00 00 00   q..#.n.1........
+0010: 00 00 00 00 05 00 00 00 0D 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+23:04:43,367 - [82] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 14.216.83.139:10512)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:04:43,368 - [82] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 6E 00 31 00 00 00 B7 00 00 00 00   q..#.n.1........
+0010: 00 00 00 00 05 00 00 00 0D 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+23:04:43,513 - [84] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 14.216.83.139:10512)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:04:43,514 - [84] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 6E 00 31 00 00 00 B7 00 00 00 00   q..#.n.1........
+0010: 00 00 00 00 05 00 00 00 0D 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+23:05:11,509 - [82] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : cas31, player.gp : 151817, add gp : 1560000  ======== gp > 100000
+23:05:16,253 - [48] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+23:05:32,255 - [94] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 101.19.113.33:10780)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:05:32,256 - [94] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 03 00 3F 00 00 00 A4 00 00 00 00   q......?........
+0010: 00 00 00 00 01 00 00 00 14 00 00 00 14            .............   
+
+23:06:30,763 - [82] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 223.65.38.21:1829)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:06:30,764 - [82] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 2E 00 31 00 00 00 7C 00 00 00 00   q..#...1...|....
+0010: 00 00 00 00 05 00 00 00 08 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+23:06:42,165 - [107] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 啦啦啦, player.gp : 250, add gp : 1600000  ======== gp > 100000
+23:06:59,042 - [82] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 14.216.83.139:9399)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:06:59,042 - [82] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 02 27 00 F5 00 00 00 B7 00 00 00 00   q....'..........
+0010: 00 00 00 00 00 00 00 04                           ........        
+
+23:08:20,003 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+23:08:20,024 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+23:08:20,063 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+23:08:20,064 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+23:08:20,064 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+23:08:20,064 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+23:08:20,064 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+23:08:20,065 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+23:08:20,084 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\136014.bomb
+23:09:33,112 - [116] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 禹, player.gp : 250, add gp : 1600000  ======== gp > 100000
+23:10:16,262 - [48] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+23:13:29,766 - [111] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+23:13:30,826 - [106] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+23:13:31,291 - [111] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+23:13:31,402 - [111] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+23:13:31,546 - [44] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+23:13:32,281 - [106] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+23:13:34,251 - [90] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+23:13:36,126 - [111] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+23:13:36,486 - [111] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+23:13:36,767 - [82] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+23:13:36,897 - [107] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+23:13:37,058 - [82] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+23:15:16,250 - [48] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+23:18:11,224 - [111] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 101.19.113.33:10780)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:18:11,225 - [111] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 21 00 3F 00 00 00 A4 00 00 00 00   q....!.?........
+0010: 00 00 00 00 01 00 00 00 14 00 00 00 32            ............2   
+
+23:18:12,349 - [106] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 113.250.235.109:15256)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:18:12,350 - [106] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 3F 00 31 00 00 00 7E 00 00 00 00   q..#.?.1...~....
+0010: 00 00 00 00 05 00 00 00 15 00 FF FF FF FF 00 00   ................
+0020: 00 03 00                                          ...             
+
+23:18:13,907 - [82] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 113.250.235.109:15256)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:18:13,908 - [82] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 3F 00 31 00 00 00 7E 00 00 00 00   q..#.?.1...~....
+0010: 00 00 00 00 05 00 00 00 17 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+23:18:14,853 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 113.250.235.109:15256)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:18:14,854 - [90] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 3F 00 31 00 00 00 7E 00 00 00 00   q..#.?.1...~....
+0010: 00 00 00 00 05 00 00 00 17 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+23:19:40,905 - [111] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 绵羊贩子, player.gp : 250, add gp : 1600000  ======== gp > 100000
+23:20:16,267 - [83] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+23:21:46,405 - [106] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 111.1.98.160:24719)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:21:46,406 - [106] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 01 29 00 F5 00 00 00 2E 00 00 00 00   q....)..........
+0010: 00 00 00 00 00 00 00 0F                           ........        
+
+23:22:08,777 - [82] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 戏子入游, player. : 4599104, remove money : 330000
+23:22:16,445 - [99] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 绵羊贩子, player. : 0, add money : 330000
+23:24:01,271 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 摆摊丶卖回忆, player.gp : 4246708, add gp : 120000  ======== gp > 100000
+23:25:16,262 - [48] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+23:27:28,362 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 221.130.54.184:24033)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:27:28,363 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 2C 00 3F 00 00 00 A8 00 00 00 00   q....,.?........
+0010: 00 00 00 00 01 00 00 00 1B 00 00 00 32            ............2   
+
+23:27:31,987 - [111] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 221.130.54.184:24033)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:27:31,987 - [111] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 7D 00 3F 00 00 00 A8 00 00 00 00   q....}.?........
+0010: 00 00 00 00 01 00 00 00 1C 00 00 00 02            .............   
+
+23:30:16,275 - [67] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+23:30:48,769 - [82] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 2342x, player.gp : 250, add gp : 1600000  ======== gp > 100000
+2025-08-15 23:31:26,715 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleCrocodileBoss.CreateBomb()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+2025-08-15 23:31:26,874 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+23:31:59,293 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 183.228.83.224:4481)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:31:59,294 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 01 37 00 F5 00 00 00 3C 00 00 00 00   q....7.....<....
+0010: 00 00 00 00 00 00 00 0F                           ........        
+
+23:32:04,862 - [104] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 234x, player.gp : 250, add gp : 1600000  ======== gp > 100000
+23:33:18,657 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 123s1, player.gp : 250, add gp : 1600000  ======== gp > 100000
+23:33:51,402 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 120.206.24.204:23942)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:33:51,402 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 01 09 00 F5 00 00 00 19 00 00 00 00   q...............
+0010: 00 00 00 00 00 00 00 04                           ........        
+
+23:34:07,662 - [68] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+23:34:13,854 - [82] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+23:35:16,276 - [88] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+23:39:34,095 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 113.250.235.109:14432)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:39:34,097 - [99] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 5E 00 3F 00 00 00 7E 00 00 00 00   q....^.?...~....
+0010: 00 00 00 00 01 00 00 00 26 00 00 00 03            ........&....   
+
+23:40:16,291 - [88] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+23:40:52,284 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 追忆, player.gp : 250, add gp : 1600000  ======== gp > 100000
+23:45:01,720 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 戏子入游, player. : 4219034, remove money : 330000
+23:45:13,418 - [99] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 追忆, player. : 300, add money : 330000
+23:45:16,305 - [58] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+23:47:02,584 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 101.19.113.33:10780)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:47:02,585 - [104] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 21 00 3F 00 00 00 A4 00 00 00 00   q....!.?........
+0010: 00 00 00 00 01 00 00 00 14 00 00 00 32            ............2   
+
+23:49:48,086 - [111] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 啦啦啦, player. : 3600, add money : 330000
+23:50:16,310 - [56] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+23:52:56,179 - [96] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+23:55:16,314 - [71] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+23:57:36,940 - [80] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.OpenUpArkHandler  client: 113.250.235.109:14432)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.OpenUpArkHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:57:36,941 - [80] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 01 00 00 3F 00 00 00 7E 00 00 00 00   q......?...~....
+0010: 00 00 00 00 01 00 00 00 2B 00 00 00 20            ........+...    
+

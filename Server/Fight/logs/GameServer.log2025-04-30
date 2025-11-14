@@ -1,0 +1,165 @@
+2025-04-30 02:57:26,324 - [MAIN] - INFO  - Fighting.Server.FightServer - InitSocket Port:31150: True
+2025-04-30 02:57:26,328 - [MAIN] - INFO  - Fighting.Server.FightServer - Recompile Scripts: True
+2025-04-30 02:57:26,364 - [MAIN] - INFO  - Fighting.Server.FightServer - Registering global event handlers: true
+2025-04-30 02:57:26,364 - [MAIN] - INFO  - Fighting.Server.FightServer - Script components: True
+2025-04-30 02:57:26,365 - [MAIN] - INFO  - Fighting.Server.FightServer - RoomMgr.Setup: True
+2025-04-30 02:57:26,365 - [MAIN] - INFO  - Fighting.Server.FightServer - GameMgr.Setup: True
+2025-04-30 02:57:26,608 - [MAIN] - INFO  - Fighting.Server.FightServer - MapMgr Init: True
+2025-04-30 02:57:26,787 - [MAIN] - INFO  - Fighting.Server.FightServer - ItemMgr Init: True
+2025-04-30 02:57:26,802 - [MAIN] - INFO  - Fighting.Server.FightServer - PropItemMgr Init: True
+2025-04-30 02:57:27,093 - [MAIN] - INFO  - Fighting.Server.FightServer - BallMgr Init: True
+2025-04-30 02:57:27,098 - [MAIN] - INFO  - Fighting.Server.FightServer - BallConfigMgr Init: True
+2025-04-30 02:57:27,106 - [MAIN] - INFO  - Fighting.Server.FightServer - DropMgr Init: True
+2025-04-30 02:57:27,121 - [MAIN] - INFO  - Fighting.Server.FightServer - NPCInfoMgr Init: True
+2025-04-30 02:57:27,154 - [MAIN] - INFO  - Fighting.Server.FightServer - WindMgr Init: True
+2025-04-30 02:57:27,159 - [MAIN] - INFO  - Fighting.Server.FightServer - LanguageMgr Init: True
+2025-04-30 02:57:27,160 - [MAIN] - INFO  - Game.Logic.Spells.SpellMgr - SpellMgr: Loaded 16 spell handlers from GameServer Assembly!
+2025-04-30 02:57:27,161 - [MAIN] - INFO  - Fighting.Server.FightServer - base.Start(): True
+2025-04-30 02:57:27,191 - [MAIN] - INFO  - Fighting.Server.FightServer - GameServer is now open for connections!
+2025-04-30 02:57:29,355 - [4] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:63909
+2025-04-30 02:57:30,111 - [4] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:63910
+2025-04-30 03:22:19,929 - [6] - ERROR - Game.Logic.Actions.ProcessPacketAction - Player Id: 0  cmd:0x62
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.AddTemplate(ItemInfo cloneItem, eBageType bagType, Int32 count, eGameView gameView, Boolean issend) 位置 D:\3.6\DDTANK\DDTank_3.0_AddFunction\后端\小胡新\灵魂印记版本\Source_Road\Fighting.Server\GameObjects\ProxyPlayer.cs:行号 680
+   在 Game.Logic.Cmd.TakeCardCommand.HandleCommand(BaseGame game, Player player, GSPacketIn packet)
+   在 Game.Logic.Actions.ProcessPacketAction.Execute(BaseGame game, Int64 tick)
+2025-04-30 03:22:21,271 - [6] - ERROR - Game.Logic.Actions.ProcessPacketAction - Player Id: 0  cmd:0x62
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.AddTemplate(ItemInfo cloneItem, eBageType bagType, Int32 count, eGameView gameView, Boolean issend) 位置 D:\3.6\DDTANK\DDTank_3.0_AddFunction\后端\小胡新\灵魂印记版本\Source_Road\Fighting.Server\GameObjects\ProxyPlayer.cs:行号 680
+   在 Game.Logic.Cmd.TakeCardCommand.HandleCommand(BaseGame game, Player player, GSPacketIn packet)
+   在 Game.Logic.Actions.ProcessPacketAction.Execute(BaseGame game, Int64 tick)
+2025-04-30 03:22:21,787 - [6] - ERROR - Game.Logic.Actions.ProcessPacketAction - Player Id: 0  cmd:0x62
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.AddTemplate(ItemInfo cloneItem, eBageType bagType, Int32 count, eGameView gameView, Boolean issend) 位置 D:\3.6\DDTANK\DDTank_3.0_AddFunction\后端\小胡新\灵魂印记版本\Source_Road\Fighting.Server\GameObjects\ProxyPlayer.cs:行号 680
+   在 Game.Logic.Cmd.TakeCardCommand.HandleCommand(BaseGame game, Player player, GSPacketIn packet)
+   在 Game.Logic.Actions.ProcessPacketAction.Execute(BaseGame game, Int64 tick)
+2025-04-30 03:22:22,017 - [6] - ERROR - Game.Logic.Actions.ProcessPacketAction - Player Id: 0  cmd:0x62
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.AddTemplate(ItemInfo cloneItem, eBageType bagType, Int32 count, eGameView gameView, Boolean issend) 位置 D:\3.6\DDTANK\DDTank_3.0_AddFunction\后端\小胡新\灵魂印记版本\Source_Road\Fighting.Server\GameObjects\ProxyPlayer.cs:行号 680
+   在 Game.Logic.Cmd.TakeCardCommand.HandleCommand(BaseGame game, Player player, GSPacketIn packet)
+   在 Game.Logic.Actions.ProcessPacketAction.Execute(BaseGame game, Int64 tick)
+2025-04-30 03:22:22,298 - [6] - ERROR - Game.Logic.Actions.ProcessPacketAction - Player Id: 0  cmd:0x62
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.AddTemplate(ItemInfo cloneItem, eBageType bagType, Int32 count, eGameView gameView, Boolean issend) 位置 D:\3.6\DDTANK\DDTank_3.0_AddFunction\后端\小胡新\灵魂印记版本\Source_Road\Fighting.Server\GameObjects\ProxyPlayer.cs:行号 680
+   在 Game.Logic.Cmd.TakeCardCommand.HandleCommand(BaseGame game, Player player, GSPacketIn packet)
+   在 Game.Logic.Actions.ProcessPacketAction.Execute(BaseGame game, Int64 tick)
+2025-04-30 03:25:52,147 - [6] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.AddTemplate(ItemInfo cloneItem, eBageType bagType, Int32 count, eGameView gameView, Boolean issend) 位置 D:\3.6\DDTANK\DDTank_3.0_AddFunction\后端\小胡新\灵魂印记版本\Source_Road\Fighting.Server\GameObjects\ProxyPlayer.cs:行号 680
+   在 Game.Logic.PVPGame.GameOver()
+   在 Game.Logic.Actions.CheckPVPGameStateAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+2025-04-30 03:27:30,904 - [6] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.AddTemplate(ItemInfo cloneItem, eBageType bagType, Int32 count, eGameView gameView, Boolean issend) 位置 D:\3.6\DDTANK\DDTank_3.0_AddFunction\后端\小胡新\灵魂印记版本\Source_Road\Fighting.Server\GameObjects\ProxyPlayer.cs:行号 680
+   在 Game.Logic.PVPGame.GameOver()
+   在 Game.Logic.Actions.CheckPVPGameStateAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+2025-04-30 03:31:29,125 - [6] - ERROR - Game.Logic.Actions.ProcessPacketAction - Player Id: 0  cmd:0x62
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.AddTemplate(ItemInfo cloneItem, eBageType bagType, Int32 count, eGameView gameView, Boolean issend) 位置 D:\3.6\DDTANK\DDTank_3.0_AddFunction\后端\小胡新\灵魂印记版本\Source_Road\Fighting.Server\GameObjects\ProxyPlayer.cs:行号 680
+   在 Game.Logic.Cmd.TakeCardCommand.HandleCommand(BaseGame game, Player player, GSPacketIn packet)
+   在 Game.Logic.Actions.ProcessPacketAction.Execute(BaseGame game, Int64 tick)
+2025-04-30 03:38:22,222 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -11024 ms!
+2025-04-30 03:38:22,223 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -9984 ms!
+2025-04-30 03:38:22,223 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -8944 ms!
+2025-04-30 03:38:22,223 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -7904 ms!
+2025-04-30 03:38:22,223 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -6864 ms!
+2025-04-30 03:38:22,223 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -5824 ms!
+2025-04-30 03:38:22,223 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -4784 ms!
+2025-04-30 03:38:22,223 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -3744 ms!
+2025-04-30 03:38:22,223 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -2704 ms!
+2025-04-30 03:38:22,223 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -1664 ms!
+2025-04-30 03:40:43,713 - [6] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.AddTemplate(ItemInfo cloneItem, eBageType bagType, Int32 count, eGameView gameView, Boolean issend) 位置 D:\3.6\DDTANK\D2025-04-30 03:43:40,857 - [MAIN] - INFO  - Fighting.Server.FightServer - InitSocket Port:31150: True
+2025-04-30 03:43:40,861 - [MAIN] - INFO  - Fighting.Server.FightServer - Recompile Scripts: True
+2025-04-30 03:43:40,894 - [MAIN] - INFO  - Fighting.Server.FightServer - Registering global event handlers: true
+2025-04-30 03:43:40,894 - [MAIN] - INFO  - Fighting.Server.FightServer - Script components: True
+2025-04-30 03:43:40,898 - [MAIN] - INFO  - Fighting.Server.FightServer - RoomMgr.Setup: True
+2025-04-30 03:43:40,898 - [MAIN] - INFO  - Fighting.Server.FightServer - GameMgr.Setup: True
+2025-04-30 03:43:41,150 - [MAIN] - INFO  - Fighting.Server.FightServer - MapMgr Init: True
+2025-04-30 03:43:41,312 - [MAIN] - INFO  - Fighting.Server.FightServer - ItemMgr Init: True
+2025-04-30 03:43:41,324 - [MAIN] - INFO  - Fighting.Server.FightServer - PropItemMgr Init: True
+2025-04-30 03:43:41,603 - [MAIN] - INFO  - Fighting.Server.FightServer - BallMgr Init: True
+2025-04-30 03:43:41,606 - [MAIN] - INFO  - Fighting.Server.FightServer - BallConfigMgr Init: True
+2025-04-30 03:43:41,618 - [MAIN] - INFO  - Fighting.Server.FightServer - DropMgr Init: True
+2025-04-30 03:43:41,632 - [MAIN] - INFO  - Fighting.Server.FightServer - NPCInfoMgr Init: True
+2025-04-30 03:43:41,672 - [MAIN] - INFO  - Fighting.Server.FightServer - WindMgr Init: True
+2025-04-30 03:43:41,673 - [MAIN] - INFO  - Fighting.Server.FightServer - LanguageMgr Init: True
+2025-04-30 03:43:41,675 - [MAIN] - INFO  - Game.Logic.Spells.SpellMgr - SpellMgr: Loaded 16 spell handlers from GameServer Assembly!
+2025-04-30 03:43:41,675 - [MAIN] - INFO  - Fighting.Server.FightServer - base.Start(): True
+2025-04-30 03:43:41,726 - [MAIN] - INFO  - Fighting.Server.FightServer - GameServer is now open for connections!
+2025-04-30 03:43:43,917 - [4] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:53149
+2025-04-30 03:43:44,666 - [4] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:53152
+2025-04-30 03:45:07,633 - [6] - ERROR - Game.Logic.Actions.ProcessPacketAction - Player Id: 0  cmd:0x62
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.AddTemplate(ItemInfo cloneItem, eBageType bagType, Int32 count, eGameView gameView, Boolean issend) 位置 D:\3.6\DDTANK\DDTank_3.0_AddFunction\后端\小胡新\灵魂印记版本\Source_Road\Fighting.Server\GameObjects\ProxyPlayer.cs:行号 680
+   在 Game.Logic.Cmd.TakeCardCommand.HandleCommand(BaseGame game, Player player, GSPacketIn packet)
+   在 Game.Logic.Actions.ProcessPacketAction.Execute(BaseGame game, Int64 tick)
+2025-04-30 03:46:26,920 - [6] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.AddTemplate(ItemInfo cloneItem, eBageType bagType, Int32 count, eGameView gameView, Boolean issend) 位置 D:\3.6\DDTANK\DDTank_3.0_AddFunction\后端\小胡新\灵魂印记版本\Source_Road\Fighting.Server\GameObjects\ProxyPlayer.cs:行号 680
+   在 Game.Logic.PVPGame.GameOver()
+   在 Game.Logic.Actions.CheckPVPGameStateAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+2025-04-30 03:46:26,929 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -7149 ms!
+2025-04-30 03:46:26,930 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -6109 ms!
+2025-04-30 03:46:26,930 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -5069 ms!
+2025-04-30 03:46:26,930 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -4029 ms!
+2025-04-30 03:46:26,930 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -2989 ms!
+2025-04-30 03:46:26,930 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -1949 ms!
+2025-04-30 03:50:04,977 - [6] - ERROR - Game.Logic.Actions.ProcessPacketAction - Player Id: 0  cmd:0x62
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.AddTemplate(ItemInfo cloneItem, eBageType bagType, Int32 count, eGameView gameVie2025-04-30 03:59:34,587 - [MAIN] - INFO  - Fighting.Server.FightServer - InitSocket Port:31150: True
+2025-04-30 03:59:34,592 - [MAIN] - INFO  - Fighting.Server.FightServer - Recompile Scripts: True
+2025-04-30 03:59:34,624 - [MAIN] - INFO  - Fighting.Server.FightServer - Registering global event handlers: true
+2025-04-30 03:59:34,625 - [MAIN] - INFO  - Fighting.Server.FightServer - Script components: True
+2025-04-30 03:59:34,625 - [MAIN] - INFO  - Fighting.Server.FightServer - RoomMgr.Setup: True
+2025-04-30 03:59:34,625 - [MAIN] - INFO  - Fighting.Server.FightServer - GameMgr.Setup: True
+2025-04-30 03:59:34,921 - [MAIN] - INFO  - Fighting.Server.FightServer - MapMgr Init: True
+2025-04-30 03:59:35,104 - [MAIN] - INFO  - Fighting.Server.FightServer - ItemMgr Init: True
+2025-04-30 03:59:35,118 - [MAIN] - INFO  - Fighting.Server.FightServer - PropItemMgr Init: True
+2025-04-30 03:59:35,400 - [MAIN] - INFO  - Fighting.Server.FightServer - BallMgr Init: True
+2025-04-30 03:59:35,404 - [MAIN] - INFO  - Fighting.Server.FightServer - BallConfigMgr Init: True
+2025-04-30 03:59:35,413 - [MAIN] - INFO  - Fighting.Server.FightServer - DropMgr Init: True
+2025-04-30 03:59:35,427 - [MAIN] - INFO  - Fighting.Server.FightServer - NPCInfoMgr Init: True
+2025-04-30 03:59:35,461 - [MAIN] - INFO  - Fighting.Server.FightServer - WindMgr Init: True
+2025-04-30 03:59:35,464 - [MAIN] - INFO  - Fighting.Server.FightServer - LanguageMgr Init: True
+2025-04-30 03:59:35,465 - [MAIN] - INFO  - Game.Logic.Spells.SpellMgr - SpellMgr: Loaded 16 spell handlers from GameServer Assembly!
+2025-04-30 03:59:35,467 - [MAIN] - INFO  - Fighting.Server.FightServer - base.Start(): True
+2025-04-30 03:59:35,499 - [MAIN] - INFO  - Fighting.Server.FightServer - GameServer is now open for connections!
+2025-04-30 03:59:37,526 - [4] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:55085
+2025-04-30 03:59:38,248 - [4] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:55086
+2025-04-30 04:56:34,396 - [6] - ERROR - Game.Logic.BaseGame - Map update error:
+System.ArgumentNullException: String 引用没有设置为 String 的实例。
+参数名: s
+   在 System.DateTimeParse.Parse(String s, DateTimeFormatInfo dtfi, DateTimeStyles styles)
+   在 System.DateTime.Parse(String s)
+   在 Game.Logic.PVPGame.GameOver()
+   在 Game.Logic.Actions.CheckPVPGameStateAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+2025-04-30 05:02:42,435 - [6] - ERROR - Game.Logic.BaseGame - Map update error:
+System.ArgumentNullException: String 引用没有设置为 String 的实例。
+参数名: s
+   在 System.DateTimeParse.Parse(String s, DateTimeFormatInfo dtfi, DateTimeStyles styles)
+   在 System.DateTime.Parse(String s)
+   在 Game.Logic.PVPGame.GameOver()
+   在 Game.Logic.Actions.CheckPVPGameStateAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+2025-04-30 05:04:46,836 - [6] - ERROR - Game.Logic.BaseGame - Map update error:
+System.ArgumentNullException: String 引用没有设置为 String 的实例。
+参数名: s
+   在 System.DateTimeParse.Parse(String s, DateTimeFormatInfo dtfi, DateTimeStyles styles)
+   在 System.DateTime.Parse(String s)
+   在 Game.Logic.PVPGame.GameOver()
+   在 Game.Logic.Actions.CheckPVPGameStateAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+2025-04-30 05:04:46,839 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -7538 ms!
+2025-04-30 05:04:46,839 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -6498 ms!
+2025-04-30 05:04:46,840 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -5458 ms!
+2025-04-30 05:04:46,840 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -4418 ms!
+2025-04-30 05:04:46,840 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -3378 ms!
+2025-04-30 05:04:46,840 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -2338 ms!
+2025-04-30 05:04:46,840 - [6] - WARN  - Fighting.Server.Games.GameMgr - Room Mgr is delay -1298 ms!
+2025-

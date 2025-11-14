@@ -1,0 +1,211 @@
+15:51:50,835 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+15:51:50,921 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+15:51:50,924 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+15:51:50,925 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+15:51:50,925 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+15:51:50,925 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+15:51:50,926 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+15:52:49,393 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+15:53:03,886 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+15:53:13,740 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+15:53:21,141 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+15:53:26,624 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+15:53:31,647 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+15:53:36,467 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+15:53:45,374 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+15:53:55,805 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+15:54:05,673 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+15:54:16,195 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+15:54:16,237 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+15:54:26,098 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+15:54:36,554 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+15:54:36,594 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+15:54:45,452 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+15:54:47,369 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+15:55:07,480 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Cards @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:22:03,673 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:22:08,407 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:22:17,452 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:22:26,520 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:22:36,847 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:22:36,887 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:22:44,946 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:22:55,332 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:22:55,413 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:23:04,427 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:23:14,992 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:23:24,003 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:23:34,420 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:23:34,460 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:23:43,660 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:24:06,470 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Cards @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:24:06,471 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Cards @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+16:34:22,739 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:12:55,681 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:13:11,393 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:13:18,558 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:13:25,831 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:13:36,654 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:13:43,166 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:13:50,236 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:13:56,158 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:14:16,268 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Cards @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:14:23,266 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Cards @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:24:30,071 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:24:43,315 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:24:48,819 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:25:07,255 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Cards @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:25:14,050 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Cards @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:25:34,917 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:25:39,644 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:25:49,137 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:25:58,611 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:26:06,120 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:26:12,087 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:26:21,621 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:26:27,490 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:26:30,916 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:26:40,418 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:26:48,207 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:27:09,654 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Cards @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:27:15,642 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Cards @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:31:07,516 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:31:12,726 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:31:23,635 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Box @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropId, List`1& itemInfos) 位置 D:\DDTank\52DDTank\Source-Server\Game.Logic\DropInventory.cs:行号 409
+17:31:26,524 - [5] - ERROR - Game.Logic.DropInventory - Drop Error：Fire @ System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Logic.DropInventory.GetDropItems(eDropType type, Int32 dropI

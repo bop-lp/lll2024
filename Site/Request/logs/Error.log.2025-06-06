@@ -1,0 +1,953 @@
+2025-06-06 05:47:07,555 - [1] - ERROR - Bussiness.GameProperties - Cannot find server property TotemMaxLevel,keep it default value!
+2025-06-06 05:47:07,566 - [1] - ERROR - Bussiness.GameProperties - Cannot find server property BossBufferAddBaseDamage,keep it default value!
+2025-06-06 05:47:07,566 - [1] - ERROR - Bussiness.GameProperties - Cannot find server property WorldBossCount,keep it default value!
+2025-06-06 05:47:07,566 - [1] - ERROR - Bussiness.GameProperties - Cannot find server property BuyBossBufferMoney,keep it default value!
+2025-06-06 05:47:07,566 - [1] - ERROR - Bussiness.GameProperties - Cannot find server property FirstVIPGiftTemplateID,keep it default value!
+2025-06-06 05:49:49,673 - [57] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserLoginList(String userName)
+2025-06-06 05:50:08,180 - [58] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.ActivePlayer(PlayerInfo& player, String userName, String passWord, Boolean sex, Int32 gold, Int32 money, Int32 giftToken, String IP, String site)
+2025-06-06 05:51:27,876 - [60] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserLoginList(String userName)
+2025-06-06 05:51:49,688 - [54] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserLoginList(String userName)
+2025-06-06 05:51:56,657 - [60] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserLoginList(String userName)
+2025-06-06 05:52:07,485 - [77] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250606.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-06-06 05:53:29,803 - [77] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserLoginList(String userName)
+2025-06-06 05:55:21,072 - [65] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserLoginList(String userName)
+2025-06-06 05:55:26,306 - [84] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.ActivePlayer(PlayerInfo& player, String userName, String passWord, Boolean sex, Int32 gold, Int32 money, Int32 giftToken, String IP, String site)
+2025-06-06 05:55:40,119 - [109] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.ActivePlayer(PlayerInfo& player, String userName, String passWord, Boolean sex, Int32 gold, Int32 money, Int32 giftToken, String IP, String site)
+2025-06-06 05:56:54,910 - [76] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserLoginList(String userName)
+2025-06-06 05:57:07,506 - [56] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250606.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-06-06 05:57:10,053 - [103] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserLoginList(String userName)
+2025-06-06 05:57:56,553 - [87] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserLoginList(String userName)
+2025-06-06 05:58:12,633 - [57] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserLoginList(String userName)
+2025-06-06 05:58:15,341 - [81] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.ActivePlayer(PlayerInfo& player, String userName, String passWord, Boolean sex, Int32 gold, Int32 money, Int32 giftToken, String IP, String site)
+2025-06-06 06:02:07,535 - [66] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250606.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-06-06 06:02:08,300 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,316 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,347 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,363 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,394 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,425 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,441 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,472 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,488 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,519 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,535 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,566 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,581 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,628 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,660 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,660 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,660 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,660 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,660 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,660 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,660 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,660 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,660 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,675 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,675 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,675 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,675 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,675 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,675 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,675 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,675 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,675 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,691 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,691 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,691 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,691 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,691 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,691 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,691 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,691 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,706 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,706 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,706 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,706 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,706 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,706 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,706 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,706 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,722 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,722 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,722 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,722 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,722 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,722 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,722 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,722 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,722 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,738 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:08,785 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,816 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,832 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,863 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,878 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,910 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,925 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,957 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:08,972 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:09,003 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:09,019 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:09,035 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:09,066 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.ArgumentException: 列“FailCount”不属于表 V_Sys_User_Detail。
+   在 System.Data.DataRow.GetDataColumn(String columnName)
+   在 System.Data.DataRow.get_Item(String columnName)
+   在 Bussiness.PlayerBussiness.GetPlayerPage(Int32 page, Int32 size, Int32& total, Int32 order, Int32 where, Int32 userID, String key, Boolean& resultValue)
+2025-06-06 06:02:09,082 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,082 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,082 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,082 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,082 - [66] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaFightPower is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress)
+2025-06-06 06:02:09,097 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,097 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,097 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,097 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,097 - [66] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaRiches is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress)
+2025-06-06 06:02:09,097 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,097 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,097 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,097 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,097 - [66] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaDayRiches is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress)
+2025-06-06 06:02:09,113 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,113 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,113 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,113 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,113 - [66] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaWeekRiches is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress)
+2025-06-06 06:02:09,113 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,113 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,113 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,113 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,113 - [66] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaGiftGp is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress)
+2025-06-06 06:02:09,128 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,128 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,128 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,128 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,128 - [66] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaDayGiftGp is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress)
+2025-06-06 06:02:09,128 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,128 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,128 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,128 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,128 - [66] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaWeekGiftGp is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress)
+2025-06-06 06:02:09,144 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,144 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,144 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,144 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,144 - [66] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaHonor is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress)
+2025-06-06 06:02:09,144 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,144 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,144 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,144 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,144 - [66] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaDayHonor is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress)
+2025-06-06 06:02:09,160 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,160 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,160 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,160 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,160 - [66] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaWeekHonor is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress)
+2025-06-06 06:02:09,160 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,160 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,160 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,160 - [66] - ERROR - Bussiness.BaseBussiness - Init
+System.IndexOutOfRangeException: FailCount
+   在 System.Data.ProviderBase.FieldNameLookup.GetOrdinal(String fieldName)
+   在 System.Data.SqlClient.SqlDataReader.GetOrdinal(String name)
+   在 System.Data.SqlClient.SqlDataReader.get_Item(String name)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserSingleByUserID(Int32 UserID)
+2025-06-06 06:02:09,175 - [66] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaLevel is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info)
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress)
+2025-06-06 06:07:07,540 - [54] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250606.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-06-06 06:12:07,552 - [52] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250606.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-06-06 06:17:07,575 - [134] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250606.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)
+2025-06-06 06:20:07,709 - [147] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\DanDanTang\Site\WebLog\reg-010110-20250606.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state)

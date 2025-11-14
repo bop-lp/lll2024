@@ -1,0 +1,18 @@
+2025-05-16 17:11:42,844 - client log:Error #2030: 遇到文件尾。
+Error: Error #2030: 遇到文件尾。
+	at flash.utils::ByteArray/readUnsignedByte()
+	at ddt.manager::SocketManager/__socketData()[D:\3.6QianYe\前端\src\ddt\manager\SocketManager.as:698]
+	at flash.events::EventDispatcher/dispatchEventFunction()
+	at flash.events::EventDispatcher/dispatchEvent()
+	at road7th.comm::ByteSocket/handlePackage()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:295]
+	at road7th.comm::ByteSocket/readPackage()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:225]
+	at road7th.comm::ByteSocket/handleIncoming()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:186]
+2025-05-16 17:13:11,633 - client log:Error #2030: 遇到文件尾。
+Error: Error #2030: 遇到文件尾。
+	at flash.utils::ByteArray/readUnsignedByte()
+	at ddt.manager::SocketManager/__socketData()[D:\3.6QianYe\前端\src\ddt\manager\SocketManager.as:698]
+	at flash.events::EventDispatcher/dispatchEventFunction()
+	at flash.events::EventDispatcher/dispatchEvent()
+	at road7th.comm::ByteSocket/handlePackage()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:295]
+	at road7th.comm::ByteSocket/readPackage()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:225]
+	at road7th.comm::ByteSocket/handleIncoming()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:186]

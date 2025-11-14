@@ -1,0 +1,20 @@
+2025-04-16 13:06:47,261 - [MAIN] - INFO  - Fighting.Server.FightServer - InitSocket Port:31150: True
+2025-04-16 13:06:47,266 - [MAIN] - INFO  - Fighting.Server.FightServer - Recompile Scripts: True
+2025-04-16 13:06:47,302 - [MAIN] - INFO  - Fighting.Server.FightServer - Registering global event handlers: true
+2025-04-16 13:06:47,302 - [MAIN] - INFO  - Fighting.Server.FightServer - Script components: True
+2025-04-16 13:06:47,302 - [MAIN] - INFO  - Fighting.Server.FightServer - RoomMgr.Setup: True
+2025-04-16 13:06:47,304 - [MAIN] - INFO  - Fighting.Server.FightServer - GameMgr.Setup: True
+2025-04-16 13:06:47,596 - [MAIN] - INFO  - Fighting.Server.FightServer - MapMgr Init: True
+2025-04-16 13:06:47,767 - [MAIN] - INFO  - Fighting.Server.FightServer - ItemMgr Init: True
+2025-04-16 13:06:47,786 - [MAIN] - INFO  - Fighting.Server.FightServer - PropItemMgr Init: True
+2025-04-16 13:06:48,087 - [MAIN] - INFO  - Fighting.Server.FightServer - BallMgr Init: True
+2025-04-16 13:06:48,094 - [MAIN] - INFO  - Fighting.Server.FightServer - BallConfigMgr Init: True
+2025-04-16 13:06:48,106 - [MAIN] - INFO  - Fighting.Server.FightServer - DropMgr Init: True
+2025-04-16 13:06:48,127 - [MAIN] - INFO  - Fighting.Server.FightServer - NPCInfoMgr Init: True
+2025-04-16 13:06:48,175 - [MAIN] - INFO  - Fighting.Server.FightServer - WindMgr Init: True
+2025-04-16 13:06:48,177 - [MAIN] - INFO  - Fighting.Server.FightServer - LanguageMgr Init: True
+2025-04-16 13:06:48,181 - [MAIN] - INFO  - Game.Logic.Spells.SpellMgr - SpellMgr: Loaded 16 spell handlers from GameServer Assembly!
+2025-04-16 13:06:48,183 - [MAIN] - INFO  - Fighting.Server.FightServer - base.Start(): True
+2025-04-16 13:06:48,214 - [MAIN] - INFO  - Fighting.Server.FightServer - GameServer is now open for connections!
+2025-04-16 13:06:50,372 - [4] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:50026
+2025-04-16 13:06:51,176 - [4] - INFO  - Game.Base.BaseServer - Incoming connection from 127.0.0.1:50028

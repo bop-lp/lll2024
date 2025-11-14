@@ -1,0 +1,1448 @@
+00:20:02,058 - [169] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+00:20:03,718 - [42] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+00:20:04,296 - [42] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+00:20:04,485 - [169] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+00:20:04,638 - [42] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+00:20:18,040 - [212] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+00:20:18,451 - [257] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+00:22:08,944 - [199] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+00:37:09,004 - [192] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+00:38:12,326 - [239] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 漫天, player.offer : 2513636, add offer : 10800
+00:41:18,156 - [93] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 漫天, player.offer : 2524436, add offer : 1200
+00:45:10,606 - [141] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 漫天, player.offer : 2526016, add offer : 1200
+00:56:12,641 - [99] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 漫天, player.offer : 2527616, add offer : 2400
+01:01:29,433 - [301] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 106.8.226.104:21182)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+01:01:29,433 - [301] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 14 02 B7 00 00 04 37 00 00 00 00   q..........7....
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+01:01:29,497 - [301] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 106.8.226.104:21182)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+01:01:29,498 - [301] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 6C 02 B7 00 00 04 37 00 00 00 00   q....l.....7....
+0010: 00 00 00 00 01                                    .....           
+
+01:01:32,237 - [319] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 106.8.226.104:21182)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaVotePlayerInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+01:01:32,238 - [319] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 6D 02 B7 00 00 04 37 00 00 00 00   q....m.....7....
+0010: 00 00 00 00 02                                    .....           
+
+01:01:32,704 - [319] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 106.8.226.104:21182)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+01:01:32,704 - [319] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 14 02 B7 00 00 04 37 00 00 00 00   q..........7....
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+01:01:42,958 - [319] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 106.8.226.104:21182)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+01:01:42,959 - [319] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 11 02 B7 00 00 04 37 00 00 00 00   q..........7....
+0010: 00 00 00 00 26                                    ....&           
+
+01:02:09,070 - [199] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+01:02:33,190 - [157] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 106.8.226.104:21182)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendAllPlayerList(UserGuildBattleInfo ex, Boolean toAll, GSPacketIn gSPacketIn, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+01:02:33,190 - [157] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 48 00 94 00 00 04 37 00 00 00 00   q....H.....7....
+0010: 00 00 00 00 02                                    .....           
+
+01:23:07,052 - [80] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.EquipRetrieveHandler  client: 106.8.226.104:21182)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.EquipRetrieveHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+01:23:07,052 - [80] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 14 01 10 00 DE 00 00 04 37 00 00 00 00   q..........7....
+0010: 00 00 00 00                                       ....            
+
+01:24:13,909 - [296] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.EquipRetrieveHandler  client: 106.8.226.104:20348)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.EquipRetrieveHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+01:24:13,909 - [296] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 14 01 10 00 DE 00 00 04 37 00 00 00 00   q..........7....
+0010: 00 00 00 00                                       ....            
+
+01:33:56,815 - [260] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 120.235.158.117:18946)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+01:33:56,815 - [260] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 2B 00 31 00 00 04 65 00 00 00 00   q..#.+.1...e....
+0010: 00 00 00 00 05 00 00 00 14 01 FF FF FF FF 00 00   ................
+0020: 00 04 00                                          ...             
+
+01:40:59,447 - [39] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 道心破碎, player. : 11170, add gold : 1680000
+01:47:19,445 - [168] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 120.235.158.117:18946)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+01:47:19,446 - [168] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 20 00 31 00 00 04 65 00 00 00 00   q..#. .1...e....
+0010: 00 00 00 00 05 00 00 00 0B 01 FF FF FF FF 00 00   ................
+0020: 00 02 00                                          ...             
+
+01:47:19,775 - [168] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 120.235.158.117:18946)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+01:47:19,776 - [168] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 1F 00 31 00 00 04 65 00 00 00 00   q..#...1...e....
+0010: 00 00 00 00 05 00 00 00 07 01 FF FF FF FF 00 00   ................
+0020: 00 05 00                                          ...             
+
+01:47:31,902 - [68] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 120.235.158.117:18946)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+01:47:31,902 - [68] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 20 00 31 00 00 04 65 00 00 00 00   q..#. .1...e....
+0010: 00 00 00 00 05 00 00 00 0B 01 FF FF FF FF 00 00   ................
+0020: 00 02 00                                          ...             
+
+01:47:32,036 - [68] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 120.235.158.117:18946)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+01:47:32,036 - [68] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 20 00 31 00 00 04 65 00 00 00 00   q..#. .1...e....
+0010: 00 00 00 00 05 00 00 00 0B 01 FF FF FF FF 00 00   ................
+0020: 00 02 00                                          ...             
+
+01:47:50,285 - [68] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 120.235.158.117:18946)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+01:47:50,286 - [68] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 2A 00 31 00 00 04 65 00 00 00 00   q..#.*.1...e....
+0010: 00 00 00 00 05 00 00 00 16 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+02:04:19,628 - [90] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 彭于晏, player.gp : 4728792, add gp : 300000  ======== gp > 100000
+02:05:10,050 - [131] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 彭于晏, player. : 368, add money : 350000
+02:07:09,222 - [142] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+02:12:09,248 - [118] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+02:14:43,386 - [235] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 道心破碎, player. : 1416170, add gold : 2940000
+02:37:09,345 - [252] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+02:38:50,163 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 5925625, add offer : 6000
+02:48:13,934 - [329] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 5931625, add offer : 4800
+02:52:49,153 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 467412, add offer : 39600
+02:52:49,153 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 507012, add offer : 39600
+02:52:49,154 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 546612, add offer : 39600
+02:52:49,154 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 586212, add offer : 39600
+02:52:49,155 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 625812, add offer : 39600
+02:52:49,155 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 665412, add offer : 39600
+02:52:49,155 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 705012, add offer : 39600
+02:52:49,156 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 744612, add offer : 39600
+02:52:49,156 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 784212, add offer : 39600
+02:52:49,156 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 823812, add offer : 39600
+02:52:49,157 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 863412, add offer : 39600
+02:52:49,157 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 903012, add offer : 39600
+02:52:49,157 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 942612, add offer : 39600
+02:52:49,158 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 982212, add offer : 39600
+02:52:49,158 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1021812, add offer : 39600
+02:52:49,158 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1061412, add offer : 39600
+02:52:49,159 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1101012, add offer : 39600
+02:52:49,159 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1140612, add offer : 39600
+02:52:49,159 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1180212, add offer : 39600
+02:52:49,159 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1219812, add offer : 39600
+02:52:49,160 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1259412, add offer : 39600
+02:52:49,160 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1299012, add offer : 39600
+02:52:49,160 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1338612, add offer : 39600
+02:52:49,160 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1378212, add offer : 39600
+02:52:49,161 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1417812, add offer : 39600
+02:52:49,161 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1457412, add offer : 39600
+02:52:49,161 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1497012, add offer : 39600
+02:52:49,162 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1536612, add offer : 39600
+02:52:49,162 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1576212, add offer : 39600
+02:52:49,162 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1615812, add offer : 39600
+02:52:49,162 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1655412, add offer : 39600
+02:52:49,163 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1695012, add offer : 39600
+02:52:49,163 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1734612, add offer : 39600
+02:52:49,163 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1774212, add offer : 39600
+02:52:49,164 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1813812, add offer : 39600
+02:52:49,164 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1853412, add offer : 39600
+02:52:49,164 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1893012, add offer : 39600
+02:52:49,164 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1932612, add offer : 39600
+02:52:49,165 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 1972212, add offer : 39600
+02:52:49,165 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2011812, add offer : 39600
+02:52:49,165 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2051412, add offer : 39600
+02:52:49,165 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2091012, add offer : 39600
+02:52:49,166 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2130612, add offer : 39600
+02:52:49,166 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2170212, add offer : 39600
+02:52:49,166 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2209812, add offer : 39600
+02:52:49,167 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2249412, add offer : 39600
+02:52:49,167 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2289012, add offer : 39600
+02:52:49,167 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2328612, add offer : 39600
+02:52:49,167 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2368212, add offer : 39600
+02:52:49,168 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2407812, add offer : 39600
+02:52:49,168 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2447412, add offer : 39600
+02:52:49,168 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2487012, add offer : 39600
+02:52:49,169 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2526612, add offer : 39600
+02:52:49,169 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2566212, add offer : 39600
+02:52:49,169 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2605812, add offer : 39600
+02:52:49,169 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2645412, add offer : 39600
+02:52:49,170 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2685012, add offer : 39600
+02:52:49,170 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2724612, add offer : 39600
+02:52:49,170 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2764212, add offer : 39600
+02:52:49,170 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2803812, add offer : 39600
+02:52:49,171 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2843412, add offer : 39600
+02:52:49,171 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2883012, add offer : 39600
+02:52:49,171 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2922612, add offer : 39600
+02:52:49,172 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 2962212, add offer : 39600
+02:52:49,172 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3001812, add offer : 39600
+02:52:49,172 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3041412, add offer : 39600
+02:52:49,172 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3081012, add offer : 39600
+02:52:49,173 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3120612, add offer : 39600
+02:52:49,173 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3160212, add offer : 39600
+02:52:49,173 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3199812, add offer : 39600
+02:52:49,174 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3239412, add offer : 39600
+02:52:49,174 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3279012, add offer : 39600
+02:52:49,174 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3318612, add offer : 39600
+02:52:49,174 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3358212, add offer : 39600
+02:52:49,175 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3397812, add offer : 39600
+02:52:49,175 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3437412, add offer : 39600
+02:52:49,175 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3477012, add offer : 39600
+02:52:49,175 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3516612, add offer : 39600
+02:52:49,176 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3556212, add offer : 39600
+02:52:49,176 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3595812, add offer : 39600
+02:52:49,176 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3635412, add offer : 39600
+02:52:49,177 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3675012, add offer : 39600
+02:52:49,177 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3714612, add offer : 39600
+02:52:49,177 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3754212, add offer : 39600
+02:52:49,177 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3793812, add offer : 39600
+02:52:49,178 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3833412, add offer : 39600
+02:52:49,178 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3873012, add offer : 39600
+02:52:49,178 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3912612, add offer : 39600
+02:52:49,179 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3952212, add offer : 39600
+02:52:49,179 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 3991812, add offer : 39600
+02:52:49,179 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 4031412, add offer : 39600
+02:52:49,179 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 4071012, add offer : 39600
+02:52:49,180 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 4110612, add offer : 39600
+02:52:49,180 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 4150212, add offer : 39600
+02:52:49,181 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 4189812, add offer : 39600
+02:52:49,181 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 4229412, add offer : 39600
+02:52:49,181 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 4269012, add offer : 39600
+02:52:49,181 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 4308612, add offer : 39600
+02:52:49,182 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 4348212, add offer : 39600
+02:52:53,984 - [253] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 4387812, add offer : 23600
+03:02:50,073 - [168] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 5936665, add offer : 4800
+03:13:40,874 - [202] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 223.117.43.29:23028)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+03:13:40,875 - [202] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 63 00 31 00 00 04 2D 00 00 00 00   q..#.c.1...-....
+0010: 00 00 00 00 05 00 00 00 07 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+03:16:38,820 - [38] - ERROR - Game.Logic.PVEGame - game ai script PrepareGameOver error:System.IndexOutOfRangeException: 索引超出了数组界限。
+   在 GameServerScript.AI.Messions.Mission3305.OnPrepareGameOver()
+   在 Game.Logic.PVEGame.PrepareGameOver() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\PVEGame.cs:行号 1337
+03:37:12,178 - [64] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 彭于晏, player.gp : 5057405, add gp : 1140000  ======== gp > 100000
+04:04:08,879 - [110] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 93.47.52.45:33957)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendAllPlayerList(UserGuildBattleInfo ex, Boolean toAll, GSPacketIn gSPacketIn, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+04:04:08,880 - [110] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 6A 00 94 00 00 04 59 00 00 00 00   q....j.....Y....
+0010: 00 00 00 00 02                                    .....           
+
+04:05:19,777 - [121] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 93.47.52.45:33957)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+04:05:19,777 - [121] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 36 02 B7 00 00 04 59 00 00 00 00   q....6.....Y....
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+04:05:19,833 - [121] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 93.47.52.45:33957)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+04:05:19,833 - [121] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 0E 02 B7 00 00 04 59 00 00 00 00   q..........Y....
+0010: 00 00 00 00 01                                    .....           
+
+04:12:54,857 - [39] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 93.47.52.45:33957)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+04:12:54,858 - [39] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 0A 00 31 00 00 04 59 00 00 00 00   q..#...1...Y....
+0010: 00 00 00 00 05 00 00 00 00 01 FF FF FF FF 00 00   ................
+0020: 00 03 00                                          ...             
+
+04:15:14,552 - [201] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 彭于晏, player.gp : 6297405, add gp : 180000  ======== gp > 100000
+04:40:55,843 - [149] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 彭于晏, player.gp : 6477411, add gp : 600000  ======== gp > 100000
+04:47:09,692 - [264] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+04:47:15,103 - [231] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ====== player.nickname : 彭于晏, player.GiftToken 30670, add giftToken : 30000
+04:52:15,826 - [176] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 223.117.43.29:23028)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+04:52:15,827 - [176] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 0A 02 B7 00 00 04 2D 00 00 00 00   q..........-....
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+04:52:15,945 - [169] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 223.117.43.29:23028)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+04:52:15,946 - [169] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 62 02 B7 00 00 04 2D 00 00 00 00   q....b.....-....
+0010: 00 00 00 00 01                                    .....           
+
+04:52:18,437 - [157] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 223.117.43.29:23028)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaVotePlayerInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+04:52:18,438 - [157] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 63 02 B7 00 00 04 2D 00 00 00 00   q....c.....-....
+0010: 00 00 00 00 02                                    .....           
+
+07:00:46,580 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : TNT, player.gp : 126600, add gp : 180000  ======== gp > 100000
+07:11:12,773 - [187] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 183.229.22.56:10999)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+07:11:12,773 - [187] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 49 02 B7 00 00 04 6C 00 00 00 00   q....I.....l....
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+07:11:12,848 - [187] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 183.229.22.56:10999)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+07:11:12,849 - [187] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 21 02 B7 00 00 04 6C 00 00 00 00   q....!.....l....
+0010: 00 00 00 00 01                                    .....           
+
+07:11:15,629 - [274] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 183.229.22.56:10999)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendPlayerInfoHandler(UserGuildBattleInfo user, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+07:11:15,630 - [274] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 7D 00 94 00 00 04 6C 00 00 00 00   q....}.....l....
+0010: 00 00 00 00 02                                    .....           
+
+07:11:15,668 - [274] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 183.229.22.56:10999)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendUpdateScore(UserGuildBattleInfo user, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+07:11:15,668 - [274] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 06 00 94 00 00 04 6C 00 00 00 00   q..........l....
+0010: 00 00 00 00 0B                                    .....           
+
+07:14:31,041 - [159] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : TNT, player.gp : 466600, add gp : 128000  ======== gp > 100000
+07:35:35,101 - [260] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 2006160, add gp : 900000  ======== gp > 100000
+07:53:28,971 - [46] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭团, player. : 497500, add gold : 3840000
+08:00:34,097 - [91] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 2908660, add gp : 300000  ======== gp > 100000
+08:07:13,492 - [154] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 立冬, player.gp : 628685, add gp : 240000  ======== gp > 100000
+08:12:10,252 - [218] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+08:23:51,438 - [70] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 立冬, player.gp : 883687, add gp : 180000  ======== gp > 100000
+08:24:40,464 - [205] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 3208660, add gp : 240000  ======== gp > 100000
+08:48:12,732 - [81] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 立冬, player.gp : 1123687, add gp : 240000  ======== gp > 100000
+09:13:14,707 - [132] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player. : 8109950, add gold : 14440000
+09:24:31,085 - [38] - ERROR - Game.Logic.BaseGame - Map update error:
+System.InvalidOperationException: 集合已修改；可能无法执行枚举操作。
+   在 System.ThrowHelper.ThrowInvalidOperationException(ExceptionResource resource)
+   在 System.Collections.Generic.List`1.Enumerator.MoveNextRare()
+   在 GameServerScript.AI.NPC.FourNormalBlowArmsNpc.CreateNpc()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Actions\LivingCallFunctionAction.cs:行号 22
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Actions\BaseAction.cs:行号 22
+   在 Game.Logic.BaseGame.Update(Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\BaseGame.cs:行号 1404
+09:25:48,331 - [38] - ERROR - Game.Logic.BaseGame - Map update error:
+System.InvalidOperationException: 集合已修改；可能无法执行枚举操作。
+   在 System.ThrowHelper.ThrowInvalidOperationException(ExceptionResource resource)
+   在 System.Collections.Generic.List`1.Enumerator.MoveNextRare()
+   在 GameServerScript.AI.NPC.FourNormalBlowArmsNpc.CreateNpc()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Actions\LivingCallFunctionAction.cs:行号 22
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Actions\BaseAction.cs:行号 22
+   在 Game.Logic.BaseGame.Update(Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\BaseGame.cs:行号 1404
+09:28:24,263 - [38] - ERROR - Game.Logic.Phy.Object.SimpleBoss - <log4net.Error>Exception during StringFormat: 索引(从零开始)必须大于或等于零，且小于参数列表的大小。 <format>SimpleBoss Die error:{1}</format><args>{System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.FourNormalHawkNpc.OnDie()
+   在 Game.Logic.Phy.Object.SimpleBoss.Die() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Phy\Object\SimpleBoss.cs:行号 508}</args></log4net.Error>
+09:28:28,273 - [38] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.SendPhysicalObjFocus(Physics obj, Int32 type) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\BaseGame.cs:行号 2077
+   在 Game.Logic.Actions.FocusAction.ExecuteImp(BaseGame game, Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Actions\FocusAction.cs:行号 19
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Actions\BaseAction.cs:行号 22
+   在 Game.Logic.BaseGame.Update(Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\BaseGame.cs:行号 1404
+09:28:28,927 - [38] - ERROR - Game.Logic.Phy.Object.SimpleBoss - <log4net.Error>Exception during StringFormat: 索引(从零开始)必须大于或等于零，且小于参数列表的大小。 <format>SimpleBoss Die error:{1}</format><args>{System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.FourNormalHawkNpc.OnDie()
+   在 Game.Logic.Phy.Object.SimpleBoss.Die() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Phy\Object\SimpleBoss.cs:行号 508}</args></log4net.Error>
+09:28:32,940 - [38] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.SendPhysicalObjFocus(Physics obj, Int32 type) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\BaseGame.cs:行号 2077
+   在 Game.Logic.Actions.FocusAction.ExecuteImp(BaseGame game, Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Actions\FocusAction.cs:行号 19
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Actions\BaseAction.cs:行号 22
+   在 Game.Logic.BaseGame.Update(Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\BaseGame.cs:行号 1404
+10:32:10,656 - [113] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+10:36:06,323 - [321] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player. : 9124707, add gold : 4400000
+10:37:10,669 - [94] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+11:27:10,811 - [45] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+11:36:39,467 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 3508660, add gp : 1980000  ======== gp > 100000
+11:36:39,469 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 5488660, add gp : 1980000  ======== gp > 100000
+11:36:39,471 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 7468660, add gp : 1980000  ======== gp > 100000
+11:36:39,473 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 9448660, add gp : 1980000  ======== gp > 100000
+11:36:39,475 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 11428660, add gp : 1980000  ======== gp > 100000
+11:36:39,476 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 13408660, add gp : 1980000  ======== gp > 100000
+11:36:39,478 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 15388660, add gp : 1980000  ======== gp > 100000
+11:36:39,479 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 17368660, add gp : 1980000  ======== gp > 100000
+11:36:39,481 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 19348660, add gp : 1980000  ======== gp > 100000
+11:36:39,481 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 21328660, add gp : 1980000  ======== gp > 100000
+11:36:39,483 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 23308660, add gp : 1980000  ======== gp > 100000
+11:36:39,484 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 25288660, add gp : 1980000  ======== gp > 100000
+11:36:39,485 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 27268660, add gp : 1980000  ======== gp > 100000
+11:36:39,486 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 29248660, add gp : 1980000  ======== gp > 100000
+11:36:39,487 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 31228660, add gp : 1980000  ======== gp > 100000
+11:36:39,488 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 33208660, add gp : 1980000  ======== gp > 100000
+11:36:39,490 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 35188660, add gp : 1980000  ======== gp > 100000
+11:36:39,491 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 37168660, add gp : 1980000  ======== gp > 100000
+11:36:39,492 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 39148660, add gp : 1980000  ======== gp > 100000
+11:36:39,493 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 41128660, add gp : 1980000  ======== gp > 100000
+11:36:39,494 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 43108660, add gp : 1980000  ======== gp > 100000
+11:36:39,495 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 45088660, add gp : 1980000  ======== gp > 100000
+11:36:39,496 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 47068660, add gp : 1980000  ======== gp > 100000
+11:36:39,497 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 49048660, add gp : 1980000  ======== gp > 100000
+11:36:39,498 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 51028660, add gp : 1980000  ======== gp > 100000
+11:36:39,498 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 53008660, add gp : 1980000  ======== gp > 100000
+11:36:39,500 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 54988660, add gp : 1980000  ======== gp > 100000
+11:36:39,501 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 56968660, add gp : 1980000  ======== gp > 100000
+11:36:39,502 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 58948660, add gp : 1980000  ======== gp > 100000
+11:36:39,503 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 60928660, add gp : 1980000  ======== gp > 100000
+11:36:39,503 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.gp : 62908660, add gp : 1980000  ======== gp > 100000
+11:36:39,504 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 0, add offer : 19800
+11:36:39,505 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 19800, add offer : 19800
+11:36:39,505 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 39600, add offer : 19800
+11:36:39,506 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 59400, add offer : 19800
+11:36:39,506 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 79200, add offer : 19800
+11:36:39,506 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 99000, add offer : 19800
+11:36:39,506 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 118800, add offer : 19800
+11:36:39,507 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 138600, add offer : 19800
+11:36:39,507 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 158400, add offer : 19800
+11:36:39,507 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 178200, add offer : 19800
+11:36:39,507 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 198000, add offer : 19800
+11:36:39,508 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 217800, add offer : 19800
+11:36:39,508 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 237600, add offer : 19800
+11:36:39,508 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 257400, add offer : 19800
+11:36:39,509 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 277200, add offer : 19800
+11:36:39,509 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 297000, add offer : 19800
+11:36:39,509 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 316800, add offer : 19800
+11:36:39,509 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 336600, add offer : 19800
+11:36:39,510 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 356400, add offer : 19800
+11:36:39,510 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 376200, add offer : 19800
+11:36:39,510 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 396000, add offer : 19800
+11:36:39,510 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 415800, add offer : 19800
+11:36:39,511 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 435600, add offer : 19800
+11:36:39,511 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 455400, add offer : 19800
+11:36:39,511 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 475200, add offer : 19800
+11:36:39,511 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 495000, add offer : 19800
+11:36:39,512 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 514800, add offer : 19800
+11:36:39,512 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 534600, add offer : 19800
+11:36:39,512 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 554400, add offer : 19800
+11:36:39,513 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 574200, add offer : 19800
+11:36:39,513 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 594000, add offer : 19800
+11:36:39,513 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 613800, add offer : 19800
+11:36:39,513 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 633600, add offer : 19800
+11:36:39,514 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 653400, add offer : 19800
+11:36:39,514 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 673200, add offer : 19800
+11:36:39,514 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 693000, add offer : 19800
+11:36:39,514 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 712800, add offer : 19800
+11:36:39,515 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 732600, add offer : 19800
+11:36:39,515 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 752400, add offer : 19800
+11:36:39,515 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 772200, add offer : 19800
+11:36:39,515 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 792000, add offer : 19800
+11:36:39,516 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 811800, add offer : 19800
+11:36:39,516 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 831600, add offer : 19800
+11:36:39,516 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 851400, add offer : 19800
+11:36:39,517 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 871200, add offer : 19800
+11:36:39,517 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 891000, add offer : 19800
+11:36:39,517 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 910800, add offer : 19800
+11:36:39,517 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 930600, add offer : 19800
+11:36:39,518 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 950400, add offer : 19800
+11:36:39,518 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 970200, add offer : 19800
+11:36:39,518 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 990000, add offer : 19800
+11:36:39,518 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1009800, add offer : 19800
+11:36:39,519 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1029600, add offer : 19800
+11:36:39,519 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1049400, add offer : 19800
+11:36:39,519 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1069200, add offer : 19800
+11:36:39,519 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1089000, add offer : 19800
+11:36:39,520 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1108800, add offer : 19800
+11:36:39,520 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1128600, add offer : 19800
+11:36:39,520 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1148400, add offer : 19800
+11:36:39,520 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1168200, add offer : 19800
+11:36:39,521 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1188000, add offer : 19800
+11:36:39,521 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1207800, add offer : 19800
+11:36:39,521 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1227600, add offer : 19800
+11:36:39,522 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1247400, add offer : 19800
+11:36:39,522 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1267200, add offer : 19800
+11:36:39,522 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1287000, add offer : 19800
+11:36:39,523 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1306800, add offer : 19800
+11:36:39,523 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1326600, add offer : 19800
+11:36:39,523 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1346400, add offer : 19800
+11:37:11,234 - [46] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 世界和平＆鱼刺, player.offer : 1366200, add offer : 3000
+11:44:46,845 - [38] - ERROR - Game.Logic.PVEGame - Can't create game mission ai :GameServerScript.AI.Messions.Mission8201
+11:52:10,885 - [101] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+11:57:10,900 - [199] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+12:05:45,970 - [48] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.EquipRetrieveHandler  client: 117.173.228.63:9651)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.EquipRetrieveHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+12:05:45,971 - [48] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 14 01 26 00 DE 00 00 04 4D 00 00 00 00   q....&.....M....
+0010: 00 00 00 00                                       ....            
+
+12:07:10,937 - [183] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+13:06:31,553 - [237] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 525305, add offer : 1600
+13:14:20,905 - [193] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饿死不吃饭, player. : 10389740, add gold : 4180000
+13:23:29,025 - [74] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 39.154.199.7:16488)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+13:23:29,026 - [74] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 17 02 B7 00 00 04 3A 00 00 00 00   q..........:....
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+13:23:29,068 - [74] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 39.154.199.7:16488)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+13:23:29,069 - [74] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 6F 02 B7 00 00 04 3A 00 00 00 00   q....o.....:....
+0010: 00 00 00 00 01                                    .....           
+
+13:23:29,908 - [139] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 39.154.199.7:16488)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaVotePlayerInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+13:23:29,910 - [139] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 70 02 B7 00 00 04 3A 00 00 00 00   q....p.....:....
+0010: 00 00 00 00 02                                    .....           
+
+13:23:30,313 - [139] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 39.154.199.7:16488)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+13:23:30,314 - [139] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 17 02 B7 00 00 04 3A 00 00 00 00   q..........:....
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+13:23:35,219 - [74] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 39.154.199.7:16488)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+13:23:35,220 - [74] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 14 02 B7 00 00 04 3A 00 00 00 00   q..........:....
+0010: 00 00 00 00 26                                    ....&           
+
+13:23:44,834 - [74] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 39.154.199.7:16488)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaVotePlayerInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+13:23:44,834 - [74] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 70 02 B7 00 00 04 3A 00 00 00 00   q....p.....:....
+0010: 00 00 00 00 02                                    .....           
+
+14:10:09,728 - [321] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 5941985, add offer : 4800
+14:12:18,783 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 5946785, add offer : 39600
+14:12:18,783 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 5986385, add offer : 39600
+14:12:18,784 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6025985, add offer : 39600
+14:12:18,784 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6065585, add offer : 39600
+14:12:18,784 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6105185, add offer : 39600
+14:12:18,785 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6144785, add offer : 39600
+14:12:18,785 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6184385, add offer : 39600
+14:12:18,786 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6223985, add offer : 39600
+14:12:18,786 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6263585, add offer : 39600
+14:12:18,787 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6303185, add offer : 39600
+14:12:18,787 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6342785, add offer : 39600
+14:12:18,787 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6382385, add offer : 39600
+14:12:18,788 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6421985, add offer : 39600
+14:12:18,788 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6461585, add offer : 39600
+14:12:18,788 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6501185, add offer : 39600
+14:12:18,788 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6540785, add offer : 39600
+14:12:18,788 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6580385, add offer : 39600
+14:12:18,789 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6619985, add offer : 39600
+14:12:18,789 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6659585, add offer : 39600
+14:12:18,789 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6699185, add offer : 39600
+14:12:18,789 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6738785, add offer : 39600
+14:12:18,790 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6778385, add offer : 39600
+14:12:18,790 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6817985, add offer : 39600
+14:12:18,790 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6857585, add offer : 39600
+14:12:18,790 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6897185, add offer : 39600
+14:12:18,791 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6936785, add offer : 39600
+14:12:18,791 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 6976385, add offer : 39600
+14:12:18,791 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7015985, add offer : 39600
+14:12:18,791 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7055585, add offer : 39600
+14:12:18,792 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7095185, add offer : 39600
+14:12:18,792 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7134785, add offer : 39600
+14:12:18,792 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7174385, add offer : 39600
+14:12:18,793 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7213985, add offer : 39600
+14:12:18,793 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7253585, add offer : 39600
+14:12:18,793 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7293185, add offer : 39600
+14:12:18,794 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7332785, add offer : 39600
+14:12:18,794 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7372385, add offer : 39600
+14:12:18,794 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7411985, add offer : 39600
+14:12:18,794 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7451585, add offer : 39600
+14:12:18,795 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7491185, add offer : 39600
+14:12:18,795 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7530785, add offer : 39600
+14:12:18,796 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7570385, add offer : 39600
+14:12:18,796 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7609985, add offer : 39600
+14:12:18,796 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7649585, add offer : 39600
+14:12:18,796 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7689185, add offer : 39600
+14:12:18,797 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7728785, add offer : 39600
+14:12:18,797 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7768385, add offer : 39600
+14:12:18,797 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7807985, add offer : 39600
+14:12:18,797 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7847585, add offer : 39600
+14:12:18,798 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7887185, add offer : 39600
+14:12:18,798 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7926785, add offer : 39600
+14:12:18,798 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 7966385, add offer : 39600
+14:12:18,798 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8005985, add offer : 39600
+14:12:18,799 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8045585, add offer : 39600
+14:12:18,799 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8085185, add offer : 39600
+14:12:18,799 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8124785, add offer : 39600
+14:12:18,799 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8164385, add offer : 39600
+14:12:18,800 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8203985, add offer : 39600
+14:12:18,800 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8243585, add offer : 39600
+14:12:18,800 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8283185, add offer : 39600
+14:12:18,800 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8322785, add offer : 39600
+14:12:18,801 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8362385, add offer : 39600
+14:12:18,801 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8401985, add offer : 39600
+14:12:18,801 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8441585, add offer : 39600
+14:12:18,802 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8481185, add offer : 39600
+14:12:18,802 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8520785, add offer : 39600
+14:12:18,802 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8560385, add offer : 39600
+14:12:18,803 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8599985, add offer : 39600
+14:12:18,803 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8639585, add offer : 39600
+14:12:18,803 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8679185, add offer : 39600
+14:12:18,803 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8718785, add offer : 39600
+14:12:18,804 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8758385, add offer : 39600
+14:12:18,804 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8797985, add offer : 39600
+14:12:18,804 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8837585, add offer : 39600
+14:12:18,804 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8877185, add offer : 39600
+14:12:18,805 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8916785, add offer : 39600
+14:12:18,805 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8956385, add offer : 39600
+14:12:18,805 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 8995985, add offer : 39600
+14:12:18,805 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9035585, add offer : 39600
+14:12:18,805 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9075185, add offer : 39600
+14:12:18,806 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9114785, add offer : 39600
+14:12:18,806 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9154385, add offer : 39600
+14:12:18,806 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9193985, add offer : 39600
+14:12:18,806 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9233585, add offer : 39600
+14:12:18,807 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9273185, add offer : 39600
+14:12:18,807 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9312785, add offer : 39600
+14:12:18,807 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9352385, add offer : 39600
+14:12:18,807 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9391985, add offer : 39600
+14:12:18,808 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9431585, add offer : 39600
+14:12:18,808 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9471185, add offer : 39600
+14:12:18,808 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9510785, add offer : 39600
+14:12:18,808 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9550385, add offer : 39600
+14:12:18,809 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9589985, add offer : 39600
+14:12:18,809 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9629585, add offer : 39600
+14:12:18,809 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9669185, add offer : 39600
+14:12:18,809 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9708785, add offer : 39600
+14:12:18,810 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9748385, add offer : 39600
+14:12:18,810 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9787985, add offer : 39600
+14:12:18,811 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9827585, add offer : 39600
+14:18:39,367 - [158] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 彭于晏, player.gp : 7313817, add gp : 300000  ======== gp > 100000
+14:22:11,323 - [142] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+14:26:47,107 - [193] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 彭于晏, player.gp : 7613817, add gp : 120000  ======== gp > 100000
+14:47:11,393 - [226] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+14:57:11,423 - [324] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+14:58:23,753 - [80] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 吴彦祖, player.gp : 121600, add gp : 120000  ======== gp > 100000
+15:00:04,423 - [80] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+15:00:04,930 - [80] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+15:00:06,568 - [80] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+15:04:49,494 - [221] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 吴彦祖, player.gp : 242601, add gp : 120000  ======== gp > 100000
+15:25:43,978 - [291] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 吴彦祖, player.gp : 377604, add gp : 240000  ======== gp > 100000
+15:29:23,973 - [308] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+15:29:57,564 - [296] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 彭于晏, player.gp : 7737821, add gp : 780000  ======== gp > 100000
+15:37:48,627 - [209] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 吴彦祖, player.gp : 617604, add gp : 120000  ======== gp > 100000
+15:45:08,328 - [67] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9867585, add offer : 1840
+16:16:51,564 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 526905, add offer : 39600
+16:16:51,565 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 566505, add offer : 39600
+16:16:51,565 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 606105, add offer : 39600
+16:16:51,565 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 645705, add offer : 39600
+16:16:51,566 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 685305, add offer : 39600
+16:16:51,566 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 724905, add offer : 39600
+16:16:51,566 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 764505, add offer : 39600
+16:16:51,567 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 804105, add offer : 39600
+16:16:51,567 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 843705, add offer : 39600
+16:16:51,567 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 883305, add offer : 39600
+16:16:51,568 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 922905, add offer : 39600
+16:16:51,568 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 962505, add offer : 39600
+16:16:51,568 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1002105, add offer : 39600
+16:16:51,569 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1041705, add offer : 39600
+16:16:51,569 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1081305, add offer : 39600
+16:16:51,569 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1120905, add offer : 39600
+16:16:51,570 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1160505, add offer : 39600
+16:16:51,570 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1200105, add offer : 39600
+16:16:51,570 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1239705, add offer : 39600
+16:16:51,570 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1279305, add offer : 39600
+16:16:51,571 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1318905, add offer : 39600
+16:16:51,571 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1358505, add offer : 39600
+16:16:51,571 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1398105, add offer : 39600
+16:16:51,572 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1437705, add offer : 39600
+16:16:51,572 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1477305, add offer : 39600
+16:16:51,572 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1516905, add offer : 39600
+16:16:51,572 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1556505, add offer : 39600
+16:16:51,573 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1596105, add offer : 39600
+16:16:51,573 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1635705, add offer : 39600
+16:16:51,573 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1675305, add offer : 39600
+16:16:51,573 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1714905, add offer : 39600
+16:16:51,574 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1754505, add offer : 39600
+16:16:51,574 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1794105, add offer : 39600
+16:16:51,574 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1833705, add offer : 39600
+16:16:51,574 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1873305, add offer : 39600
+16:16:51,575 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1912905, add offer : 39600
+16:16:51,575 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1952505, add offer : 39600
+16:16:51,575 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 1992105, add offer : 39600
+16:16:51,575 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2031705, add offer : 39600
+16:16:51,576 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2071305, add offer : 39600
+16:16:51,576 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2110905, add offer : 39600
+16:16:51,576 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2150505, add offer : 39600
+16:16:51,576 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2190105, add offer : 39600
+16:16:51,577 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2229705, add offer : 39600
+16:16:51,577 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2269305, add offer : 39600
+16:16:51,577 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2308905, add offer : 39600
+16:16:51,577 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2348505, add offer : 39600
+16:16:51,578 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2388105, add offer : 39600
+16:16:51,578 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2427705, add offer : 39600
+16:16:51,578 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2467305, add offer : 39600
+16:16:51,578 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2506905, add offer : 39600
+16:16:51,579 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2546505, add offer : 39600
+16:16:51,579 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2586105, add offer : 39600
+16:16:51,579 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2625705, add offer : 39600
+16:16:51,579 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2665305, add offer : 39600
+16:16:51,580 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2704905, add offer : 39600
+16:16:51,580 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2744505, add offer : 39600
+16:16:51,580 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2784105, add offer : 39600
+16:16:51,580 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2823705, add offer : 39600
+16:16:51,580 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2863305, add offer : 39600
+16:16:51,581 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2902905, add offer : 39600
+16:16:51,581 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2942505, add offer : 39600
+16:16:51,581 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 2982105, add offer : 39600
+16:16:51,581 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3021705, add offer : 39600
+16:16:51,582 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3061305, add offer : 39600
+16:16:51,582 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3100905, add offer : 39600
+16:16:51,582 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3140505, add offer : 39600
+16:16:51,583 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3180105, add offer : 39600
+16:16:51,583 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3219705, add offer : 39600
+16:16:51,583 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3259305, add offer : 39600
+16:16:51,583 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3298905, add offer : 39600
+16:16:51,584 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3338505, add offer : 39600
+16:16:51,584 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3378105, add offer : 39600
+16:16:51,584 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3417705, add offer : 39600
+16:16:51,584 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3457305, add offer : 39600
+16:16:51,584 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3496905, add offer : 39600
+16:16:51,585 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3536505, add offer : 39600
+16:16:51,585 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3576105, add offer : 39600
+16:16:51,585 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3615705, add offer : 39600
+16:16:51,585 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3655305, add offer : 39600
+16:16:51,586 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3694905, add offer : 39600
+16:16:51,586 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3734505, add offer : 39600
+16:16:51,586 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3774105, add offer : 39600
+16:16:51,586 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3813705, add offer : 39600
+16:16:51,587 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3853305, add offer : 39600
+16:16:51,587 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3892905, add offer : 39600
+16:16:51,587 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3932505, add offer : 39600
+16:16:51,587 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 3972105, add offer : 39600
+16:16:51,588 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 4011705, add offer : 39600
+16:16:51,588 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 4051305, add offer : 39600
+16:16:51,588 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 4090905, add offer : 39600
+16:16:51,588 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 4130505, add offer : 39600
+16:16:51,589 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 4170105, add offer : 39600
+16:16:51,589 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 4209705, add offer : 39600
+16:16:51,589 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 4249305, add offer : 39600
+16:16:51,589 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 4288905, add offer : 39600
+16:16:51,590 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 4328505, add offer : 39600
+16:16:51,590 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 4368105, add offer : 39600
+16:16:51,590 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 4407705, add offer : 39600
+16:28:29,517 - [253] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9870145, add offer : 3600
+16:37:11,715 - [218] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+16:38:15,306 - [36] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 4413362, add offer : 1200
+16:50:59,381 - [164] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 39.154.201.78:3159)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+16:50:59,382 - [164] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 4D 02 B7 00 00 04 70 00 00 00 00   q....M.....p....
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+16:50:59,456 - [164] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 39.154.201.78:3159)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+16:50:59,457 - [164] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 25 02 B7 00 00 04 70 00 00 00 00   q....%.....p....
+0010: 00 00 00 00 01                                    .....           
+
+17:02:11,786 - [101] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+17:05:20,055 - [46] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 恋雨, player.gp : 350900, add gp : 120000  ======== gp > 100000
+17:11:48,238 - [59] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 道心破碎, player. : 32451, add money : 2000000
+17:12:11,825 - [88] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+17:12:52,567 - [219] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 牵手, player. : 33106705, add gold : 1560000
+17:35:16,126 - [116] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 恋雨, player.gp : 775040, add gp : 180000  ======== gp > 100000
+17:36:14,260 - [234] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 39.154.201.78:3159)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendPlayerInfoHandler(UserGuildBattleInfo user, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:36:14,261 - [234] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 01 00 94 00 00 04 70 00 00 00 00   q..........p....
+0010: 00 00 00 00 02                                    .....           
+
+17:36:14,298 - [234] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 39.154.201.78:3159)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendUpdateScore(UserGuildBattleInfo user, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:36:14,299 - [234] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 0A 00 94 00 00 04 70 00 00 00 00   q..........p....
+0010: 00 00 00 00 0B                                    .....           
+
+17:38:35,755 - [162] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 59.55.41.39:28011)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:38:35,756 - [162] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 38 00 31 00 00 03 F9 00 00 00 00   q..#.8.1........
+0010: 00 00 00 00 05 00 00 00 11 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+17:38:36,333 - [212] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 59.55.41.39:28011)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:38:36,334 - [212] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 38 00 31 00 00 03 F9 00 00 00 00   q..#.8.1........
+0010: 00 00 00 00 05 00 00 00 11 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+17:38:36,614 - [212] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 59.55.41.39:28011)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:38:36,614 - [212] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 38 00 31 00 00 03 F9 00 00 00 00   q..#.8.1........
+0010: 00 00 00 00 05 00 00 00 11 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+17:38:36,804 - [212] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 59.55.41.39:28011)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:38:36,804 - [212] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 38 00 31 00 00 03 F9 00 00 00 00   q..#.8.1........
+0010: 00 00 00 00 05 00 00 00 11 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+17:41:38,515 - [231] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 道心破碎, player. : 5069830, add gold : 4740000
+17:55:14,966 - [191] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 菀清寒°, player.gp : 621541, add gp : 180000  ======== gp > 100000
+18:13:43,750 - [284] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player. : 13756717, add gold : 1680000
+18:27:12,000 - [99] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+18:33:06,661 - [280] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 用皮带抽我丶, player.offer : 4415702, add offer : 1840
+18:34:27,040 - [38] - ERROR - Game.Logic.PVEGame - Can't create game mission ai :GameServerScript.AI.Messions.Mission8204
+18:37:12,034 - [199] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+18:42:12,041 - [96] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+18:47:22,239 - [191] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 小方团子, player.gp : 3017474, add gp : 200000  ======== gp > 100000
+18:47:22,719 - [191] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 59.55.41.39:26654)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+18:47:22,720 - [191] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 3C 00 31 00 00 03 F9 00 00 00 00   q..#.<.1........
+0010: 00 00 00 00 05 00 00 00 15 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+18:47:23,017 - [191] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 59.55.41.39:26654)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+18:47:23,017 - [191] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 3C 00 31 00 00 03 F9 00 00 00 00   q..#.<.1........
+0010: 00 00 00 00 05 00 00 00 15 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+18:47:23,189 - [191] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 59.55.41.39:26654)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+18:47:23,190 - [191] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 3C 00 31 00 00 03 F9 00 00 00 00   q..#.<.1........
+0010: 00 00 00 00 05 00 00 00 15 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+18:47:24,896 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 道心破碎, player. : 9730630, add gold : 1140000
+18:47:26,676 - [227] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 小方团子, player.gp : 3217474, add gp : 200000  ======== gp > 100000
+18:48:12,730 - [95] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 小方团子, player. : 2442740, add gold : 3180000
+18:59:52,822 - [187] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 鱼十七, player.gp : 542600, add gp : 480000  ======== gp > 100000
+19:01:25,566 - [182] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 59.55.41.39:27864)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+19:01:25,566 - [182] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 34 00 31 00 00 03 F9 00 00 00 00   q..#.4.1........
+0010: 00 00 00 00 05 00 00 00 0D 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+19:01:25,717 - [266] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 59.55.41.39:27864)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+19:01:25,717 - [266] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 34 00 31 00 00 03 F9 00 00 00 00   q..#.4.1........
+0010: 00 00 00 00 05 00 00 00 0D 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+19:01:25,877 - [266] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 59.55.41.39:27864)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+19:01:25,877 - [266] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 34 00 31 00 00 03 F9 00 00 00 00   q..#.4.1........
+0010: 00 00 00 00 05 00 00 00 0D 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+19:01:26,044 - [266] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 59.55.41.39:27864)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+19:01:26,045 - [266] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 34 00 31 00 00 03 F9 00 00 00 00   q..#.4.1........
+0010: 00 00 00 00 05 00 00 00 0D 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+19:01:26,172 - [266] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 59.55.41.39:27864)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+19:01:26,172 - [266] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 34 00 31 00 00 03 F9 00 00 00 00   q..#.4.1........
+0010: 00 00 00 00 05 00 00 00 0D 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+19:01:26,915 - [266] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 59.55.41.39:27864)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+19:01:26,916 - [266] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 29 00 31 00 00 03 F9 00 00 00 00   q..#.).1........
+0010: 00 00 00 00 05 00 00 00 03 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+19:01:27,078 - [266] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 59.55.41.39:27864)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+19:01:27,079 - [266] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 29 00 31 00 00 03 F9 00 00 00 00   q..#.).1........
+0010: 00 00 00 00 05 00 00 00 03 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+19:01:27,219 - [266] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 59.55.41.39:27864)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+19:01:27,220 - [266] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 05 29 00 31 00 00 03 F9 00 00 00 00   q..#.).1........
+0010: 00 00 00 00 05 00 00 00 03 00 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+19:01:52,282 - [61] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 道心破碎, player. : 1752614, remove money : 864000
+19:07:35,434 - [53] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9873763, add offer : 9600
+19:09:05,369 - [206] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 道心破碎, player. : 908614, remove money : 137500
+19:09:39,413 - [295] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 道心破碎, player. : 771114, remove money : 137500
+19:10:24,395 - [134] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭饭, player.offer : 9883363, add offer : 4800
+19:21:34,536 - [78] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 嘟嘟, player.gp : 796104, add gp : 480000  ======== gp > 100000
+19:31:23,082 - [215] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 本杰明, player.gp : 2446, add gp : 120000  ======== gp > 100000
+19:34:18,342 - [212] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 饭团, player. : 4311900, add gold : 6660000
+19:45:07,140 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 鱼十七, player.gp : 1037105, add gp : 540000  ======== gp > 100000
+19:45:14,864 - [182] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 嘟嘟, player.gp : 1276105, add gp : 300000  ======== gp > 100000
+19:45:23,910 - [127] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 冰块, player.gp : 797605, add gp : 780000  ======== gp > 100000
+20:02:12,273 - [118] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+20:12:02,903 - [183] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 39.144.69.101:8592)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendAllPlayerList(UserGuildBattleInfo ex, Boolean toAll, GSPacketIn gSPacketIn, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+20:12:02,904 - [183] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 54 00 94 00 00 04 43 00 00 00 00   q....T.....C....
+0010: 00 00 00 00 02                                    .....           
+
+20:14:37,123 - [203] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 42.84.251.193:64081)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+20:14:37,124 - [203] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 6A 02 B7 00 00 04 0D 00 00 00 00   q....j..........
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+20:14:37,126 - [272] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 42.84.251.193:64081)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+20:14:37,127 - [272] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 42 02 B7 00 00 04 0D 00 00 00 00   q....B..........
+0010: 00 00 00 00 01                                    .....           
+
+20:14:37,823 - [261] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 42.84.251.193:64081)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+20:14:37,823 - [261] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 67 02 B7 00 00 04 0D 00 00 00 00   q....g..........
+0010: 00 00 00 00 26                                    ....&           
+
+20:14:52,747 - [272] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 42.84.251.193:64081)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+20:14:52,748 - [272] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 6A 02 B7 00 00 04 0D 00 00 00 00   q....j..........
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+20:14:57,544 - [150] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 42.84.251.193:64081)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaVotePlayerInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+20:14:57,544 - [150] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 43 02 B7 00 00 04 0D 00 00 00 00   q....C..........
+0010: 00 00 00 00 02                                    .....           
+
+20:17:12,298 - [318] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+20:19:59,900 - [291] - ERROR - Game.Server.GameServer - RsaCryptor
+System.Security.Cryptography.CryptographicException: 不正确的数据。
+
+   在 System.Security.Cryptography.CryptographicException.ThrowCryptographicException(Int32 hr)
+   在 System.Security.Cryptography.RSACryptoServiceProvider.DecryptKey(SafeKeyHandle pKeyContext, Byte[] pbEncryptedKey, Int32 cbEncryptedKey, Boolean fOAEP, ObjectHandleOnStack ohRetDecryptedKey)
+   在 System.Security.Cryptography.RSACryptoServiceProvider.Decrypt(Byte[] rgb, Boolean fOAEP)
+   在 Game.Server.Packets.Client.UserLoginHandler.HandlePacket(GameClient client, GSPacketIn packet)
+20:22:12,316 - [116] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+20:23:29,853 - [137] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 42.84.251.193:64081)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendAllPlayerList(UserGuildBattleInfo ex, Boolean toAll, GSPacketIn gSPacketIn, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+20:23:29,854 - [137] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 1E 00 94 00 00 04 0D 00 00 00 00   q...............
+0010: 00 00 00 00 02                                    .....           
+
+20:29:02,337 - [51] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+20:29:03,390 - [51] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+20:29:03,847 - [92] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+20:29:03,924 - [92] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+20:29:04,103 - [92] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+20:29:04,336 - [92] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+20:30:25,454 - [51] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 彭于晏, player.gp : 8711195, add gp : 1560000  ======== gp > 100000
+20:37:12,361 - [164] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+20:56:51,662 - [137] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 鱼十七, player.gp : 1578681, add gp : 840000  ======== gp > 100000
+20:57:14,121 - [137] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 嘟嘟, player.gp : 1576714, add gp : 840000  ======== gp > 100000
+20:57:32,646 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 冰块, player.gp : 1577984, add gp : 840000  ======== gp > 100000
+20:57:59,454 - [146] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 爆爆, player.gp : 73792, add gp : 780000  ======== gp > 100000
+21:02:12,435 - [126] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+21:03:21,285 - [137] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 牵手, player. : 114706441, remove money : 1766664
+21:04:36,399 - [76] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 彭于晏, player.gp : 10271198, add gp : 360000  ======== gp > 100000
+21:07:12,443 - [148] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+21:15:28,889 - [297] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 鱼十七, player.gp : 2418681, add gp : 240000  ======== gp > 100000
+21:15:39,120 - [64] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 嘟嘟, player.gp : 2416714, add gp : 240000  ======== gp > 100000
+21:15:54,276 - [95] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 冰块, player.gp : 2417984, add gp : 240000  ======== gp > 100000
+21:16:16,785 - [292] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 爆爆, player.gp : 853792, add gp : 240000  ======== gp > 100000
+21:22:00,434 - [277] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 小方团子, player. : 6105040, add gold : 1320000
+21:29:10,817 - [223] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 爆爆, player.gp : 1093792, add gp : 120000  ======== gp > 100000
+21:34:16,195 - [222] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 微凉, player.offer : 4447705, add offer : 1840
+21:34:58,596 - [181] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 漫天, player.offer : 2530016, add offer : 8400
+21:37:12,550 - [94] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+21:46:57,506 - [179] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 吴彦祖, player.gp : 737604, add gp : 120000  ======== gp > 100000
+21:50:45,813 - [211] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 鱼十七, player.gp : 2660683, add gp : 420000  ======== gp > 100000
+21:51:00,291 - [96] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 嘟嘟, player.gp : 2658216, add gp : 420000  ======== gp > 100000
+21:51:08,950 - [306] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 冰块, player.gp : 2657986, add gp : 420000  ======== gp > 100000
+21:51:18,160 - [322] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 爆爆, player.gp : 1221793, add gp : 300000  ======== gp > 100000
+21:58:24,368 - [174] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 道心破碎, player. : 11015830, add gold : 1980000
+21:58:38,966 - [322] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 彭于晏, player.gp : 10631303, add gp : 660000  ======== gp > 100000
+22:12:12,656 - [285] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+22:14:28,616 - [38] - ERROR - Game.Logic.BaseGame - Map update error:
+System.InvalidOperationException: 集合已修改；可能无法执行枚举操作。
+   在 System.ThrowHelper.ThrowInvalidOperationException(ExceptionResource resource)
+   在 System.Collections.Generic.List`1.Enumerator.MoveNextRare()
+   在 GameServerScript.AI.NPC.FourTerrorBlowArmsNpc.CreateNpc()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Actions\LivingCallFunctionAction.cs:行号 22
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Actions\BaseAction.cs:行号 22
+   在 Game.Logic.BaseGame.Update(Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\BaseGame.cs:行号 1404
+22:18:27,827 - [38] - ERROR - Game.Logic.Phy.Object.SimpleBoss - <log4net.Error>Exception during StringFormat: 索引(从零开始)必须大于或等于零，且小于参数列表的大小。 <format>SimpleBoss OnAfterTakedBomb error:{1}</format><args>{System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.FourTerrorHawkNpc.OnAfterTakedBomb()
+   在 Game.Logic.Phy.Object.SimpleBoss.OnAfterTakedBomb() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Phy\Object\SimpleBoss.cs:行号 469}</args></log4net.Error>
+22:18:28,852 - [38] - ERROR - Game.Logic.Phy.Object.SimpleBoss - <log4net.Error>Exception during StringFormat: 索引(从零开始)必须大于或等于零，且小于参数列表的大小。 <format>SimpleBoss OnAfterTakedBomb error:{1}</format><args>{System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.FourTerrorHawkNpc.OnAfterTakedBomb()
+   在 Game.Logic.Phy.Object.SimpleBoss.OnAfterTakedBomb() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Phy\Object\SimpleBoss.cs:行号 469}</args></log4net.Error>
+22:18:28,856 - [38] - ERROR - Game.Logic.Phy.Object.SimpleBoss - <log4net.Error>Exception during StringFormat: 索引(从零开始)必须大于或等于零，且小于参数列表的大小。 <format>SimpleBoss OnAfterTakedBomb error:{1}</format><args>{System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.FourTerrorHawkNpc.OnAfterTakedBomb()
+   在 Game.Logic.Phy.Object.SimpleBoss.OnAfterTakedBomb() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Phy\Object\SimpleBoss.cs:行号 469}</args></log4net.Error>
+22:48:09,272 - [61] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 漫天, player.offer : 2539136, add offer : 1840
+22:48:56,691 - [278] - ERROR - Game.Server.GameRoom.Handle.GameRoomHandleMgr - LoadCommandHandler code009: 23
+22:52:12,760 - [94] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+23:02:14,396 - [38] - ERROR - Game.Logic.BaseGame - Map update error:
+System.InvalidOperationException: 集合已修改；可能无法执行枚举操作。
+   在 System.ThrowHelper.ThrowInvalidOperationException(ExceptionResource resource)
+   在 System.Collections.Generic.List`1.Enumerator.MoveNextRare()
+   在 GameServerScript.AI.NPC.FourTerrorBlowArmsNpc.CreateNpc()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Actions\LivingCallFunctionAction.cs:行号 22
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Actions\BaseAction.cs:行号 22
+   在 Game.Logic.BaseGame.Update(Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\BaseGame.cs:行号 1404
+23:04:19,689 - [38] - ERROR - Game.Logic.BaseGame - Map update error:
+System.InvalidOperationException: 集合已修改；可能无法执行枚举操作。
+   在 System.ThrowHelper.ThrowInvalidOperationException(ExceptionResource resource)
+   在 System.Collections.Generic.List`1.Enumerator.MoveNextRare()
+   在 GameServerScript.AI.NPC.FourTerrorBlowArmsNpc.CreateNpc()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Actions\LivingCallFunctionAction.cs:行号 22
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Actions\BaseAction.cs:行号 22
+   在 Game.Logic.BaseGame.Update(Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\BaseGame.cs:行号 1404
+23:08:31,401 - [50] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 初六, player.gp : 122047, add gp : 600000  ======== gp > 100000
+23:08:44,773 - [100] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 106.8.226.104:20549)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendAllPlayerList(UserGuildBattleInfo ex, Boolean toAll, GSPacketIn gSPacketIn, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:08:44,773 - [100] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 48 00 94 00 00 04 37 00 00 00 00   q....H.....7....
+0010: 00 00 00 00 02                                    .....           
+
+23:08:48,536 - [70] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 106.8.226.104:20549)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:08:48,537 - [70] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 14 02 B7 00 00 04 37 00 00 00 00   q..........7....
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+23:08:48,600 - [179] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 106.8.226.104:20549)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:08:48,601 - [179] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 6C 02 B7 00 00 04 37 00 00 00 00   q....l.....7....
+0010: 00 00 00 00 01                                    .....           
+
+23:08:53,336 - [38] - ERROR - Game.Logic.Phy.Object.SimpleBoss - <log4net.Error>Exception during StringFormat: 索引(从零开始)必须大于或等于零，且小于参数列表的大小。 <format>SimpleBoss OnAfterTakedBomb error:{1}</format><args>{System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.FourTerrorHawkNpc.OnAfterTakedBomb()
+   在 Game.Logic.Phy.Object.SimpleBoss.OnAfterTakedBomb() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Phy\Object\SimpleBoss.cs:行号 469}</args></log4net.Error>
+23:08:54,316 - [38] - ERROR - Game.Logic.Phy.Object.SimpleBoss - <log4net.Error>Exception during StringFormat: 索引(从零开始)必须大于或等于零，且小于参数列表的大小。 <format>SimpleBoss OnAfterTakedBomb error:{1}</format><args>{System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.FourTerrorHawkNpc.OnAfterTakedBomb()
+   在 Game.Logic.Phy.Object.SimpleBoss.OnAfterTakedBomb() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Phy\Object\SimpleBoss.cs:行号 469}</args></log4net.Error>
+23:08:54,319 - [38] - ERROR - Game.Logic.Phy.Object.SimpleBoss - <log4net.Error>Exception during StringFormat: 索引(从零开始)必须大于或等于零，且小于参数列表的大小。 <format>SimpleBoss OnAfterTakedBomb error:{1}</format><args>{System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.FourTerrorHawkNpc.OnAfterTakedBomb()
+   在 Game.Logic.Phy.Object.SimpleBoss.OnAfterTakedBomb() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Phy\Object\SimpleBoss.cs:行号 469}</args></log4net.Error>
+23:10:56,091 - [187] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 顾铭大魔王, player.gp : 21904, add gp : 160000  ======== gp > 100000
+23:12:53,908 - [248] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 道心破碎, player. : 10135, remove TreasureScore : 3000
+23:13:03,943 - [179] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 道心破碎, player. : 7422, remove TreasureScore : 3000
+23:13:14,111 - [248] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 道心破碎, player. : 4422, add TreasureScore : 6274
+23:13:16,356 - [136] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 道心破碎, player. : 10696, remove TreasureScore : 3000
+23:13:26,553 - [175] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 道心破碎, player. : 7969, remove TreasureScore : 3000
+23:13:37,476 - [244] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 道心破碎, player. : 5290, remove TreasureScore : 3000
+23:13:50,539 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 道心破碎, player. : 2605, remove TreasureScore : 2580
+23:15:51,720 - [245] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : cai, player.gp : 1600, add gp : 240000  ======== gp > 100000
+23:16:03,896 - [326] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : iac, player.gp : 1600, add gp : 240000  ======== gp > 100000
+23:24:17,282 - [244] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 顾铭大魔王, player.gp : 185904, add gp : 120000  ======== gp > 100000
+23:33:24,002 - [100] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 漫天, player.offer : 2540976, add offer : 26400
+23:35:35,700 - [250] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 顾铭大魔王, player.gp : 313952, add gp : 120000  ======== gp > 100000
+23:35:54,476 - [233] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 漫天, player.offer : 2567376, add offer : 1200

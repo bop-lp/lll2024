@@ -1,0 +1,413 @@
+2025-05-21 17:22:39,565 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebForUsers.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebForUsers.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,801 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByGpList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByGpList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,841 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByOfferList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByOfferList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,854 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByDayOfferList_Out.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByDayOfferList_Out.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,855 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByDayOfferList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByDayOfferList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,868 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByWeekOfferList_Out.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByWeekOfferList_Out.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,869 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByWeekOfferList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByWeekOfferList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,883 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebForUsers.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebForUsers.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,884 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByAchievementPointList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByAchievementPointList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,897 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebForUsers.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebForUsers.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,898 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByAchievementPointDayList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByAchievementPointDayList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,911 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebForUsers.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebForUsers.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,911 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByAchievementPointWeekList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByAchievementPointWeekList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,924 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByGiftGpList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByGiftGpList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,938 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByDayGiftGp.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByDayGiftGp.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,952 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebForUsers.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebForUsers.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,953 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByWeekGiftGp.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByWeekGiftGp.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,967 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByDayFightPowerList_Out.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByDayFightPowerList_Out.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:39,967 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByDayFightPowerList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByDayFightPowerList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,011 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByConsortiaRiches.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByConsortiaRiches.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,014 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByConsortiaDayRiches.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByConsortiaDayRiches.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,018 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByConsortiaWeekRiches_Out.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByConsortiaWeekRiches_Out.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,018 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByConsortiaWeekRiches.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByConsortiaWeekRiches.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,021 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebForConsortia.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebForConsortia.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,021 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByConsortiaGiftGp.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByConsortiaGiftGp.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,024 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebForConsortia.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebForConsortia.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,024 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByConsortiaDayGiftGp.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByConsortiaDayGiftGp.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,028 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebForConsortia.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebForConsortia.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,028 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByConsortiaWeekGiftGp.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByConsortiaWeekGiftGp.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,032 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByConsortiaHonor.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByConsortiaHonor.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,035 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByConsortiaDayHonor_Out.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByConsortiaDayHonor_Out.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,035 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByConsortiaDayHonor.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByConsortiaDayHonor.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,039 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByConsortiaWeekHonor_Out.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByConsortiaWeekHonor_Out.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,039 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByConsortiaWeekHonor.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByConsortiaWeekHonor.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,042 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebForConsortia.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebForConsortia.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,042 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebByConsortiaLevel.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebByConsortiaLevel.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,057 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebForBestEquip.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebForBestEquip.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,131 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebForUsers.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebForUsers.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,131 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebByGpList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebByGpList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,132 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebForUsersByDay.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebForUsersByDay.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,132 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebByDayGPList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebByDayGPList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,133 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebByWeekGPList_Out.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebByWeekGPList_Out.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,133 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebByWeekGPList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebByWeekGPList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,134 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebByOfferList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebByOfferList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,135 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebByDayOfferList_Out.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebByDayOfferList_Out.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,135 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebByDayOfferList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebByDayOfferList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,136 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebByWeekOfferList_Out.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebByWeekOfferList_Out.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,136 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebByWeekOfferList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebByWeekOfferList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,138 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebByAchievementPointDayList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebByAchievementPointDayList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,139 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml CelebForUsers.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\CelebForUsers.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,140 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebByAchievementPointWeekList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebByAchievementPointWeekList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,141 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebForUsers.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebForUsers.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,141 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebByGiftGpList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebByGiftGpList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,142 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebForUsers.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebForUsers.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,142 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebByGiftGpDayList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebByGiftGpDayList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,143 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebForUsers.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebForUsers.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,143 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebByGiftGpWeekList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebByGiftGpWeekList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,145 - [11] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebByDayFightPowerList.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebByDayFightPowerList.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)
+2025-05-21 17:22:40,155 - [10] - ERROR - Tank.Request.csFunction - CreateCompressXml AreaCelebForConsortia.xml is fail!
+System.IO.IOException: 文件“D:\3.6QianYe\月光3.6\Site\Request\AreaCelebForConsortia.xml”正由另一进程使用，因此该进程无法访问此文件。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy)
+   在 System.IO.FileStream..ctor(String path, FileMode mode)
+   在 Tank.Request.csFunction.CreateCompressXml(String path, XElement result, String file, Boolean isCompress)

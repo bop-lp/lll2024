@@ -1,0 +1,8 @@
+2025-05-28 21:08:02,901 - client log:Error #1502: 脚本的执行时间已经超过了 15 秒的默认超时设置。
+Error: Error #1502: 脚本的执行时间已经超过了 15 秒的默认超时设置。
+	at ddt.manager::SocketManager/__socketData()[D:\3.6QianYe\前端\src\ddt\manager\SocketManager.as:699]
+	at flash.events::EventDispatcher/dispatchEventFunction()
+	at flash.events::EventDispatcher/dispatchEvent()
+	at road7th.comm::ByteSocket/handlePackage()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:295]
+	at road7th.comm::ByteSocket/readPackage()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:225]
+	at road7th.comm::ByteSocket/handleIncoming()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:186]

@@ -1,0 +1,8 @@
+2020-12-15 21:33:31,856 - [85] - ERROR - Tank.Request.Login - User Login error
+System.Security.Cryptography.CryptographicException: 不正确的数据。
+
+   在 System.Security.Cryptography.CryptographicException.ThrowCryptographicException(Int32 hr)
+   在 System.Security.Cryptography.RSACryptoServiceProvider.DecryptKey(SafeKeyHandle pKeyContext, Byte[] pbEncryptedKey, Int32 cbEncryptedKey, Boolean fOAEP, ObjectHandleOnStack ohRetDecryptedKey)
+   在 System.Security.Cryptography.RSACryptoServiceProvider.Decrypt(Byte[] rgb, Boolean fOAEP)
+   在 Road.Flash.CryptoHelper.RsaDecryt2(RSACryptoServiceProvider rsa, String src) 位置 D:\DanDanTang\06. - Source\Road.Flash\CryptoHelper.cs:行号 42
+   在 Tank.Request.Login.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\Login.ashx.cs:行号 38

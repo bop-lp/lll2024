@@ -1,0 +1,37 @@
+2025-06-16 14:27:48,902 - client log:Error #2030: 遇到文件尾。
+Error: Error #2030: 遇到文件尾。
+	at flash.utils::ByteArray/readUnsignedByte()
+	at ddt.manager::SocketManager/__socketData()[D:\3.6QianYe\前端\src\ddt\manager\SocketManager.as:698]
+	at flash.events::EventDispatcher/dispatchEventFunction()
+	at flash.events::EventDispatcher/dispatchEvent()
+	at road7th.comm::ByteSocket/handlePackage()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:295]
+	at road7th.comm::ByteSocket/readPackage()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:225]
+	at road7th.comm::ByteSocket/handleIncoming()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:186]
+2025-06-16 14:37:46,924 - client log:Error #2030: 遇到文件尾。
+Error: Error #2030: 遇到文件尾。
+	at flash.utils::ByteArray/readUnsignedByte()
+	at ddt.manager::SocketManager/__socketData()[D:\3.6QianYe\前端\src\ddt\manager\SocketManager.as:698]
+	at flash.events::EventDispatcher/dispatchEventFunction()
+	at flash.events::EventDispatcher/dispatchEvent()
+	at road7th.comm::ByteSocket/handlePackage()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:295]
+	at road7th.comm::ByteSocket/readPackage()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:225]
+	at road7th.comm::ByteSocket/handleIncoming()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:186]
+2025-06-16 19:48:15,200 - client log:Error #2030
+null
+2025-06-16 21:26:45,068 - client log:Error #2030: 遇到文件尾。
+Error: Error #2030: 遇到文件尾。
+	at flash.utils::ByteArray/readUnsignedByte()
+	at ddt.manager::SocketManager/__socketData()[D:\3.6QianYe\前端\src\ddt\manager\SocketManager.as:698]
+	at flash.events::EventDispatcher/dispatchEventFunction()
+	at flash.events::EventDispatcher/dispatchEvent()
+	at road7th.comm::ByteSocket/handlePackage()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:295]
+	at road7th.comm::ByteSocket/readPackage()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:225]
+	at road7th.comm::ByteSocket/handleIncoming()[D:\3.6QianYe\前端\src\road7th\comm\ByteSocket.as:186]
+2025-06-16 21:46:13,825 - client log:Error #2030
+null
+2025-06-16 22:09:08,914 - client log:Error #2030
+null
+2025-06-16 22:14:34,742 - client log:Error #2030
+null
+2025-06-16 22:26:17,965 - client log:Error #2030
+null

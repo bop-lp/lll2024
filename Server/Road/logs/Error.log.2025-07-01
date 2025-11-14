@@ -1,0 +1,4 @@
+06:53:00,946 - [345] - ERROR - Game.Base.BaseClient - not connected RecvCallback:System.Net.Sockets.SocketException (0x80004005): 你的主机中的软件中止了一个已建立的连接。
+   在 System.Net.Sockets.Socket.Send(Byte[] buffer)
+   在 Game.Server.GameClient.OnRecv(Int32 num_bytes) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\GameClient.cs:行号 76
+   在 Game.Base.BaseClient.RecvEventCallback(Object sender, SocketAsyncEventArgs e) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Base\BaseClient.cs:行号 191

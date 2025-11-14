@@ -1,0 +1,58 @@
+02:07:45,428 - [314] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 2323, player.gp : 250, add gp : 1600000  ======== gp > 100000
+15:31:04,521 - [367] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 112.13.60.112:9771)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendPlayerInfoHandler(UserGuildBattleInfo user, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+15:31:04,902 - [367] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 52 00 94 00 00 01 C4 00 00 00 00   q....R..........
+0010: 00 00 00 00 02                                    .....           
+
+15:31:04,909 - [221] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 112.13.60.112:9771)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendUpdateScore(UserGuildBattleInfo user, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+15:31:04,911 - [221] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 5B 00 94 00 00 01 C4 00 00 00 00   q....[..........
+0010: 00 00 00 00 0B                                    .....           
+
+15:31:12,714 - [367] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 112.13.60.112:9771)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+15:31:12,718 - [367] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 02 1E 02 B7 00 00 01 C4 00 00 00 00   q...............
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+15:31:12,760 - [367] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 112.13.60.112:9771)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+15:31:12,763 - [367] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 76 02 B7 00 00 01 C4 00 00 00 00   q....v..........
+0010: 00 00 00 00 01                                    .....           
+
+15:31:17,846 - [367] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 112.13.60.112:9771)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+15:31:17,847 - [367] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 02 40 00 F5 00 00 01 C4 00 00 00 00   q....@..........
+0010: 00 00 00 00 00 00 00 0F                           ........        
+
+15:42:19,372 - [100] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 112.13.60.112:9771)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+15:42:19,374 - [100] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 02 40 00 F5 00 00 01 C4 00 00 00 00   q....@..........
+0010: 00 00 00 00 00 00 00 0F                           ........        
+
+16:24:37,323 - [317] - ERROR - Game.Base.BaseConnector - Connect 202.189.6.143:8002 failed!
+16:24:37,473 - [148] - ERROR - Game.Server.GameServer - Center Server Disconnect! Stopping Server
+16:24:37,473 - [148] - ERROR - Game.Server.GameServer - Start the game server again after 1 second,and left try times:3
+16:24:38,327 - [299] - ERROR - Game.Base.BaseConnector - Connect 202.189.6.143:8002 failed!

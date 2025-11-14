@@ -1,0 +1,14 @@
+18:29:16,582 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+18:29:16,727 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+18:29:16,729 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+18:29:16,729 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+18:29:16,729 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+18:29:16,729 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+18:29:16,729 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+18:31:03,993 - [29] - ERROR - Game.Server.Games.GameMgr - Create game error:
+System.ArgumentException: 字符串的长度不能为零。
+   在 System.Reflection.RuntimeAssembly.GetType(RuntimeAssembly assembly, String name, Boolean throwOnError, Boolean ignoreCase, ObjectHandleOnStack type)
+   在 System.Reflection.RuntimeAssembly.GetType(String name, Boolean throwOnError, Boolean ignoreCase)
+   在 Game.Server.Managers.ScriptMgr.CreateInstance(String name) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Base\ScriptMgr.cs:行号 188
+   在 Game.Logic.PVEGame..ctor(Int32 id, Int32 roomId, PveInfo info, List`1 players, Map map, eRoomType roomType, eGameType gameType, Int32 timeType, eHardLevel hardLevel, Int32 currentFloor) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\PVEGame.cs:行号 123
+   在 Game.Server.Games.GameMgr.StartPVEGame(Int32 roomId, List`1 players, Int32 copyId, eRoomType roomType, eGameType gameType, Int32 timeType, eHardLevel hardLevel, Int32 levelLimits, Int32 currentFloor) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Games\GameMgr.cs:行号 298

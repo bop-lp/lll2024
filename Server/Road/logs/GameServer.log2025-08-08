@@ -1,0 +1,540 @@
+23:22:58,872 - [MAIN] - INFO  - Bussiness.GameProperties - Refreshing game properties!
+23:22:58,919 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+23:22:58,919 - [MAIN] - INFO  - Game.Server.GameServer - Recompile Scripts: True
+23:22:58,919 - [MAIN] - INFO  - Game.Server.GameServer - Server rules: true
+23:22:58,966 - [MAIN] - INFO  - Game.Server.GameServer - Registering global event handlers: true
+23:22:58,966 - [MAIN] - INFO  - Game.Server.GameServer - Script components: True
+23:22:58,966 - [MAIN] - INFO  - Game.Server.GameServer - Edition:36000: True
+23:22:58,966 - [MAIN] - INFO  - Game.Server.GameServer - InitSocket Port:9200: True
+23:22:58,982 - [MAIN] - INFO  - Game.Server.GameServer - AllocatePacketBuffers(): True
+23:22:58,982 - [MAIN] - INFO  - Game.Server.GameServer - LogMgr Init: True
+23:22:59,216 - [MAIN] - INFO  - Game.Server.GameServer - WorldMgr Init: True
+23:22:59,216 - [MAIN] - INFO  - Game.Server.GameServer - ServerEventMgr Init: True
+23:23:01,435 - [MAIN] - INFO  - Game.Server.GameServer - MapMgr Init: True
+23:23:01,466 - [MAIN] - INFO  - Game.Server.GameServer - ItemMgr Init: True
+23:23:01,513 - [MAIN] - INFO  - Game.Server.GameServer - ItemBox Init: True
+23:23:01,528 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+23:23:02,278 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+23:23:02,278 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+23:23:02,278 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+23:23:02,278 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+23:23:02,278 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+23:23:02,278 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+23:23:02,607 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\136014.bomb
+23:23:02,622 - [MAIN] - INFO  - Game.Server.GameServer - BallMgr Init: True
+23:23:02,622 - [MAIN] - INFO  - Game.Server.GameServer - BallConfigMgr Init: True
+23:23:02,622 - [MAIN] - INFO  - Game.Server.GameServer - FusionMgr Init: True
+23:23:02,638 - [MAIN] - INFO  - Game.Server.GameServer - AwardMgr Init: True
+23:23:02,653 - [MAIN] - INFO  - Game.Server.GameServer - NPCInfoMgr Init: True
+23:23:02,653 - [MAIN] - INFO  - Game.Server.GameServer - MissionInfoMgr Init: True
+23:23:02,653 - [MAIN] - INFO  - Game.Server.GameServer - PveInfoMgr Init: True
+23:23:02,669 - [MAIN] - INFO  - Game.Server.GameServer - Drop Init: True
+23:23:02,669 - [MAIN] - INFO  - Game.Server.GameServer - FightRateMgr Init: True
+23:23:02,685 - [MAIN] - INFO  - Game.Server.GameServer - Init ConsortiaLevelMgr: True
+23:23:02,685 - [MAIN] - INFO  - Game.Server.GameServer - StrengthenMgr Init: True
+23:23:02,685 - [MAIN] - INFO  - Game.Server.GameServer - PropItemMgr Init: True
+23:23:02,747 - [MAIN] - INFO  - Game.Server.GameServer - ShopMgr Init: True
+23:23:02,778 - [MAIN] - INFO  - Game.Server.GameServer - QuestMgr Init: True
+23:23:02,778 - [MAIN] - INFO  - Game.Server.GameServer - RoomMgr.Setup: True
+23:23:02,778 - [MAIN] - INFO  - Game.Server.GameServer - GameMgr.Start(): True
+23:23:02,778 - [MAIN] - INFO  - Game.Server.GameServer - ConsortiaMgr Init: True
+23:23:02,794 - [MAIN] - INFO  - Game.Server.GameServer - LanguageMgr Init: True
+23:23:02,794 - [MAIN] - INFO  - Game.Server.GameServer - ExperienceRateMgr Init: True
+23:23:02,794 - [MAIN] - INFO  - Game.Server.GameServer - MacroDropMgr Init: True
+23:23:02,810 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Battle server 140.210.18.216:8002 loaded...
+23:23:02,810 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Total 1 battle server loaded.
+23:23:02,810 - [MAIN] - INFO  - Game.Server.GameServer - BattleMgr Setup: True
+23:23:02,810 - [MAIN] - INFO  - Game.Server.GameServer - Init Global Timers: True
+23:23:02,810 - [MAIN] - INFO  - Game.Server.GameServer - MarryRoomMgr Init: True
+23:23:02,826 - [MAIN] - INFO  - Game.Server.GameServer - AchievementMgr Init: True
+23:23:02,826 - [MAIN] - INFO  - Game.Server.GameServer - LevelMgr Init: True
+23:23:02,826 - [MAIN] - INFO  - Game.Server.GameServer - ExerciseMgr.Init: True
+23:23:02,826 - [MAIN] - INFO  - Game.Server.GameServer - GoldEquipMgr.Init: True
+23:23:02,826 - [MAIN] - INFO  - Game.Server.GameServer - UserBoxMgr Init: True
+23:23:02,826 - [MAIN] - INFO  - Game.Server.GameServer - AcademyMgr Setup: True
+23:23:02,826 - [MAIN] - INFO  - Game.Server.GameServer - RankMgr Init: True
+23:23:02,841 - [MAIN] - INFO  - Game.Server.Managers.TaskMgr - LittleGame timer initialized!
+23:23:02,841 - [MAIN] - INFO  - Game.Server.GameServer - TaskMgr Init: True
+23:23:02,841 - [24] - WARN  - Game.Server.LittleGame.LittleGameWorldMgr - LittleGame Closed
+23:23:02,857 - [MAIN] - INFO  - Game.Server.GameServer - CardMgr Init: True
+23:23:02,857 - [MAIN] - INFO  - Game.Server.GameServer - QQTipsMgr Init: True
+23:23:02,888 - [MAIN] - INFO  - Game.Server.GameServer - ConsortiaTaskMgr Init: True
+23:23:02,903 - [MAIN] - INFO  - Game.Server.GameServer - WindMgr Init: True
+23:23:02,935 - [MAIN] - INFO  - Game.Server.GameServer - PetMgr Init: True
+23:23:02,935 - [MAIN] - INFO  - Game.Base.BaseConnector - Connected to 140.210.18.216:8002
+23:23:02,935 - [MAIN] - INFO  - Game.Server.GameServer - RingStationMgr Init: True
+23:23:02,935 - [MAIN] - INFO  - Game.Server.GameServer - CardBuffMgr Init: True
+23:23:02,950 - [MAIN] - INFO  - Game.Server.GameServer - SpaRoomMgr Init: True
+23:23:03,169 - [MAIN] - INFO  - Game.Server.GameServer - RobotManager Init: True
+23:23:03,185 - [MAIN] - INFO  - Game.Server.GameServer - EliteGameMgr Init: True
+23:23:03,185 - [MAIN] - INFO  - Game.Server.GameServer - NewTitleMgr Init: True
+23:23:03,200 - [MAIN] - INFO  - Game.Server.GameServer - TotemMgr Init: True
+23:23:03,200 - [MAIN] - INFO  - Game.Server.GameServer - EmblemMgr Init: True
+23:23:03,200 - [MAIN] - INFO  - Game.Server.GameServer - ActiveMgr Init: True
+23:23:03,200 - [MAIN] - INFO  - Game.Server.GameServer - EventRewardMgr Init: True
+23:23:03,216 - [MAIN] - INFO  - Game.Server.GameServer - AvatarColectionMgr Init: True
+23:23:03,216 - [MAIN] - INFO  - Game.Server.GameServer - GypsyShopMgr Init: True
+23:23:03,216 - [MAIN] - INFO  - Game.Server.GameServer - EveryDaySignInMgr Init: True
+23:23:03,247 - [MAIN] - INFO  - Game.Server.GameServer - MarkMgr Init: True
+23:23:03,247 - [MAIN] - INFO  - Game.Server.GameServer - NewActivityMgr Init: True
+23:23:03,247 - [MAIN] - INFO  - Game.Server.GameServer - BoguTurnMgr Init: True
+23:23:05,263 - [MAIN] - INFO  - Game.Server.GameServer - 新版世界boss Init: True
+23:23:05,278 - [MAIN] - INFO  - Game.Server.GameServer - 弹弹选秀 Init: True
+23:23:05,278 - [MAIN] - INFO  - Game.Base.Packets.PacketProcessor - PacketProcessor: Loaded 173 handlers from GameServer Assembly!
+23:23:05,278 - [MAIN] - INFO  - Game.Base.CommandMgr - Loaded 7 commands!
+23:23:05,294 - [MAIN] - INFO  - Game.Logic.Spells.SpellMgr - SpellMgr: Loaded 24 spell handlers from GameServer Assembly!
+23:23:05,294 - [MAIN] - INFO  - Game.Base.BaseConnector - Connected to 140.210.18.216:8001
+23:23:05,294 - [MAIN] - INFO  - Game.Server.GameServer - Login To CenterServer: True
+23:23:05,294 - [MAIN] - INFO  - Game.Base.BaseConnector - Connected to 140.210.18.216:8002
+23:23:05,294 - [MAIN] - INFO  - Game.Server.GameServer - base.Start(): True
+23:23:05,310 - [MAIN] - INFO  - Game.Server.GameServer - GameServer is now open for connections!
+23:24:02,826 - [25] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:24:02,950 - [25] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:24:02,950 - [25] - INFO  - Game.Server.GameServer - Buff all 0 players in 125ms
+23:24:02,950 - [25] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:24:02,950 - [25] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:24:02,950 - [25] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:25:02,836 - [37] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:25:02,852 - [37] - INFO  - Game23:30:05,433 - [MAIN] - INFO  - Bussiness.GameProperties - Refreshing game properties!
+23:30:05,469 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+23:30:05,471 - [MAIN] - INFO  - Game.Server.GameServer - Recompile Scripts: True
+23:30:05,472 - [MAIN] - INFO  - Game.Server.GameServer - Server rules: true
+23:30:05,510 - [MAIN] - INFO  - Game.Server.GameServer - Registering global event handlers: true
+23:30:05,510 - [MAIN] - INFO  - Game.Server.GameServer - Script components: True
+23:30:05,510 - [MAIN] - INFO  - Game.Server.GameServer - Edition:36000: True
+23:30:05,511 - [MAIN] - INFO  - Game.Server.GameServer - InitSocket Port:9200: True
+23:30:05,524 - [MAIN] - INFO  - Game.Server.GameServer - AllocatePacketBuffers(): True
+23:30:05,527 - [MAIN] - INFO  - Game.Server.GameServer - LogMgr Init: True
+23:30:05,610 - [MAIN] - INFO  - Game.Server.GameServer - WorldMgr Init: True
+23:30:05,612 - [MAIN] - INFO  - Game.Server.GameServer - ServerEventMgr Init: True
+23:30:05,677 - [MAIN] - INFO  - Game.Server.GameServer - MapMgr Init: True
+23:30:05,720 - [MAIN] - INFO  - Game.Server.GameServer - ItemMgr Init: True
+23:30:05,761 - [MAIN] - INFO  - Game.Server.GameServer - ItemBox Init: True
+23:30:05,772 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+23:30:05,835 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+23:30:05,836 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+23:30:05,836 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+23:30:05,836 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+23:30:05,836 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+23:30:05,836 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+23:30:05,865 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\136014.bomb
+23:30:05,865 - [MAIN] - INFO  - Game.Server.GameServer - BallMgr Init: True
+23:30:05,868 - [MAIN] - INFO  - Game.Server.GameServer - BallConfigMgr Init: True
+23:30:05,870 - [MAIN] - INFO  - Game.Server.GameServer - FusionMgr Init: True
+23:30:05,886 - [MAIN] - INFO  - Game.Server.GameServer - AwardMgr Init: True
+23:30:05,892 - [MAIN] - INFO  - Game.Server.GameServer - NPCInfoMgr Init: True
+23:30:05,895 - [MAIN] - INFO  - Game.Server.GameServer - MissionInfoMgr Init: True
+23:30:05,898 - [MAIN] - INFO  - Game.Server.GameServer - PveInfoMgr Init: True
+23:30:05,913 - [MAIN] - INFO  - Game.Server.GameServer - Drop Init: True
+23:30:05,915 - [MAIN] - INFO  - Game.Server.GameServer - FightRateMgr Init: True
+23:30:05,920 - [MAIN] - INFO  - Game.Server.GameServer - Init ConsortiaLevelMgr: True
+23:30:05,924 - [MAIN] - INFO  - Game.Server.GameServer - StrengthenMgr Init: True
+23:30:05,926 - [MAIN] - INFO  - Game.Server.GameServer - PropItemMgr Init: True
+23:30:05,980 - [MAIN] - INFO  - Game.Server.GameServer - ShopMgr Init: True
+23:30:06,009 - [MAIN] - INFO  - Game.Server.GameServer - QuestMgr Init: True
+23:30:06,010 - [MAIN] - INFO  - Game.Server.GameServer - RoomMgr.Setup: True
+23:30:06,011 - [MAIN] - INFO  - Game.Server.GameServer - GameMgr.Start(): True
+23:30:06,014 - [MAIN] - INFO  - Game.Server.GameServer - ConsortiaMgr Init: True
+23:30:06,017 - [MAIN] - INFO  - Game.Server.GameServer - LanguageMgr Init: True
+23:30:06,018 - [MAIN] - INFO  - Game.Server.GameServer - ExperienceRateMgr Init: True
+23:30:06,019 - [MAIN] - INFO  - Game.Server.GameServer - MacroDropMgr Init: True
+23:30:06,022 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Battle server 140.210.18.216:8002 loaded...
+23:30:06,023 - [MAIN] - INFO  - Game.Server.Battle.BattleMgr - Total 1 battle server loaded.
+23:30:06,023 - [MAIN] - INFO  - Game.Server.GameServer - BattleMgr Setup: True
+23:30:06,023 - [MAIN] - INFO  - Game.Server.GameServer - Init Global Timers: True
+23:30:06,027 - [MAIN] - INFO  - Game.Server.GameServer - MarryRoomMgr Init: True
+23:30:06,035 - [MAIN] - INFO  - Game.Server.GameServer - AchievementMgr Init: True
+23:30:06,037 - [MAIN] - INFO  - Game.Server.GameServer - LevelMgr Init: True
+23:30:06,038 - [MAIN] - INFO  - Game.Server.GameServer - ExerciseMgr.Init: True
+23:30:06,041 - [MAIN] - INFO  - Game.Server.GameServer - GoldEquipMgr.Init: True
+23:30:06,042 - [MAIN] - INFO  - Game.Server.GameServer - UserBoxMgr Init: True
+23:30:06,043 - [MAIN] - INFO  - Game.Server.GameServer - AcademyMgr Setup: True
+23:30:06,046 - [MAIN] - INFO  - Game.Server.GameServer - RankMgr Init: True
+23:30:06,053 - [MAIN] - INFO  - Game.Server.Managers.TaskMgr - LittleGame timer initialized!
+23:30:06,053 - [MAIN] - INFO  - Game.Server.GameServer - TaskMgr Init: True
+23:30:06,054 - [24] - WARN  - Game.Server.LittleGame.LittleGameWorldMgr - LittleGame Closed
+23:30:06,061 - [MAIN] - INFO  - Game.Server.GameServer - CardMgr Init: True
+23:30:06,062 - [MAIN] - INFO  - Game.Server.GameServer - QQTipsMgr Init: True
+23:30:06,095 - [MAIN] - INFO  - Game.Server.GameServer - ConsortiaTaskMgr Init: True
+23:30:06,111 - [MAIN] - INFO  - Game.Server.GameServer - WindMgr Init: True
+23:30:06,137 - [MAIN] - INFO  - Game.Server.GameServer - PetMgr Init: True
+23:30:06,139 - [MAIN] - INFO  - Game.Base.BaseConnector - Connected to 140.210.18.216:8002
+23:30:06,141 - [MAIN] - INFO  - Game.Server.GameServer - RingStationMgr Init: True
+23:30:06,144 - [MAIN] - INFO  - Game.Server.GameServer - CardBuffMgr Init: True
+23:30:06,151 - [MAIN] - INFO  - Game.Server.GameServer - SpaRoomMgr Init: True
+23:30:06,212 - [MAIN] - INFO  - Game.Server.GameServer - RobotManager Init: True
+23:30:06,217 - [MAIN] - INFO  - Game.Server.GameServer - EliteGameMgr Init: True
+23:30:06,223 - [MAIN] - INFO  - Game.Server.GameServer - NewTitleMgr Init: True
+23:30:06,225 - [MAIN] - INFO  - Game.Server.GameServer - TotemMgr Init: True
+23:30:06,229 - [MAIN] - INFO  - Game.Server.GameServer - EmblemMgr Init: True
+23:30:06,231 - [MAIN] - INFO  - Game.Server.GameServer - ActiveMgr Init: True
+23:30:06,234 - [MAIN] - INFO  - Game.Server.GameServer - EventRewardMgr Init: True
+23:30:06,238 - [MAIN] - INFO  - Game.Server.GameServer - AvatarColectionMgr Init: True
+23:30:06,241 - [MAIN] - INFO  - Game.Server.GameServer - GypsyShopMgr Init: True
+23:30:06,243 - [MAIN] - INFO  - Game.Server.GameServer - EveryDaySignInMgr Init: True
+23:30:06,260 - [MAIN] - INFO  - Game.Server.GameServer - MarkMgr Init: True
+23:30:06,262 - [MAIN] - INFO  - Game.Server.GameServer - NewActivityMgr Init: True
+23:30:06,264 - [MAIN] - INFO  - Game.Server.GameServer - BoguTurnMgr Init: True
+23:30:08,013 - [MAIN] - INFO  - Game.Server.GameServer - 新版世界boss Init: True
+23:30:08,013 - [MAIN] - INFO  - Game.Server.GameServer - 弹弹选秀 Init: True
+23:30:08,029 - [MAIN] - INFO  - Game.Base.Packets.PacketProcessor - PacketProcessor: Loaded 173 handlers from GameServer Assembly!
+23:30:08,029 - [MAIN] - INFO  - Game.Base.CommandMgr - Loaded 7 commands!
+23:30:08,029 - [MAIN] - INFO  - Game.Logic.Spells.SpellMgr - SpellMgr: Loaded 24 spell handlers from GameServer Assembly!
+23:30:08,029 - [MAIN] - INFO  - Game.Base.BaseConnector - Connected to 140.210.18.216:8001
+23:30:08,029 - [MAIN] - INFO  - Game.Server.GameServer - Login To CenterServer: True
+23:30:08,044 - [MAIN] - INFO  - Game.Base.BaseConnector - Connected to 140.210.18.216:8002
+23:30:08,044 - [MAIN] - INFO  - Game.Server.GameServer - base.Start(): True
+23:30:08,060 - [MAIN] - INFO  - Game.Server.GameServer - GameServer is now open for connections!
+23:31:06,028 - [35] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:31:06,060 - [35] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:31:06,060 - [35] - INFO  - Game.Server.GameServer - Buff all 0 players in 31ms
+23:31:06,060 - [35] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:31:06,060 - [35] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:31:06,060 - [35] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:32:06,028 - [44] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:32:06,043 - [44] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:32:06,043 - [44] - INFO  - Game.Server.GameServer - Buff all 0 players in 16ms
+23:32:06,043 - [44] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:32:06,043 - [44] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:32:06,043 - [44] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:33:06,028 - [42] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:33:06,028 - [47] - INFO  - Game.Server.GameServer - Begin ping check....
+23:33:06,028 - [47] - INFO  - Game.Server.GameServer - End ping check....
+23:33:06,028 - [47] - INFO  - Game.Server.GameServer - Begin ping center check....
+23:33:06,028 - [47] - INFO  - Game.Server.GameServer - End ping center check....
+23:33:06,044 - [42] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:33:06,044 - [42] - INFO  - Game.Server.GameServer - Buff all 0 players in 16ms
+23:33:06,044 - [42] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:33:06,044 - [42] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:33:06,044 - [42] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:34:06,036 - [48] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:34:06,052 - [48] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:34:06,052 - [48] - INFO  - Game.Server.GameServer - Buff all 0 players in 16ms
+23:34:06,052 - [48] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:34:06,052 - [48] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:34:06,052 - [48] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:35:06,035 - [64] - INFO  - Game.Server.GameServer - QQTips Scaning ...
+23:35:06,035 - [57] - INFO  - Game.Server.GameServer - Saving Record...
+23:35:06,035 - [64] - INFO  - Game.Server.GameServer - QQTips Scan complete!
+23:35:06,035 - [57] - INFO  - Game.Server.GameServer - Saving Record complete!
+23:35:06,050 - [53] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:35:06,066 - [53] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:35:06,066 - [53] - INFO  - Game.Server.GameServer - Buff all 0 players in 15ms
+23:35:06,066 - [53] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:35:06,066 - [53] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:35:06,066 - [53] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:36:06,033 - [57] - INFO  - Game.Server.GameServer - Begin ping check....
+23:36:06,033 - [57] - INFO  - Game.Server.GameServer - End ping check....
+23:36:06,033 - [57] - INFO  - Game.Server.GameServer - Begin ping center check....
+23:36:06,033 - [57] - INFO  - Game.Server.GameServer - End ping center check....
+23:36:06,064 - [53] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:36:06,080 - [53] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:36:06,080 - [53] - INFO  - Game.Server.GameServer - Buff all 0 players in 16ms
+23:36:06,080 - [53] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:36:06,080 - [53] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:36:06,080 - [53] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:37:06,075 - [54] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:37:06,091 - [54] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:37:06,091 - [54] - INFO  - Game.Server.GameServer - Buff all 0 players in 16ms
+23:37:06,091 - [54] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:37:06,091 - [54] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:37:06,091 - [54] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:38:03,438 - [71] - INFO  - Game.Base.BaseServer - Incoming connection from 171.116.207.45:7514
+23:38:03,735 - [71] - INFO  - Game.Base.BaseClient - Disconnecting client (171.116.207.45:7514), received bytes=0
+23:38:03,813 - [71] - INFO  - Game.Base.BaseServer - Incoming connection from 171.116.207.45:7516
+23:38:06,078 - [54] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:38:06,094 - [54] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:38:06,094 - [54] - INFO  - Game.Server.GameServer - Buff all 0 players in 16ms
+23:38:06,094 - [54] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:38:06,094 - [54] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:38:06,094 - [54] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:38:52,201 - [71] - INFO  - Game.Base.BaseServer - Incoming connection from 171.116.207.45:7662
+23:38:52,248 - [60] - INFO  - Game.Base.BaseClient - Disconnecting client (171.116.207.45:7662), received bytes=0
+23:38:52,295 - [71] - INFO  - Game.Base.BaseServer - Incoming connection from 171.116.207.45:7663
+23:39:06,035 - [77] - INFO  - Game.Server.GameServer - Begin ping check....
+23:39:06,035 - [77] - INFO  - Game.Server.GameServer - End ping check....
+23:39:06,035 - [77] - INFO  - Game.Server.GameServer - Begin ping center check....
+23:39:06,035 - [77] - INFO  - Game.Server.GameServer - End ping center check....
+23:39:06,082 - [68] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:39:06,097 - [68] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:39:06,097 - [68] - INFO  - Game.Server.GameServer - Buff all 1 players in 16ms
+23:39:06,097 - [68] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:39:06,097 - [68] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:39:06,097 - [68] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:40:06,036 - [76] - INFO  - Game.Server.GameServer - QQTips Scaning ...
+23:40:06,036 - [78] - INFO  - Game.Server.GameServer - Saving Record...
+23:40:06,036 - [73] - INFO  - Game.Server.GameServer - Saving database...
+23:40:06,036 - [78] - INFO  - Game.Server.GameServer - Saving Record complete!
+23:40:06,036 - [76] - INFO  - Game.Server.GameServer - QQTips Scan complete!
+23:40:06,083 - [80] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:40:06,099 - [80] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:40:06,099 - [80] - INFO  - Game.Server.GameServer - Buff all 1 players in 16ms
+23:40:06,099 - [80] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:40:06,099 - [80] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:40:06,099 - [80] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:40:06,193 - [73] - INFO  - Game.Server.GameServer - Saving database complete!
+23:40:06,193 - [73] - INFO  - Game.Server.GameServer - Saved all databases and 1 players in 156ms
+23:41:06,086 - [98] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:41:06,101 - [98] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:41:06,101 - [98] - INFO  - Game.Server.GameServer - Buff all 1 players in 15ms
+23:41:06,101 - [98] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:41:06,101 - [98] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:41:06,101 - [98] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:42:06,049 - [106] - INFO  - Game.Server.GameServer - Begin ping check....
+23:42:06,049 - [106] - INFO  - Game.Server.GameServer - End ping check....
+23:42:06,049 - [106] - INFO  - Game.Server.GameServer - Begin ping center check....
+23:42:06,049 - [106] - INFO  - Game.Server.GameServer - End ping center check....
+23:42:06,096 - [98] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:42:06,111 - [98] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:42:06,111 - [98] - INFO  - Game.Server.GameServer - Buff all 1 players in 15ms
+23:42:06,111 - [98] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:42:06,111 - [98] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:42:06,111 - [98] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:43:06,101 - [112] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:43:06,116 - [112] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:43:06,116 - [112] - INFO  - Game.Server.GameServer - Buff all 1 players in 16ms
+23:43:06,116 - [112] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:43:06,116 - [112] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:43:06,116 - [112] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:44:06,110 - [111] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:44:06,126 - [111] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:44:06,126 - [111] - INFO  - Game.Server.GameServer - Buff all 1 players in 16ms
+23:44:06,126 - [111] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:44:06,126 - [111] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:44:06,126 - [111] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:44:39,372 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 60250, add gp : 1980000  ======== gp > 100000
+23:44:39,372 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 2040250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 4020250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 6000250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 7980250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 9960250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 11940250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 13920250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 15900250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 17880250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 19860250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 21840250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 23820250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 25800250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 27780250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 29760250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 31740250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 33720250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 35700250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 37680250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 39660250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 41640250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 43620250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 45600250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 47580250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 49560250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 51540250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 53520250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 55500250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 57480250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 59460250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 61440250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 63420250, add gp : 1980000  ======== gp > 100000
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 0, add offer : 19800
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 19800, add offer : 19800
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 39600, add offer : 19800
+23:44:39,388 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 59400, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 79200, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 99000, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 118800, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 138600, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 158400, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 178200, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 198000, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 217800, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 237600, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 257400, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 277200, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 297000, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 316800, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 336600, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 356400, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 376200, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 396000, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 415800, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 435600, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 455400, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 475200, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 495000, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 514800, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 534600, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 554400, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 574200, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 594000, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 613800, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 633600, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 653400, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 673200, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 693000, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 712800, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 732600, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 752400, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 772200, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 792000, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 811800, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 831600, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 851400, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 871200, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 891000, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 910800, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 930600, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 950400, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 970200, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 990000, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 1009800, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 1029600, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 1049400, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 1069200, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 1089000, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 1108800, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 1128600, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 1148400, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 1168200, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 1188000, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 1207800, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 1227600, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 1247400, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 1267200, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 1287000, add offer : 19800
+23:44:39,404 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.offer : 1306800, add offer : 19800
+23:45:06,039 - [113] - INFO  - Game.Server.GameServer - QQTips Scaning ...
+23:45:06,039 - [113] - INFO  - Game.Server.GameServer - QQTips Scan complete!
+23:45:06,039 - [93] - INFO  - Game.Server.GameServer - Saving Record...
+23:45:06,039 - [93] - INFO  - Game.Server.GameServer - Saving Record complete!
+23:45:06,054 - [111] - INFO  - Game.Server.GameServer - Begin ping check....
+23:45:06,054 - [111] - INFO  - Game.Server.GameServer - End ping check....
+23:45:06,054 - [111] - INFO  - Game.Server.GameServer - Begin ping center check....
+23:45:06,054 - [111] - INFO  - Game.Server.GameServer - End ping center check....
+23:45:06,117 - [127] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:45:06,132 - [127] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:45:06,132 - [127] - INFO  - Game.Server.GameServer - Buff all 1 players in 16ms
+23:45:06,132 - [127] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:45:06,132 - [127] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:45:06,132 - [127] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:46:06,123 - [113] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:46:06,138 - [113] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:46:06,138 - [113] - INFO  - Game.Server.GameServer - Buff all 1 players in 16ms
+23:46:06,138 - [113] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:46:06,138 - [113] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:46:06,138 - [113] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:47:06,132 - [96] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:47:06,148 - [96] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:47:06,148 - [96] - INFO  - Game.Server.GameServer - Buff all 1 players in 15ms
+23:47:06,148 - [96] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:47:06,148 - [96] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:47:06,148 - [96] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:48:06,060 - [154] - INFO  - Game.Server.GameServer - Begin ping check....
+23:48:06,060 - [154] - INFO  - Game.Server.GameServer - End ping check....
+23:48:06,060 - [154] - INFO  - Game.Server.GameServer - Begin ping center check....
+23:48:06,060 - [154] - INFO  - Game.Server.GameServer - End ping center check....
+23:48:06,138 - [139] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:48:06,154 - [139] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:48:06,154 - [139] - INFO  - Game.Server.GameServer - Buff all 1 players in 15ms
+23:48:06,154 - [139] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:48:06,154 - [139] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:48:06,154 - [139] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:49:06,147 - [137] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:49:06,163 - [137] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:49:06,163 - [137] - INFO  - Game.Server.GameServer - Buff all 1 players in 15ms
+23:49:06,163 - [137] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:49:06,163 - [137] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:49:06,163 - [137] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:50:06,037 - [146] - INFO  - Game.Server.GameServer - Saving database...
+23:50:06,052 - [149] - INFO  - Game.Server.GameServer - QQTips Scaning ...
+23:50:06,052 - [149] - INFO  - Game.Server.GameServer - QQTips Scan complete!
+23:50:06,052 - [148] - INFO  - Game.Server.GameServer - Saving Record...
+23:50:06,052 - [148] - INFO  - Game.Server.GameServer - Saving Record complete!
+23:50:06,068 - [146] - INFO  - Game.Server.GameServer - Saving database complete!
+23:50:06,068 - [146] - INFO  - Game.Server.GameServer - Saved all databases and 1 players in 31ms
+23:50:06,162 - [151] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:50:06,177 - [151] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:50:06,177 - [151] - INFO  - Game.Server.GameServer - Buff all 1 players in 16ms
+23:50:06,177 - [151] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:50:06,177 - [151] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:50:06,177 - [151] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:51:06,071 - [146] - INFO  - Game.Server.GameServer - Begin ping check....
+23:51:06,071 - [146] - INFO  - Game.Server.GameServer - End ping check....
+23:51:06,071 - [146] - INFO  - Game.Server.GameServer - Begin ping center check....
+23:51:06,071 - [146] - INFO  - Game.Server.GameServer - End ping center check....
+23:51:06,165 - [154] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:51:06,180 - [154] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:51:06,180 - [154] - INFO  - Game.Server.GameServer - Buff all 1 players in 15ms
+23:51:06,180 - [154] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:51:06,180 - [154] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:51:06,180 - [154] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:52:06,168 - [139] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:52:06,196 - [139] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:52:06,196 - [139] - INFO  - Game.Server.GameServer - Buff all 1 players in 31ms
+23:52:06,196 - [139] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:52:06,197 - [139] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:52:06,197 - [139] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:53:06,176 - [147] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:53:06,191 - [147] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:53:06,191 - [147] - INFO  - Game.Server.GameServer - Buff all 1 players in 15ms
+23:53:06,191 - [147] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:53:06,191 - [147] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:53:06,191 - [147] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:54:06,074 - [96] - INFO  - Game.Server.GameServer - Begin ping check....
+23:54:06,074 - [96] - INFO  - Game.Server.GameServer - End ping check....
+23:54:06,074 - [96] - INFO  - Game.Server.GameServer - Begin ping center check....
+23:54:06,074 - [96] - INFO  - Game.Server.GameServer - End ping center check....
+23:54:06,184 - [143] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:54:06,197 - [143] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:54:06,197 - [143] - INFO  - Game.Server.GameServer - Buff all 1 players in 16ms
+23:54:06,197 - [143] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:54:06,197 - [143] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:54:06,197 - [143] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:54:06,884 - [187] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player. : 0, add money : 9999999
+23:55:06,063 - [152] - INFO  - Game.Server.GameServer - QQTips Scaning ...
+23:55:06,063 - [152] - INFO  - Game.Server.GameServer - QQTips Scan complete!
+23:55:06,063 - [155] - INFO  - Game.Server.GameServer - Saving Record...
+23:55:06,079 - [155] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+23:55:06,079 - [155] - INFO  - Game.Server.GameServer - Saving Record complete!
+23:55:06,188 - [147] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:55:06,204 - [147] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:55:06,204 - [147] - INFO  - Game.Server.GameServer - Buff all 1 players in 16ms
+23:55:06,204 - [147] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:55:06,204 - [147] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:55:06,204 - [147] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:55:42,721 - [180] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player. : 10058607, remove money : 300000
+23:55:45,705 - [180] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player. : 9758607, remove money : 300000
+23:56:06,195 - [147] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:56:06,226 - [147] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:56:06,226 - [147] - INFO  - Game.Server.GameServer - Buff all 1 players in 31ms
+23:56:06,226 - [147] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:56:06,226 - [147] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:56:06,226 - [147] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:57:06,082 - [179] - INFO  - Game.Server.GameServer - Begin ping check....
+23:57:06,082 - [179] - INFO  - Game.Server.GameServer - End ping check....
+23:57:06,082 - [179] - INFO  - Game.Server.GameServer - Begin ping center check....
+23:57:06,082 - [179] - INFO  - Game.Server.GameServer - End ping center check....
+23:57:06,207 - [185] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:57:06,223 - [185] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:57:06,223 - [185] - INFO  - Game.Server.GameServer - Buff all 1 players in 16ms
+23:57:06,223 - [185] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:57:06,223 - [185] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:57:06,223 - [185] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:58:06,215 - [155] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:58:06,230 - [155] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:58:06,230 - [155] - INFO  - Game.Server.GameServer - Buff all 1 players in 15ms
+23:58:06,230 - [155] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:58:06,230 - [155] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:58:06,230 - [155] - INFO  - Game.Server.GameServer - GameMgr Scan complete!
+23:59:06,218 - [172] - INFO  - Game.Server.GameServer - Buff Scaning ...
+23:59:06,233 - [172] - INFO  - Game.Server.GameServer - Buff Scan complete!
+23:59:06,233 - [172] - INFO  - Game.Server.GameServer - Buff all 1 players in 15ms
+23:59:06,233 - [172] - INFO  - Game.Server.GameServer - GameMgr Scaning ...
+23:59:06,233 - [172] - INFO  - Game.Server.GameServer - GameMgr.SynDate: 1
+23:59:06,233 - [172] - INFO  - Game.Server.GameServer - GameMgr Scan complete!

@@ -1,0 +1,711 @@
+2025-10-05 19:18:30,208 - [39] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 19:18:30,222 - [39] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 19:24:30,623 - [98] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 19:24:30,623 - [98] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 19:40:24,428 - [259] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 19:40:24,428 - [259] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 19:41:20,031 - [258] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 19:41:20,031 - [258] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 19:41:47,434 - [306] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 19:41:47,435 - [306] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 19:46:27,702 - [321] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 19:46:27,702 - [321] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 19:46:42,587 - [320] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 19:46:42,587 - [320] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 20:08:10,101 - [322] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 21:26:32,606 - [9] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 21:26:32,921 - [309] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 21:26:33,575 - [314] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 21:26:33,591 - [314] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 21:28:01,666 - [248] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 21:28:01,666 - [248] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 21:28:05,791 - [9] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.GetAuctionPage(Int32 page, String name, Int32 type, Int32 pay, Int32& total, Int32 userID, Int32 buyID, Int32 order, Boolean sort, Int32 size, String AuctionIDs)
+2025-10-05 21:28:06,436 - [310] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.GetAuctionPage(Int32 page, String name, Int32 type, Int32 pay, Int32& total, Int32 userID, Int32 buyID, Int32 order, Boolean sort, Int32 size, String AuctionIDs)
+2025-10-05 21:35:08,857 - [261] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 21:35:08,857 - [261] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 21:38:03,069 - [281] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 21:38:03,402 - [233] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 21:38:03,901 - [136] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 21:38:03,901 - [136] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 21:38:14,432 - [270] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 21:39:14,471 - [16] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 21:39:14,471 - [16] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 21:39:31,948 - [237] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 21:39:31,948 - [237] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 21:41:17,891 - [225] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 21:42:07,615 - [272] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.GetAuctionPage(Int32 page, String name, Int32 type, Int32 pay, Int32& total, Int32 userID, Int32 buyID, Int32 order, Boolean sort, Int32 size, String AuctionIDs)
+2025-10-05 21:42:07,928 - [264] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.GetAuctionPage(Int32 page, String name, Int32 type, Int32 pay, Int32& total, Int32 userID, Int32 buyID, Int32 order, Boolean sort, Int32 size, String AuctionIDs)
+2025-10-05 21:42:23,534 - [241] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 21:42:24,187 - [287] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 21:42:24,234 - [286] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 21:42:24,658 - [233] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 21:42:24,718 - [205] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 21:42:26,112 - [248] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 21:42:26,139 - [255] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 21:42:27,181 - [281] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 21:42:27,296 - [268] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 21:48:37,288 - [301] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 21:48:37,288 - [301] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 22:03:26,443 - [322] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.GetAuctionPage(Int32 page, String name, Int32 type, Int32 pay, Int32& total, Int32 userID, Int32 buyID, Int32 order, Boolean sort, Int32 size, String AuctionIDs)
+2025-10-05 22:03:26,875 - [285] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.GetAuctionPage(Int32 page, String name, Int32 type, Int32 pay, Int32& total, Int32 userID, Int32 buyID, Int32 order, Boolean sort, Int32 size, String AuctionIDs)
+2025-10-05 22:19:49,675 - [213] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 22:19:49,675 - [213] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 22:22:39,439 - [258] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:22:39,825 - [325] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:22:40,718 - [291] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 22:22:40,718 - [291] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 22:23:03,139 - [307] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:23:29,627 - [297] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 22:23:29,627 - [297] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 22:24:02,441 - [307] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:24:06,782 - [256] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:24:45,683 - [274] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:24:52,843 - [152] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:25:09,329 - [297] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:25:10,584 - [311] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:25:40,616 - [312] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:25:46,801 - [311] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:26:00,785 - [152] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:26:40,844 - [320] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:26:46,954 - [215] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:27:25,832 - [277] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:27:32,905 - [293] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:27:36,556 - [266] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:27:38,118 - [312] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:27:50,872 - [288] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:28:00,419 - [227] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:28:02,287 - [329] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:37:09,166 - [16] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:37:09,442 - [9] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:37:09,966 - [285] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 22:37:09,966 - [285] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 22:38:49,714 - [219] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:38:49,983 - [241] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:38:50,614 - [316] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 22:38:50,614 - [316] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 22:40:19,245 - [138] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:40:19,731 - [244] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:40:31,343 - [241] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:40:31,385 - [297] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:40:32,222 - [269] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:40:32,269 - [231] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:40:35,507 - [301] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:40:35,562 - [316] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:41:04,269 - [219] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:41:04,269 - [272] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:41:16,791 - [316] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 22:41:16,791 - [316] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 22:44:48,521 - [330] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 22:44:48,521 - [330] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 22:45:50,506 - [297] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:45:54,065 - [238] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:49:48,072 - [228] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:49:58,498 - [186] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:50:09,706 - [237] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:50:20,591 - [207] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:50:31,262 - [273] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:50:41,302 - [214] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:50:50,949 - [237] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:51:17,588 - [128] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:51:49,380 - [202] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:52:20,621 - [321] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:53:10,870 - [167] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:54:03,911 - [186] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:54:57,875 - [305] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:54:59,935 - [321] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:55:01,698 - [246] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:55:02,998 - [255] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:55:04,545 - [93] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:55:05,945 - [213] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:55:07,475 - [255] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:55:09,067 - [265] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:55:10,714 - [279] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:55:12,875 - [304] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:55:14,461 - [122] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:55:25,075 - [213] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:55:33,099 - [186] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 22:55:38,789 - [287] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 23:04:35,188 - [321] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 23:04:43,259 - [279] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 23:04:55,043 - [128] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 23:05:01,059 - [192] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 23:05:08,389 - [291] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 23:05:15,529 - [207] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 23:05:24,170 - [217] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 23:06:09,904 - [329] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 23:07:42,791 - [291] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 23:07:46,784 - [279] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate()
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader)
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID)
+2025-10-05 23:12:11,096 - [292] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 23:12:11,096 - [292] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 23:13:30,084 - [273] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 23:13:30,084 - [273] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 23:17:03,956 - [206] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 23:17:03,956 - [206] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 23:18:24,802 - [140] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 23:18:24,802 - [140] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 23:35:38,308 - [157] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 23:35:38,308 - [157] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 23:37:06,296 - [159] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 23:37:06,296 - [159] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 23:42:59,211 - [187] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 23:42:59,211 - [187] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 23:44:03,576 - [282] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 23:44:03,576 - [282] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 23:45:56,262 - [177] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 23:45:56,262 - [177] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)
+2025-10-05 23:46:30,989 - [120] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID)
+2025-10-05 23:46:30,989 - [120] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context)

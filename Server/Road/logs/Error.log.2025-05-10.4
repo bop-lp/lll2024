@@ -1,0 +1,23 @@
+04:51:33,888 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+04:51:34,033 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+04:51:34,034 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+04:51:34,034 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+04:51:34,034 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+04:51:34,034 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+04:51:34,034 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+04:52:25,555 - [MAIN] - FATAL - Game.Server.GameServer - Unhandled exception!
+System.ArgumentNullException: 值不能为 null。
+参数名: item
+   在 System.Windows.Forms.ListBox.ObjectCollection.AddInternal(Object item)
+   在 System.Windows.Forms.ListBox.ObjectCollection.Add(Object item)
+   在 Game.Manager.Manager.全局_Tick(Object sender, EventArgs e) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Manager\Manager.cs:行号 249
+   在 System.Windows.Forms.Timer.OnTick(EventArgs e)
+   在 System.Windows.Forms.Timer.TimerNativeWindow.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+   在 System.Windows.Forms.UnsafeNativeMethods.DispatchMessageW(MSG& msg)
+   在 System.Windows.Forms.Application.ComponentManager.System.Windows.Forms.UnsafeNativeMethods.IMsoComponentManager.FPushMessageLoop(IntPtr dwComponentID, Int32 reason, Int32 pvLoopData)
+   在 System.Windows.Forms.Application.ThreadContext.RunMessageLoopInner(Int32 reason, ApplicationContext context)
+   在 System.Windows.Forms.Application.ThreadContext.RunMessageLoop(Int32 reason, ApplicationContext context)
+   在 Game.Service.actions.ConsoleStart.GMTool() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\actions\ConsoleStart.cs:行号 44
+   在 Game.Service.actions.ConsoleStart.OnAction(Hashtable parameters) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\actions\ConsoleStart.cs:行号 86
+   在 Game.Service.Program.Main(String[] args) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\Program.cs:行号 42

@@ -1,0 +1,29 @@
+08:55:45,753 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+08:55:45,863 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+08:55:45,863 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+08:55:45,863 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+08:55:45,863 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+08:55:45,864 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+08:55:45,864 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+08:56:51,365 - [46] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 127.0.0.1:65227)
+System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Server.GameObjects.GamePlayer.GetVipBankBagCount() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\GameObjects\GamePlayer.cs:行号 803
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\完成\UserChangeItemPlaceHandler.cs:行号 59
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+08:56:51,373 - [46] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 7C 00 31 00 00 00 01 00 00 00 00   q..#.|.1........
+0010: 00 00 00 00 00 00 00 00 21 35 FF FF FF FF 00 00   ........!5......
+0020: 00 01 00                                          ...             
+
+08:57:15,647 - [46] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 127.0.0.1:65227)
+System.InvalidOperationException: 序列不包含任何元素
+   在 System.Linq.Enumerable.Max(IEnumerable`1 source)
+   在 Game.Server.GameObjects.GamePlayer.GetVipBankBagCount()
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+08:57:15,648 - [46] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 7A 00 31 00 00 00 01 00 00 00 00   q..#.z.1........
+0010: 00 00 00 00 00 00 00 00 1F 35 FF FF FF FF 00 00   .........5......
+0020: 00 01 00                                          ...             
+

@@ -1,0 +1,151 @@
+2023-08-07 16:57:17,786 - [12] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 16:57:18,404 - [12] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\FeedbackBussiness.cs:行号 146
+2023-08-07 16:57:18,405 - [12] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2023-08-07 16:58:32,099 - [24] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 16:58:39,784 - [24] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 16:58:45,267 - [24] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 16:58:53,066 - [24] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 16:58:56,867 - [23] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 16:59:01,984 - [5] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 16:59:05,188 - [23] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:00:28,621 - [30] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:05:10,721 - [47] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:05:11,288 - [50] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\FeedbackBussiness.cs:行号 146
+2023-08-07 17:05:11,288 - [50] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2023-08-07 17:05:31,208 - [50] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:07:04,442 - [50] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:07:07,615 - [39] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:07:10,476 - [50] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:07:13,405 - [47] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:07:16,356 - [51] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:07:18,809 - [47] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:07:21,410 - [51] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:08:42,922 - [27] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:11:34,410 - [35] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:12:04,158 - [35] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:12:08,408 - [56] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:12:12,725 - [35] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:12:16,409 - [22] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:12:20,210 - [22] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:12:25,476 - [22] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-07 17:12:28,527 - [9] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258

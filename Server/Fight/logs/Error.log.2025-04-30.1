@@ -1,0 +1,8 @@
+2025-04-30 05:07:48,127 - [6] - ERROR - Game.Logic.BaseGame - Map update error:
+System.ArgumentNullException: String 引用没有设置为 String 的实例。
+参数名: s
+   在 System.DateTimeParse.Parse(String s, DateTimeFormatInfo dtfi, DateTimeStyles styles)
+   在 System.DateTime.Parse(String s)
+   在 Game.Logic.PVPGame.GameOver() 位置 D:\3.6\DDTANK\DDTank_3.0_AddFunction\后端\小胡新\灵魂印记版本\Source_Road\Game.Logic\PVPGame.cs:行号 539
+   在 Game.Logic.Actions.CheckPVPGameStateAction.Execute(BaseGame game, Int64 tick) 位置 D:\3.6\DDTANK\DDTank_3.0_AddFunction\后端\小胡新\灵魂印记版本\Source_Road\Game.Logic\Actions\CheckPVPGameStateAction.cs:行号 62
+   在 Game.Logic.BaseGame.Update(Int64 tick) 位置 D:\3.6\DDTANK\DDTank_3.0_AddFunction\后端\小胡新\灵魂印记版本\Source_Road\Game.Logic\BaseGame.cs:行号 3515

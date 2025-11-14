@@ -1,0 +1,17 @@
+23:41:58,509 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+23:41:58,629 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+23:41:58,630 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+23:41:58,630 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+23:41:58,630 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+23:41:58,630 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+23:41:58,630 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+23:42:59,739 - [39] - ERROR - Game.Server.GameObjects.GamePlayer - Error Login!
+System.IO.FileNotFoundException: 未能找到文件“D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\背包神器.txt”。
+文件名:“D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\bin\Debug\背包神器.txt”
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share, Int32 bufferSize, FileOptions options, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.StreamReader..ctor(String path, Encoding encoding, Boolean detectEncodingFromByteOrderMarks, Int32 bufferSize, Boolean checkHost)
+   在 System.IO.StreamReader..ctor(String path)
+   在 Game.Server.GameUtils.PlayerEquipInventory.UpdatePlayerProperties() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\GameUtils\PlayerEquipInventory.cs:行号 362
+   在 Game.Server.GameObjects.GamePlayer.Login() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\GameObjects\GamePlayer.cs:行号 2692

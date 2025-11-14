@@ -1,0 +1,20 @@
+2020-12-14 15:13:06,505 - [113] - ERROR - Tank.Request.ApprenticeshipClubList - System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateApprenticeShipInfo(PlayerInfo info) 位置 D:\DanDanTang\06. - Source\Road.Flash\FlashUtils.cs:行号 957
+   在 Tank.Request.ApprenticeshipClubList.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\ApprenticeshipClubList.ashx.cs:行号 69
+2020-12-14 15:13:08,812 - [38] - ERROR - Tank.Request.ApprenticeshipClubList - System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateApprenticeShipInfo(PlayerInfo info) 位置 D:\DanDanTang\06. - Source\Road.Flash\FlashUtils.cs:行号 957
+   在 Tank.Request.ApprenticeshipClubList.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\ApprenticeshipClubList.ashx.cs:行号 69
+2020-12-14 15:13:11,631 - [97] - ERROR - Tank.Request.ApprenticeshipClubList - System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateApprenticeShipInfo(PlayerInfo info) 位置 D:\DanDanTang\06. - Source\Road.Flash\FlashUtils.cs:行号 957
+   在 Tank.Request.ApprenticeshipClubList.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\ApprenticeshipClubList.ashx.cs:行号 69
+2020-12-14 15:13:29,052 - [38] - ERROR - Tank.Request.ApprenticeshipClubList - System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateApprenticeShipInfo(PlayerInfo info) 位置 D:\DanDanTang\06. - Source\Road.Flash\FlashUtils.cs:行号 957
+   在 Tank.Request.ApprenticeshipClubList.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\ApprenticeshipClubList.ashx.cs:行号 69

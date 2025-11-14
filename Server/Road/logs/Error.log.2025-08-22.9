@@ -1,0 +1,71 @@
+15:14:46,035 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+15:19:59,563 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+15:26:40,928 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+15:33:06,574 - [46] - ERROR - Game.Logic.Phy.Object.SimpleBoss - SimpleBoss StartAttacking error:System.OutOfMemoryException: 数组维度超过了支持的范围。
+   在 System.Collections.Generic.List`1.set_Capacity(Int32 value)
+   在 System.Collections.Generic.List`1.EnsureCapacity(Int32 min)
+   在 System.Collections.Generic.List`1.Add(T item)
+   在 Game.Logic.Phy.Object.Living.MoveTo(Int32 x, Int32 y, String action, Int32 delay, String sAction, Int32 speed, LivingCallBack callback, Int32 delayCallback)
+   在 Game.Logic.Phy.Object.Living.MoveTo(Int32 x, Int32 y, String action, Int32 delay, String sAction, Int32 speed, LivingCallBack callback)
+   在 Game.Logic.Phy.Object.Living.MoveTo(Int32 x, Int32 y, String action, Int32 delay, Int32 speed)
+   在 GameServerScript.AI.NPC.QXBoss70004.PersonalAttack()
+   在 GameServerScript.AI.NPC.QXBoss70004.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleBoss.StartAttacking()
+15:33:27,734 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+15:33:53,885 - [46] - ERROR - Game.Logic.Phy.Object.SimpleBoss - SimpleBoss StartAttacking error:System.OutOfMemoryException: 数组维度超过了支持的范围。
+   在 System.Collections.Generic.List`1.set_Capacity(Int32 value)
+   在 System.Collections.Generic.List`1.EnsureCapacity(Int32 min)
+   在 System.Collections.Generic.List`1.Add(T item)
+   在 Game.Logic.Phy.Object.Living.MoveTo(Int32 x, Int32 y, String action, Int32 delay, String sAction, Int32 speed, LivingCallBack callback, Int32 delayCallback)
+   在 Game.Logic.Phy.Object.Living.MoveTo(Int32 x, Int32 y, String action, Int32 delay, String sAction, Int32 speed, LivingCallBack callback)
+   在 Game.Logic.Phy.Object.Living.MoveTo(Int32 x, Int32 y, String action, Int32 delay, Int32 speed)
+   在 GameServerScript.AI.NPC.QXBoss70004.PersonalAttack()
+   在 GameServerScript.AI.NPC.QXBoss70004.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleBoss.StartAttacking()
+15:34:32,885 - [46] - ERROR - Game.Logic.Phy.Object.SimpleBoss - SimpleBoss StartAttacking error:System.OutOfMemoryException: 数组维度超过了支持的范围。
+   在 System.Collections.Generic.List`1.set_Capacity(Int32 value)
+   在 System.Collections.Generic.List`1.EnsureCapacity(Int32 min)
+   在 System.Collections.Generic.List`1.Add(T item)
+   在 Game.Logic.Phy.Object.Living.MoveTo(Int32 x, Int32 y, String action, Int32 delay, String sAction, Int32 speed, LivingCallBack callback, Int32 delayCallback)
+   在 Game.Logic.Phy.Object.Living.MoveTo(Int32 x, Int32 y, String action, Int32 delay, String sAction, Int32 speed, LivingCallBack callback)
+   在 Game.Logic.Phy.Object.Living.MoveTo(Int32 x, Int32 y, String action, Int32 delay, Int32 speed)
+   在 GameServerScript.AI.NPC.QXBoss70004.PersonalAttack()
+   在 GameServerScript.AI.NPC.QXBoss70004.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleBoss.StartAttacking()
+15:35:09,030 - [46] - ERROR - Game.Logic.Phy.Object.SimpleBoss - SimpleBoss StartAttacking error:System.OutOfMemoryException: 数组维度超过了支持的范围。
+   在 System.Collections.Generic.List`1.set_Capacity(Int32 value)
+   在 System.Collections.Generic.List`1.EnsureCapacity(Int32 min)
+   在 System.Collections.Generic.List`1.Add(T item)
+   在 Game.Logic.Phy.Object.Living.MoveTo(Int32 x, Int32 y, String action, Int32 delay, String sAction, Int32 speed, LivingCallBack callback, Int32 delayCallback)
+   在 Game.Logic.Phy.Object.Living.MoveTo(Int32 x, Int32 y, String action, Int32 delay, String sAction, Int32 speed, LivingCallBack callback)
+   在 Game.Logic.Phy.Object.Living.MoveTo(Int32 x, Int32 y, String action, Int32 delay, Int32 speed)
+   在 GameServerScript.AI.NPC.QXBoss70004.PersonalAttack()
+   在 GameServerScript.AI.NPC.QXBoss70004.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleBoss.StartAttacking()
+15:40:29,478 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.MissingMethodException: 找不到方法:“Void Game.Logic.Effects.ContinueReduceBloodEffect..ctor(Int32, Int32, Game.Logic.Phy.Object.Living)”。
+   在 GameServerScript.AI.NPC.ThirdNormalKingFour.BakeAttack()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+15:47:06,124 - [46] - ERROR - Game.Logic.Actions.ProcessPacketAction - Player Id: 0  cmd:0x90
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.GetBossLivings()
+   在 Game.Logic.PetSkills.ActiveSkills.PetHavocInHeaven.player_PlayerBuffSkillPet(Player player)
+   在 Game.Logic.Event.PlayerEventHandle.Invoke(Player player)
+   在 Game.Logic.Phy.Object.Player.OnPlayerBuffSkillPet()
+   在 Game.Logic.Phy.Object.Player.PetUseKill(Int32 skillId)
+   在 Game.Logic.Cmd.PetKillCommand.HandleCommand(BaseGame game, Player player, GSPacketIn packet)
+   在 Game.Logic.Actions.ProcessPacketAction.Execute(BaseGame game, Int64 tick)
+15:48:49,856 - [46] - ERROR - Game.Logic.Actions.ProcessPacketAction - Player Id: 0  cmd:0x90
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.GetBossLivings()
+   在 Game.Logic.PetSkills.ActiveSkills.PetHavocInHeaven.player_PlayerBuffSkillPet(Player player)
+   在 Game.Logic.Event.PlayerEventHandle.Invoke(Player player)
+   在 Game.Logic.Phy.Object.Player.OnPlayerBuffSkillPet()
+   在 Game.Logic.Phy.Object.Player.PetUseKill(Int32 skillId)
+   在 Game.Logic.Cmd.PetKillCommand.HandleCommand(BaseGame game, Player player, GSPacketIn packet)
+   在 Game.Logic.Actions.ProcessPacketAction.Execute(BaseGame game, Int64 tick)
+15:49:07,877 - [46] - ERROR - Game.Logic.PVEGame - game ai script GameOver error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.Messions.TVS12004.OnGameOver()
+   在 Game.Logic.PVEGame.GameOver()

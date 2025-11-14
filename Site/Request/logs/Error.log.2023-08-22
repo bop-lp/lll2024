@@ -1,0 +1,218 @@
+2023-08-22 23:20:23,543 - [61] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\FeedbackBussiness.cs:行号 146
+2023-08-22 23:20:23,569 - [61] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2023-08-22 23:20:44,333 - [183] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-22 23:20:44,354 - [183] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-22 23:20:44,383 - [205] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-22 23:20:44,482 - [182] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-22 23:20:44,483 - [182] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-22 23:20:44,484 - [182] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-22 23:20:44,484 - [182] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-22 23:20:44,485 - [182] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 SqlDataProvider.Data.ItemInfo.GoldValidDate() 位置 D:\DDTank\52DDTank\Source-Server\SqlDataProvider\Data\ItemInfo.cs:行号 438
+   在 Bussiness.PlayerBussiness.InitItem(SqlDataReader reader) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1316
+   在 Bussiness.PlayerBussiness.GetUserItemSingle(Int32 itemID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\PlayerBussiness.cs:行号 1258
+2023-08-22 23:22:31,202 - [152] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\Server\Web\weblog\payment-010110-20230822.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\StaticsMgr.cs:行号 49
+2023-08-22 23:27:31,208 - [214] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\Server\Web\weblog\payment-010110-20230822.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\StaticsMgr.cs:行号 49
+2023-08-22 23:32:31,217 - [225] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\Server\Web\weblog\payment-010110-20230822.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\StaticsMgr.cs:行号 49
+2023-08-22 23:37:31,238 - [29] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\Server\Web\weblog\payment-010110-20230822.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\StaticsMgr.cs:行号 49
+2023-08-22 23:41:57,595 - [77] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\FeedbackBussiness.cs:行号 146
+2023-08-22 23:41:57,595 - [77] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2023-08-22 23:42:31,250 - [223] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\Server\Web\weblog\payment-010110-20230822.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\StaticsMgr.cs:行号 49
+2023-08-22 23:47:09,234 - [89] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\FeedbackBussiness.cs:行号 146
+2023-08-22 23:47:09,234 - [89] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2023-08-22 23:47:31,256 - [12] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\Server\Web\weblog\payment-010110-20230822.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\StaticsMgr.cs:行号 49
+2023-08-22 23:49:29,179 - [234] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\FeedbackBussiness.cs:行号 146
+2023-08-22 23:49:29,179 - [234] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2023-08-22 23:51:59,932 - [179] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\FeedbackBussiness.cs:行号 146
+2023-08-22 23:51:59,933 - [179] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2023-08-22 23:52:31,276 - [179] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\Server\Web\weblog\payment-010110-20230822.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\StaticsMgr.cs:行号 49
+2023-08-22 23:54:51,245 - [192] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaFightPower is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info) 位置 D:\DDTank\52DDTank\Source-Server\Road.Flash\FlashUtils.cs:行号 522
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-08-22 23:54:51,260 - [192] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaRiches is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info) 位置 D:\DDTank\52DDTank\Source-Server\Road.Flash\FlashUtils.cs:行号 522
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-08-22 23:54:51,273 - [192] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaDayRiches is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info) 位置 D:\DDTank\52DDTank\Source-Server\Road.Flash\FlashUtils.cs:行号 522
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-08-22 23:54:51,284 - [192] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaWeekRiches is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info) 位置 D:\DDTank\52DDTank\Source-Server\Road.Flash\FlashUtils.cs:行号 522
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-08-22 23:54:51,295 - [192] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaGiftGp is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info) 位置 D:\DDTank\52DDTank\Source-Server\Road.Flash\FlashUtils.cs:行号 522
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-08-22 23:54:51,304 - [192] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaDayGiftGp is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info) 位置 D:\DDTank\52DDTank\Source-Server\Road.Flash\FlashUtils.cs:行号 522
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-08-22 23:54:51,314 - [192] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaWeekGiftGp is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info) 位置 D:\DDTank\52DDTank\Source-Server\Road.Flash\FlashUtils.cs:行号 522
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-08-22 23:54:51,323 - [192] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaHonor is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info) 位置 D:\DDTank\52DDTank\Source-Server\Road.Flash\FlashUtils.cs:行号 522
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-08-22 23:54:51,333 - [192] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaDayHonor is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info) 位置 D:\DDTank\52DDTank\Source-Server\Road.Flash\FlashUtils.cs:行号 522
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-08-22 23:54:51,342 - [192] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaWeekHonor is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info) 位置 D:\DDTank\52DDTank\Source-Server\Road.Flash\FlashUtils.cs:行号 522
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-08-22 23:54:51,352 - [192] - ERROR - Tank.Request.csFunction - AreaCelebByConsortiaLevel is fail!
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Road.Flash.FlashUtils.CreateAreaConsortiaInfo(ConsortiaInfo info) 位置 D:\DDTank\52DDTank\Source-Server\Road.Flash\FlashUtils.cs:行号 522
+   在 Tank.Request.csFunction.BuildAreaCelebConsortia(String file, Int32 order, String fileNotCompress) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\csFunction.cs:行号 360
+2023-08-22 23:56:26,048 - [205] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\FeedbackBussiness.cs:行号 146
+2023-08-22 23:56:26,048 - [205] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2023-08-22 23:57:19,289 - [105] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DDTank\52DDTank\Source-Server\Bussiness\FeedbackBussiness.cs:行号 146
+2023-08-22 23:57:19,290 - [105] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2023-08-22 23:57:31,289 - [203] - ERROR - Tank.Request.StaticsMgr - Save log error
+System.IO.DirectoryNotFoundException: 未能找到路径“D:\Server\Web\weblog\payment-010110-20230822.log”的一部分。
+   在 System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   在 System.IO.FileStream.Init(String path, FileMode mode, FileAccess access, Int32 rights, Boolean useRights, FileShare share, Int32 bufferSize, FileOptions options, SECURITY_ATTRIBUTES secAttrs, String msgPath, Boolean bFromProxy, Boolean useLongPath, Boolean checkHost)
+   在 System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)
+   在 System.IO.File.Open(String path, FileMode mode)
+   在 Tank.Request.StaticsMgr.OnTimer(Object state) 位置 D:\DDTank\52DDTank\Source-Server\Tank.Request\StaticsMgr.cs:行号 49

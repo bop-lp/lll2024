@@ -1,0 +1,45 @@
+2025-08-29 13:28:13,151 - client log:Error #2030: 遇到文件尾。
+Error: Error #2030: 遇到文件尾。
+	at flash.utils::ByteArray/readUnsignedByte()
+	at ddt.manager::SocketManager/__socketData()[C:\Users\Administrator\Desktop\一比一修复\前端源码\新建文件夹\src\ddt\manager\SocketManager.as:698]
+	at flash.events::EventDispatcher/dispatchEventFunction()
+	at flash.events::EventDispatcher/dispatchEvent()
+	at road7th.comm::ByteSocket/handlePackage()[C:\Users\Administrator\Desktop\一比一修复\前端源码\新建文件夹\src\road7th\comm\ByteSocket.as:361]
+	at road7th.comm::ByteSocket/readPackage()[C:\Users\Administrator\Desktop\一比一修复\前端源码\新建文件夹\src\road7th\comm\ByteSocket.as:274]
+	at road7th.comm::ByteSocket/handleIncoming()[C:\Users\Administrator\Desktop\一比一修复\前端源码\新建文件夹\src\road7th\comm\ByteSocket.as:227]
+2025-08-29 13:31:35,168 - client log:Error #2030: 遇到文件尾。
+Error: Error #2030: 遇到文件尾。
+	at flash.utils::ByteArray/readUnsignedByte()
+	at ddt.manager::SocketManager/__socketData()[C:\Users\Administrator\Desktop\一比一修复\前端源码\新建文件夹\src\ddt\manager\SocketManager.as:698]
+	at flash.events::EventDispatcher/dispatchEventFunction()
+	at flash.events::EventDispatcher/dispatchEvent()
+	at road7th.comm::ByteSocket/handlePackage()[C:\Users\Administrator\Desktop\一比一修复\前端源码\新建文件夹\src\road7th\comm\ByteSocket.as:361]
+	at road7th.comm::ByteSocket/readPackage()[C:\Users\Administrator\Desktop\一比一修复\前端源码\新建文件夹\src\road7th\comm\ByteSocket.as:274]
+	at road7th.comm::ByteSocket/handleIncoming()[C:\Users\Administrator\Desktop\一比一修复\前端源码\新建文件夹\src\road7th\comm\ByteSocket.as:227]
+2025-08-29 14:44:37,590 - client log:Error #2030: 遇到文件尾。
+Error: Error #2030: 遇到文件尾。
+	at flash.utils::ByteArray/readUnsignedByte()
+	at ddt.manager::SocketManager/__socketData()[D:\源码\D1\完美修复世界boss实时刷新+所有宠物0bug一比一前后端\前端源码\新建文件夹\src\ddt\manager\SocketManager.as:699]
+	at flash.events::EventDispatcher/dispatchEventFunction()
+	at flash.events::EventDispatcher/dispatchEvent()
+	at road7th.comm::ByteSocket/handlePackage()[D:\源码\D1\完美修复世界boss实时刷新+所有宠物0bug一比一前后端\前端源码\新建文件夹\src\road7th\comm\ByteSocket.as:361]
+	at road7th.comm::ByteSocket/readPackage()[D:\源码\D1\完美修复世界boss实时刷新+所有宠物0bug一比一前后端\前端源码\新建文件夹\src\road7th\comm\ByteSocket.as:274]
+	at road7th.comm::ByteSocket/handleIncoming()[D:\源码\D1\完美修复世界boss实时刷新+所有宠物0bug一比一前后端\前端源码\新建文件夹\src\road7th\comm\ByteSocket.as:227]
+2025-08-29 15:02:59,987 - client log:Error #2030: 遇到文件尾。
+Error: Error #2030: 遇到文件尾。
+	at flash.utils::ByteArray/readUnsignedByte()
+	at ddt.manager::SocketManager/__socketData()[D:\源码\D1\完美修复世界boss实时刷新+所有宠物0bug一比一前后端\前端源码\新建文件夹\src\ddt\manager\SocketManager.as:699]
+	at flash.events::EventDispatcher/dispatchEventFunction()
+	at flash.events::EventDispatcher/dispatchEvent()
+	at road7th.comm::ByteSocket/handlePackage()[D:\源码\D1\完美修复世界boss实时刷新+所有宠物0bug一比一前后端\前端源码\新建文件夹\src\road7th\comm\ByteSocket.as:361]
+	at road7th.comm::ByteSocket/readPackage()[D:\源码\D1\完美修复世界boss实时刷新+所有宠物0bug一比一前后端\前端源码\新建文件夹\src\road7th\comm\ByteSocket.as:274]
+	at road7th.comm::ByteSocket/handleIncoming()[D:\源码\D1\完美修复世界boss实时刷新+所有宠物0bug一比一前后端\前端源码\新建文件夹\src\road7th\comm\ByteSocket.as:227]
+2025-08-29 15:03:02,569 - client log:Error #2030: 遇到文件尾。
+Error: Error #2030: 遇到文件尾。
+	at flash.utils::ByteArray/readUnsignedByte()
+	at ddt.manager::SocketManager/__socketData()[D:\源码\D1\完美修复世界boss实时刷新+所有宠物0bug一比一前后端\前端源码\新建文件夹\src\ddt\manager\SocketManager.as:699]
+	at flash.events::EventDispatcher/dispatchEventFunction()
+	at flash.events::EventDispatcher/dispatchEvent()
+	at road7th.comm::ByteSocket/handlePackage()[D:\源码\D1\完美修复世界boss实时刷新+所有宠物0bug一比一前后端\前端源码\新建文件夹\src\road7th\comm\ByteSocket.as:361]
+	at road7th.comm::ByteSocket/readPackage()[D:\源码\D1\完美修复世界boss实时刷新+所有宠物0bug一比一前后端\前端源码\新建文件夹\src\road7th\comm\ByteSocket.as:274]
+	at road7th.comm::ByteSocket/handleIncoming()[D:\源码\D1\完美修复世界boss实时刷新+所有宠物0bug一比一前后端\前端源码\新建文件夹\src\road7th\comm\ByteSocket.as:227]

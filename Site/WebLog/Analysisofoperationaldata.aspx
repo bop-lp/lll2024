@@ -1,0 +1,1 @@
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Analysisofoperationaldata.aspx.cs" Inherits="WebApplication1.Analysisofoperationaldata" %>

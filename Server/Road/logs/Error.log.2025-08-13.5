@@ -1,0 +1,15 @@
+19:35:49,781 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+19:35:50,332 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+19:35:50,378 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+19:35:50,378 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+19:35:50,378 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+19:35:50,379 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+19:35:50,379 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+19:35:50,379 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+19:35:50,400 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\136014.bomb
+19:38:50,702 - [57] - ERROR - Game.Server.GameObjects.GamePlayer - Error Login!
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.Managers.TotemNewMgr.GetTotemProp(Int32 id, String typeOf, Double ratePlus)
+   在 Game.Server.GameUtils.PlayerEquipInventory.AddBaseTotemProperty(Int32 totemId, Int32& attack, Int32& defence, Int32& agility, Int32& lucky, Int32& blood)
+   在 Game.Server.GameUtils.PlayerEquipInventory.UpdatePlayerProperties()
+   在 Game.Server.GameObjects.GamePlayer.Login()

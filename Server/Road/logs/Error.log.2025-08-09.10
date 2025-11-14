@@ -1,0 +1,349 @@
+16:48:20,443 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+16:48:20,968 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+16:48:21,018 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+16:48:21,018 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+16:48:21,018 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+16:48:21,019 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+16:48:21,019 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+16:48:21,019 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+16:48:21,038 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\136014.bomb
+17:08:20,066 - [189] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 171.116.207.45:8299)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendAllPlayerList(UserGuildBattleInfo ex, Boolean toAll, GSPacketIn gSPacketIn, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:08:20,070 - [189] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 12 00 94 00 00 04 01 00 00 00 00   q...............
+0010: 00 00 00 00 02                                    .....           
+
+17:09:54,942 - [46] - ERROR - Game.Logic.PVEGame - Can't create game mission ai :GameServerScript.AI.Messions.Mission8201
+17:11:41,449 - [213] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 0, add money : 99999999
+17:12:23,823 - [217] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player. : 0, add money : 9999999
+17:13:17,481 - [220] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 171.116.207.45:8299)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:13:17,482 - [220] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 3E 00 31 00 00 04 01 00 00 00 00   q..#.>.1........
+0010: 00 00 00 00 05 00 00 00 0E 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+17:13:17,628 - [220] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.UserChangeItemPlaceHandler  client: 171.116.207.45:8299)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.SendItemsToMail(List`1 items, String content, String title, eMailType type)
+   在 Game.Server.Packets.Client.UserChangeItemPlaceHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:13:17,629 - [220] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 23 04 3E 00 31 00 00 04 01 00 00 00 00   q..#.>.1........
+0010: 00 00 00 00 05 00 00 00 0E 01 FF FF FF FF 00 00   ................
+0020: 00 01 00                                          ...             
+
+17:13:21,481 - [205] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+17:13:56,303 - [224] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player. : 28, add TreasureScore : 3062
+17:14:08,521 - [220] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 小7, player. : 0, add money : 9999999
+17:16:23,995 - [233] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花花, player. : 0, add money : 9999999
+17:18:21,494 - [158] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+17:19:24,032 - [235] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 111.55.167.47:45219)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:19:24,033 - [235] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 02 0D 02 B7 00 00 04 B0 00 00 00 00   q...............
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+17:19:24,127 - [235] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 111.55.167.47:45219)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:19:24,128 - [235] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 65 02 B7 00 00 04 B0 00 00 00 00   q....e..........
+0010: 00 00 00 00 01                                    .....           
+
+17:19:25,248 - [239] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 111.55.167.47:45219)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaVotePlayerInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:19:25,249 - [239] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 66 02 B7 00 00 04 B0 00 00 00 00   q....f..........
+0010: 00 00 00 00 02                                    .....           
+
+17:19:25,967 - [239] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 111.55.167.47:45219)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:19:25,967 - [239] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 02 0A 02 B7 00 00 04 B0 00 00 00 00   q...............
+0010: 00 00 00 00 26                                    ....&           
+
+17:19:29,686 - [239] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花花, player. : 9162806, remove money : 288888
+17:19:34,940 - [236] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 111.55.167.47:45219)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendPlayerInfoHandler(UserGuildBattleInfo user, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:19:34,942 - [236] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 41 00 94 00 00 04 B0 00 00 00 00   q....A..........
+0010: 00 00 00 00 02                                    .....           
+
+17:19:35,008 - [236] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 111.55.167.47:45219)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendUpdateScore(UserGuildBattleInfo user, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:19:35,008 - [236] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 4A 00 94 00 00 04 B0 00 00 00 00   q....J..........
+0010: 00 00 00 00 0B                                    .....           
+
+17:19:44,446 - [239] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花花, player. : 8873918, remove money : 499000
+17:19:46,705 - [235] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花花, player. : 8374918, remove money : 999000
+17:20:07,808 - [241] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player.gp : 2147, add gp : 160000  ======== gp > 100000
+17:21:50,145 - [232] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player.gp : 177147, add gp : 138000  ======== gp > 100000
+17:21:53,196 - [232] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 113.101.43.184:7341)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendPlayerInfoHandler(UserGuildBattleInfo user, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:21:53,197 - [232] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 42 00 94 00 00 04 B1 00 00 00 00   q....B..........
+0010: 00 00 00 00 02                                    .....           
+
+17:21:53,292 - [232] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 113.101.43.184:7341)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendUpdateScore(UserGuildBattleInfo user, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:21:53,293 - [232] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 4B 00 94 00 00 04 B1 00 00 00 00   q....K..........
+0010: 00 00 00 00 0B                                    .....           
+
+17:22:09,052 - [218] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 113.101.43.184:7341)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:22:09,052 - [218] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 02 0E 02 B7 00 00 04 B1 00 00 00 00   q...............
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+17:22:09,096 - [218] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 113.101.43.184:7341)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:22:09,096 - [218] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 66 02 B7 00 00 04 B1 00 00 00 00   q....f..........
+0010: 00 00 00 00 01                                    .....           
+
+17:22:13,063 - [217] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 113.101.43.184:7341)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionStype(GamePlayer player, GSPacketIn packet)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:22:13,063 - [217] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 02 0C 02 B7 00 00 04 B1 00 00 00 00   q...............
+0010: 00 00 00 00 21 00 00 00 02 00 00 00 04            ....!........   
+
+17:23:10,942 - [231] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 99801999, remove money : 300000
+17:23:14,704 - [222] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 99501999, remove money : 300000
+17:24:16,797 - [229] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 99132199, remove money : 10000000
+17:24:43,380 - [210] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 89131999, remove money : 10000000
+17:28:26,895 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 3684, add gp : 198000  ======== gp > 100000
+17:28:26,897 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 201684, add gp : 198000  ======== gp > 100000
+17:28:26,898 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 399684, add gp : 198000  ======== gp > 100000
+17:28:26,899 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 597684, add gp : 198000  ======== gp > 100000
+17:28:26,900 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 795684, add gp : 198000  ======== gp > 100000
+17:28:26,901 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 993684, add gp : 198000  ======== gp > 100000
+17:28:26,902 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 1191684, add gp : 198000  ======== gp > 100000
+17:28:26,903 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 1389684, add gp : 198000  ======== gp > 100000
+17:28:26,904 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 1587684, add gp : 198000  ======== gp > 100000
+17:28:26,905 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 1785684, add gp : 198000  ======== gp > 100000
+17:28:26,905 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 1983684, add gp : 198000  ======== gp > 100000
+17:28:26,906 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 2181684, add gp : 198000  ======== gp > 100000
+17:28:26,907 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 2379684, add gp : 198000  ======== gp > 100000
+17:28:26,907 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 2577684, add gp : 198000  ======== gp > 100000
+17:28:26,908 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 2775684, add gp : 198000  ======== gp > 100000
+17:28:26,908 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 2973684, add gp : 198000  ======== gp > 100000
+17:28:26,909 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 3171684, add gp : 198000  ======== gp > 100000
+17:28:26,910 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 3369684, add gp : 198000  ======== gp > 100000
+17:28:26,911 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 3567684, add gp : 198000  ======== gp > 100000
+17:28:26,911 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 3765684, add gp : 198000  ======== gp > 100000
+17:28:26,912 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 3963684, add gp : 198000  ======== gp > 100000
+17:28:26,913 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 4161684, add gp : 198000  ======== gp > 100000
+17:28:26,913 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 4359684, add gp : 198000  ======== gp > 100000
+17:28:26,914 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 4557684, add gp : 198000  ======== gp > 100000
+17:28:26,914 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 4755684, add gp : 198000  ======== gp > 100000
+17:28:26,915 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 4953684, add gp : 198000  ======== gp > 100000
+17:28:26,916 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 5151684, add gp : 198000  ======== gp > 100000
+17:28:26,916 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 5349684, add gp : 198000  ======== gp > 100000
+17:28:26,917 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 5547684, add gp : 198000  ======== gp > 100000
+17:28:26,917 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 5745684, add gp : 198000  ======== gp > 100000
+17:28:26,918 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 5943684, add gp : 198000  ======== gp > 100000
+17:28:26,918 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 6141684, add gp : 198000  ======== gp > 100000
+17:28:26,919 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 6339684, add gp : 198000  ======== gp > 100000
+17:28:26,919 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 6537684, add gp : 198000  ======== gp > 100000
+17:28:26,920 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 6735684, add gp : 198000  ======== gp > 100000
+17:28:26,921 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 6933684, add gp : 198000  ======== gp > 100000
+17:28:26,921 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 7131684, add gp : 198000  ======== gp > 100000
+17:28:26,922 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 7329684, add gp : 198000  ======== gp > 100000
+17:28:26,922 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 7527684, add gp : 198000  ======== gp > 100000
+17:28:26,923 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 7725684, add gp : 198000  ======== gp > 100000
+17:28:26,924 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 7923684, add gp : 198000  ======== gp > 100000
+17:28:26,924 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 8121684, add gp : 198000  ======== gp > 100000
+17:28:26,925 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 8319684, add gp : 198000  ======== gp > 100000
+17:28:26,925 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 8517684, add gp : 198000  ======== gp > 100000
+17:28:26,926 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 8715684, add gp : 198000  ======== gp > 100000
+17:28:26,927 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 8913684, add gp : 198000  ======== gp > 100000
+17:28:26,927 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 9111684, add gp : 198000  ======== gp > 100000
+17:28:26,928 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 9309684, add gp : 198000  ======== gp > 100000
+17:28:26,928 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 9507684, add gp : 198000  ======== gp > 100000
+17:28:26,929 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 9705684, add gp : 198000  ======== gp > 100000
+17:28:26,930 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 9903684, add gp : 198000  ======== gp > 100000
+17:28:26,930 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 10101684, add gp : 198000  ======== gp > 100000
+17:28:26,931 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 10299684, add gp : 198000  ======== gp > 100000
+17:28:26,931 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 10497684, add gp : 198000  ======== gp > 100000
+17:28:26,932 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 10695684, add gp : 198000  ======== gp > 100000
+17:28:26,932 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 10893684, add gp : 198000  ======== gp > 100000
+17:28:26,933 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 11091684, add gp : 198000  ======== gp > 100000
+17:28:26,934 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 11289684, add gp : 198000  ======== gp > 100000
+17:28:26,935 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 11487684, add gp : 198000  ======== gp > 100000
+17:28:26,935 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 11685684, add gp : 198000  ======== gp > 100000
+17:28:26,936 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 11883684, add gp : 198000  ======== gp > 100000
+17:28:26,937 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 12081684, add gp : 198000  ======== gp > 100000
+17:28:26,937 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 12279684, add gp : 198000  ======== gp > 100000
+17:28:26,938 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 12477684, add gp : 198000  ======== gp > 100000
+17:28:26,938 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 12675684, add gp : 198000  ======== gp > 100000
+17:28:26,939 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 12873684, add gp : 198000  ======== gp > 100000
+17:28:26,940 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 13071684, add gp : 198000  ======== gp > 100000
+17:28:26,940 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 13269684, add gp : 198000  ======== gp > 100000
+17:28:26,941 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 13467684, add gp : 198000  ======== gp > 100000
+17:28:26,941 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 13665684, add gp : 198000  ======== gp > 100000
+17:28:26,942 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 13863684, add gp : 198000  ======== gp > 100000
+17:28:26,942 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 14061684, add gp : 198000  ======== gp > 100000
+17:28:26,943 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 14259684, add gp : 198000  ======== gp > 100000
+17:28:26,944 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 14457684, add gp : 198000  ======== gp > 100000
+17:28:26,945 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 14655684, add gp : 198000  ======== gp > 100000
+17:28:26,945 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 14853684, add gp : 198000  ======== gp > 100000
+17:28:26,946 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 15051684, add gp : 198000  ======== gp > 100000
+17:28:26,946 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 15249684, add gp : 198000  ======== gp > 100000
+17:28:26,947 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 15447684, add gp : 198000  ======== gp > 100000
+17:28:26,947 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 15645684, add gp : 198000  ======== gp > 100000
+17:28:26,948 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 15843684, add gp : 198000  ======== gp > 100000
+17:28:26,948 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 16041684, add gp : 198000  ======== gp > 100000
+17:28:26,949 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 16239684, add gp : 198000  ======== gp > 100000
+17:28:26,949 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 16437684, add gp : 198000  ======== gp > 100000
+17:28:26,950 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 16635684, add gp : 198000  ======== gp > 100000
+17:28:26,951 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 16833684, add gp : 198000  ======== gp > 100000
+17:28:26,951 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 17031684, add gp : 198000  ======== gp > 100000
+17:28:26,952 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 17229684, add gp : 198000  ======== gp > 100000
+17:28:26,952 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 17427684, add gp : 198000  ======== gp > 100000
+17:28:26,953 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 17625684, add gp : 198000  ======== gp > 100000
+17:28:26,953 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 17823684, add gp : 198000  ======== gp > 100000
+17:28:26,954 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 18021684, add gp : 198000  ======== gp > 100000
+17:28:26,954 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 18219684, add gp : 198000  ======== gp > 100000
+17:28:26,955 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 18417684, add gp : 198000  ======== gp > 100000
+17:28:26,956 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 18615684, add gp : 198000  ======== gp > 100000
+17:28:26,956 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 18813684, add gp : 198000  ======== gp > 100000
+17:28:26,957 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 19011684, add gp : 198000  ======== gp > 100000
+17:28:26,957 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 19209684, add gp : 198000  ======== gp > 100000
+17:28:26,958 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 强无敌, player.gp : 19407684, add gp : 198000  ======== gp > 100000
+17:29:37,661 - [210] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 79131113, remove money : 500000
+17:29:40,530 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 78631113, remove money : 500000
+17:29:42,843 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 78131113, remove money : 500000
+17:29:45,469 - [183] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 77631113, remove money : 500000
+17:29:50,987 - [181] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 77041113, remove money : 500000
+17:30:05,634 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 76541113, remove money : 500000
+17:30:08,134 - [185] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 76041113, remove money : 500000
+17:30:10,722 - [183] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 75541113, remove money : 500000
+17:32:28,538 - [163] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 183.145.253.90:51119)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:32:28,539 - [163] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 02 12 02 B7 00 00 04 B5 00 00 00 00   q...............
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+17:32:28,605 - [163] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 183.145.253.90:51119)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+17:32:28,606 - [163] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 6A 02 B7 00 00 04 B5 00 00 00 00   q....j..........
+0010: 00 00 00 00 01                                    .....           
+
+17:33:21,539 - [197] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+17:34:18,267 - [141] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 74892313, remove money : 30000000
+17:34:35,062 - [160] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 睡姐, player. : 0, add money : 30000000
+17:38:21,512 - [187] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+17:39:02,135 - [132] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 小7, player. : 9110168, remove money : 300000
+17:39:05,169 - [152] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 小7, player. : 8810168, remove money : 300000
+17:39:07,311 - [152] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 小7, player. : 8510168, remove money : 300000
+17:40:36,532 - [167] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花花, player. : 6650984, remove money : 798400
+17:41:33,833 - [167] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 44508313, remove money : 9999999
+17:41:41,273 - [159] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 苏奕, player. : 0, add money : 9999999
+17:42:06,262 - [141] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 34508314, remove money : 10000000
+17:42:11,944 - [163] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 江南第一深情, player. : 0, add money : 10000000
+17:43:21,541 - [206] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+17:50:19,190 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+17:50:19,210 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+17:50:19,245 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+17:50:19,246 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+17:50:19,246 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+17:50:19,246 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+17:50:19,246 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+17:50:19,247 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+17:50:19,269 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\136014.bomb
+17:51:12,765 - [202] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : hehe, player. : 20000, add gold : 5000000
+17:51:41,870 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+17:51:41,887 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+17:51:41,923 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+17:51:41,923 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+17:51:41,924 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+17:51:41,924 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+17:51:41,924 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+17:51:41,924 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+17:51:41,942 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\136014.bomb

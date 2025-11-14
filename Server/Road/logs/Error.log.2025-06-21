@@ -1,0 +1,38 @@
+20:05:19,726 - [184] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 123123123123, player. : 1486, remove TreasureScore : 1470
+20:15:01,501 - [160] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 123123123123, player. : 2839, remove TreasureScore : 2820
+20:17:34,971 - [275] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.EquipRetrieveHandler  client: 123.234.87.43:24096)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.EquipRetrieveHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\EquipRetrieveHandler.cs:行号 97
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+20:17:34,972 - [275] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 14 02 48 00 DE 00 00 03 F0 00 00 00 00   q....H..........
+0010: 00 00 00 00                                       ....            
+
+20:21:31,180 - [322] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 123.234.87.43:24263)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\FashionHandler.cs:行号 268
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\FashionHandler.cs:行号 34
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+20:21:31,182 - [322] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 02 4C 02 B7 00 00 03 F0 00 00 00 00   q....L..........
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+20:21:31,218 - [322] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 123.234.87.43:24263)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\FashionHandler.cs:行号 521
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\FashionHandler.cs:行号 99
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\FashionHandler.cs:行号 31
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+20:21:31,220 - [322] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 02 24 02 B7 00 00 03 F0 00 00 00 00   q....$..........
+0010: 00 00 00 00 01                                    .....           
+
+20:21:33,480 - [322] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 123.234.87.43:24263)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendAllPlayerList(UserGuildBattleInfo ex, Boolean toAll, GSPacketIn gSPacketIn, GamePlayer player) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\ConsortiaWar\Manager\GuildBattleMgr.cs:行号 694
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\ConsortiaWarHandler.cs:行号 36
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+20:21:33,481 - [322] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 02 00 00 94 00 00 03 F0 00 00 00 00   q...............
+0010: 00 00 00 00 02                                    .....           
+

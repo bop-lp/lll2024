@@ -1,0 +1,806 @@
+2025-08-23 00:01:02,754 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+00:01:07,003 - [144] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 麦辣鸡翅番茄酱, player. : 1066196, remove money : 680000
+00:01:33,748 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+00:01:53,289 - [100] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+00:02:12,812 - [180] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : panghu, player. : 3642296, add money : 680000
+00:02:22,606 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+2025-08-23 00:02:26,863 - [159] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : dw111, player. : 145561, remove money : 120000
+00:03:50,523 - [159] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花花花花花, player.gp : 250, add gp : 1600000  ======== gp > 100000
+00:03:58,131 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.GetAllLivingPlayersByProperties(Int32 prop)
+   在 GameServerScript.AI.NPC.TwelveSimpleFlyThirdBoss.BeatPlayers()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+00:03:59,816 - [144] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 111.36.126.114:9664)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendAllPlayerList(UserGuildBattleInfo ex, Boolean toAll, GSPacketIn gSPacketIn, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+00:03:59,817 - [144] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 27 00 94 00 00 00 1A 00 00 00 00   q....'..........
+0010: 00 00 00 00 02                                    .....           
+
+2025-08-23 00:05:19,956 - [180] - ERROR - Game.Server.GameRoom.GameRoomLogicProcessor - IP:120.235.132.237:60362, OnGameData is Error: System.FormatException: 输入字符串的格式不正确。
+   在 System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   在 System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   在 SqlDataProvider.Data.PveInfo.GetPrice(Int32 hardlevel)
+   在 Game.Server.GameRoom.Handle.SetupChange.CommandHandler(GamePlayer Player, GSPacketIn packet)
+   在 Game.Server.GameRoom.GameRoomLogicProcessor.OnGameData(GamePlayer player, GSPacketIn packet)
+00:06:53,280 - [112] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+00:07:51,985 - [44] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花1, player.gp : 250, add gp : 1600000  ======== gp > 100000
+00:11:53,289 - [81] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+00:13:12,112 - [139] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 36.112.176.209:7250)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+00:13:12,112 - [139] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 02 5D 00 F5 00 00 02 EB 00 00 00 00   q....]..........
+0010: 00 00 00 00 00 00 00 04                           ........        
+
+00:14:38,262 - [139] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 戏子入游, player. : 8770626, remove money : 1000000
+00:15:02,578 - [168] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : Hero, player. : 598357, add money : 1000000
+00:15:14,591 - [155] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 阳光彩虹小黑马, player. : 848634, add money : 150000
+00:15:54,205 - [104] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花3, player.gp : 250, add gp : 1600000  ======== gp > 100000
+00:16:05,924 - [125] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 龖, player. : 94000, add money : 117500
+00:16:53,293 - [137] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+00:21:53,302 - [116] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+2025-08-23 00:26:53,317 - [94] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+00:31:53,341 - [94] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+00:32:56,664 - [89] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 独逸, player.gp : 10743502, add gp : 220000  ======== gp > 100000
+00:36:53,355 - [156] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+00:38:41,065 - [147] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.EquipRetrieveHandler  client: 144.52.13.62:10656)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.EquipRetrieveHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+00:38:41,066 - [147] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 14 02 32 00 DE 00 00 00 DD 00 00 00 00   q....2..........
+0010: 00 00 00 00                                       ....            
+
+00:41:36,699 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleCrocodileBoss.CreateBomb()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+00:41:36,863 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+00:41:53,356 - [86] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+00:44:27,299 - [167] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 晚安, player. : 581248, add money : 108000
+00:45:49,675 - [109] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 阳光彩虹小黑马, player.gp : 19220524, add gp : 200000  ======== gp > 100000
+00:46:23,582 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+00:46:38,791 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+2025-08-23 00:46:53,362 - [152] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+00:47:03,798 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+00:48:05,177 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.GetAllLivingPlayersByProperties(Int32 prop)
+   在 GameServerScript.AI.NPC.TwelveSimpleFlyThirdBoss.BeatPlayers()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+00:49:02,234 - [164] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 晓娜爱吃香菜, player. : 1394656, remove money : 110000
+00:49:12,691 - [119] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 晓娜爱吃香菜, player. : 1284656, remove money : 120000
+00:49:45,232 - [119] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 晓娜爱吃香菜, player. : 1164656, remove money : 110000
+2025-08-23 00:49:50,475 - [82] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 老猫, player. : 103347, add money : 108000
+00:51:53,356 - [154] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+00:53:54,957 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleCrocodileBoss.CreateBomb()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+00:53:55,120 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+00:56:53,378 - [115] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+00:56:55,243 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc Die error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleChickenNpc.OnDie()
+   在 Game.Logic.Phy.Object.SimpleNpc.Die()
+00:56:55,244 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc Die error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleChickenNpc.OnDie()
+   在 Game.Logic.Phy.Object.SimpleNpc.Die()
+00:58:20,092 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 98090, remove RichesOffer : 2000
+00:58:24,431 - [171] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : xiaofu, player. : 97090, remove RichesOffer : 2500
+01:00:02,113 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.GetAllLivingPlayersByProperties(Int32 prop)
+   在 GameServerScript.AI.NPC.TwelveSimpleFlyThirdBoss.BeatPlayers()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+01:01:53,392 - [155] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+01:03:58,349 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleCrocodileBoss.CreateBomb()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+01:03:58,511 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+01:06:48,506 - [143] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 晚安, player. : 525748, add money : 122000
+2025-08-23 01:06:51,875 - [167] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 晚安, player. : 647748, add money : 117000
+01:06:53,391 - [159] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+01:06:55,428 - [133] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 晚安, player. : 764748, add money : 121000
+01:07:02,526 - [133] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 晚安, player. : 967748, add money : 114000
+01:09:54,987 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.GetAllLivingPlayersByProperties(Int32 prop)
+   在 GameServerScript.AI.NPC.TwelveSimpleFlyThirdBoss.BeatPlayers()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+01:11:53,393 - [107] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+01:14:17,259 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleCrocodileBoss.CreateBomb()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+01:14:17,423 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+01:16:53,407 - [165] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+01:20:23,321 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.GetAllLivingPlayersByProperties(Int32 prop)
+   在 GameServerScript.AI.NPC.TwelveSimpleFlyThirdBoss.BeatPlayers()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+01:20:53,920 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+01:21:53,416 - [131] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+01:26:53,411 - [152] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+01:28:38,080 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+01:31:53,444 - [107] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+01:33:16,042 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+01:36:02,741 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+01:36:53,915 - [139] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+01:37:06,366 - [147] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 精准之神, player.gp : 18702556, add gp : 180000  ======== gp > 100000
+01:37:11,948 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleCrocodileBoss.CreateBomb()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+01:37:12,111 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+01:39:38,673 - [118] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 晓娜爱吃香菜, player.gp : 3490849, add gp : 140000  ======== gp > 100000
+01:40:42,189 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc Die error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleChickenNpc.OnDie()
+   在 Game.Logic.Phy.Object.SimpleNpc.Die()
+01:40:42,189 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc Die error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleChickenNpc.OnDie()
+   在 Game.Logic.Phy.Object.SimpleNpc.Die()
+01:41:53,457 - [110] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+01:43:37,401 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.GetAllLivingPlayersByProperties(Int32 prop)
+   在 GameServerScript.AI.NPC.TwelveSimpleFlyThirdBoss.BeatPlayers()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+2025-08-23 01:46:53,465 - [139] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+01:48:50,232 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleCrocodileBoss.CreateBomb()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+01:48:50,397 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+01:50:50,349 - [76] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花花, player. : 3185766, add money : 120000
+01:50:54,093 - [96] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花花, player. : 3305766, add money : 138000
+2025-08-23 01:50:56,997 - [176] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花花, player. : 3443766, add money : 104500
+01:50:59,663 - [78] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花花, player. : 3548266, add money : 109000
+01:51:08,404 - [129] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花花, player. : 3832766, add money : 104000
+01:51:20,473 - [78] - ERROR - Game.Server.GameRoom.GameRoomLogicProcessor - IP:123.52.161.230:37385, OnGameData is Error: System.FormatException: 输入字符串的格式不正确。
+   在 System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   在 System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   在 SqlDataProvider.Data.PveInfo.GetPrice(Int32 hardlevel)
+   在 Game.Server.GameRoom.Handle.SetupChange.CommandHandler(GamePlayer Player, GSPacketIn packet)
+   在 Game.Server.GameRoom.GameRoomLogicProcessor.OnGameData(GamePlayer player, GSPacketIn packet)
+01:51:53,462 - [81] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+01:54:25,116 - [76] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 123.52.161.230:35974)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendAllPlayerList(UserGuildBattleInfo ex, Boolean toAll, GSPacketIn gSPacketIn, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+01:54:25,117 - [76] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 40 00 94 00 00 00 33 00 00 00 00   q....@.....3....
+0010: 00 00 00 00 02                                    .....           
+
+01:54:29,619 - [76] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 123.52.161.230:35974)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+01:54:29,620 - [76] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 01 2E 00 F5 00 00 00 33 00 00 00 00   q..........3....
+0010: 00 00 00 00 00 00 00 0F                           ........        
+
+01:56:53,463 - [44] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+01:56:56,041 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.GetAllLivingPlayersByProperties(Int32 prop)
+   在 GameServerScript.AI.NPC.TwelveSimpleFlyThirdBoss.BeatPlayers()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+02:01:53,458 - [81] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+02:02:06,407 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleCrocodileBoss.CreateBomb()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+02:02:06,569 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+2025-08-23 02:02:21,923 - [184] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 39.185.206.9:41402)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+2025-08-23 02:02:21,924 - [184] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 01 3A 00 F5 00 00 00 4A 00 00 00 00   q....:.....J....
+0010: 00 00 00 00 00 00 00 04                           ........        
+
+02:04:58,343 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc Die error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleChickenNpc.OnDie()
+   在 Game.Logic.Phy.Object.SimpleNpc.Die()
+02:04:58,343 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc Die error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleChickenNpc.OnDie()
+   在 Game.Logic.Phy.Object.SimpleNpc.Die()
+02:05:23,598 - [193] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 冷酷小胖墩, player.gp : 3560206, add gp : 180000  ======== gp > 100000
+02:05:28,399 - [192] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 冷酷小胖墩, player.gp : 3740206, add gp : 120000  ======== gp > 100000
+02:05:54,403 - [63] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 陈煜洋666, player.gp : 4127188, add gp : 180000  ======== gp > 100000
+02:06:18,486 - [191] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 陈煜洋777, player.gp : 2652638, add gp : 180000  ======== gp > 100000
+2025-08-23 02:06:39,799 - [63] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 冷酷小胖墩, player.gp : 3860206, add gp : 220000  ======== gp > 100000
+02:06:45,297 - [189] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.CaddyGetAwardHandler  client: 112.8.139.213:21028)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.CaddyGetAwardHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+02:06:45,297 - [189] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 18 01 01 00 F5 00 00 00 06 00 00 00 00   q...............
+0010: 00 00 00 00 00 00 00 0F                           ........        
+
+02:06:53,492 - [146] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+02:07:18,231 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.GetAllLivingPlayersByProperties(Int32 prop)
+   在 GameServerScript.AI.NPC.TwelveSimpleFlyThirdBoss.BeatPlayers()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+02:11:53,569 - [115] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+02:12:29,643 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleCrocodileBoss.CreateBomb()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+02:12:29,805 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+02:13:09,015 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+02:14:11,143 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+02:16:53,510 - [169] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+02:18:45,079 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.GetAllLivingPlayersByProperties(Int32 prop)
+   在 GameServerScript.AI.NPC.TwelveSimpleFlyThirdBoss.BeatPlayers()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+02:19:42,711 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleCrocodileBoss.CreateBomb()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+02:19:42,873 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+02:21:53,512 - [140] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+02:22:57,547 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc Die error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleChickenNpc.OnDie()
+   在 Game.Logic.Phy.Object.SimpleNpc.Die()
+02:22:57,548 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc Die error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleChickenNpc.OnDie()
+   在 Game.Logic.Phy.Object.SimpleNpc.Die()
+02:23:37,296 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc Die error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleChickenNpc.OnDie()
+   在 Game.Logic.Phy.Object.SimpleNpc.Die()
+02:23:37,296 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc Die error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleChickenNpc.OnDie()
+   在 Game.Logic.Phy.Object.SimpleNpc.Die()
+02:26:35,596 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.GetAllLivingPlayersByProperties(Int32 prop)
+   在 GameServerScript.AI.NPC.TwelveSimpleFlyThirdBoss.BeatPlayers()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+02:26:53,504 - [93] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+2025-08-23 02:27:02,994 - [184] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 112.12.223.3:7240)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+2025-08-23 02:27:02,995 - [184] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 07 02 B7 00 00 00 2E 00 00 00 00   q...............
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+02:27:03,058 - [65] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 112.12.223.3:7240)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+02:27:03,058 - [65] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 5F 02 B7 00 00 00 2E 00 00 00 00   q...._..........
+0010: 00 00 00 00 01                                    .....           
+
+2025-08-23 02:27:23,954 - [184] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 112.12.223.3:7240)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendAllPlayerList(UserGuildBattleInfo ex, Boolean toAll, GSPacketIn gSPacketIn, GamePlayer player)
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+2025-08-23 02:27:23,955 - [184] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 3B 00 94 00 00 00 2E 00 00 00 00   q....;..........
+0010: 00 00 00 00 02                                    .....           
+
+02:31:53,540 - [179] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+02:32:02,637 - [142] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.DefyAfficheHandler  client: 39.185.206.9:41402)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.OnPlayerDispatches()
+   在 Game.Server.Packets.Client.DefyAfficheHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+02:32:02,637 - [142] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 87 4D 08 00 7B 00 00 00 4A 00 00 00 00   q...M..{...J....
+0010: 00 00 00 00 00 71 5B E7 B2 BE E5 87 86 E4 B9 8B   .....q[.........
+0020: E7 A5 9E 5D E7 9A 84 E9 98 9F E4 BC 8D E6 88 98   ...]............
+0030: E8 83 9C 5B E5 8D 81 E4 B8 83 E5 85 AC E5 88 86   ...[............
+0040: 5D E5 B9 B6 E5 8F 91 E8 A1 A8 E8 8E B7 E8 83 9C   ]...............
+0050: E5 AE A3 E8 A8 80 3A E8 83 9C E5 88 A9 E7 AE 80   ......:.........
+0060: E7 9B B4 E6 98 93 E5 A6 82 E5 8F 8D E6 8E 8C 7E   ...............~
+0070: E4 B8 8D E6 9C 8D 21 E9 82 A3 E5 B0 B1 E6 8E A5   ......!.........
+0080: E7 9D 80 E6 9D A5 21                              ......!         
+
+02:32:31,741 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleCrocodileBoss.CreateBomb()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+02:32:31,904 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+02:36:37,609 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.GetAllLivingPlayersByProperties(Int32 prop)
+   在 GameServerScript.AI.NPC.TwelveSimpleFlyThirdBoss.BeatPlayers()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+02:36:53,541 - [165] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+02:41:53,538 - [112] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+02:42:27,714 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleCrocodileBoss.CreateBomb()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+02:42:27,876 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+02:42:47,414 - [138] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : E, player. : 307742, remove money : 250000
+02:42:52,461 - [85] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : Z, player. : 442239, add money : 250000
+2025-08-23 02:43:17,921 - [79] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.DefyAfficheHandler  client: 39.185.206.9:41402)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.OnPlayerDispatches()
+   在 Game.Server.Packets.Client.DefyAfficheHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+2025-08-23 02:43:17,922 - [79] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 87 4D 08 00 7B 00 00 00 4A 00 00 00 00   q...M..{...J....
+0010: 00 00 00 00 00 71 5B E7 B2 BE E5 87 86 E4 B9 8B   .....q[.........
+0020: E7 A5 9E 5D E7 9A 84 E9 98 9F E4 BC 8D E6 88 98   ...]............
+0030: E8 83 9C 5B E5 8D 81 E4 B8 83 E5 85 AC E5 88 86   ...[............
+0040: 5D E5 B9 B6 E5 8F 91 E8 A1 A8 E8 8E B7 E8 83 9C   ]...............
+0050: E5 AE A3 E8 A8 80 3A E8 83 9C E5 88 A9 E7 AE 80   ......:.........
+0060: E7 9B B4 E6 98 93 E5 A6 82 E5 8F 8D E6 8E 8C 7E   ...............~
+0070: E4 B8 8D E6 9C 8D 21 E9 82 A3 E5 B0 B1 E6 8E A5   ......!.........
+0080: E7 9D 80 E6 9D A5 21                              ......!         
+
+2025-08-23 02:44:08,859 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleCrocodileBoss.CreateBomb()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+02:44:09,021 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+2025-08-23 02:44:29,658 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+2025-08-23 02:44:48,617 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+02:45:00,738 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+02:45:19,466 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+2025-08-23 02:45:32,852 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleCrocodileBoss.CreateBomb()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+02:45:33,015 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+02:45:33,015 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+2025-08-23 02:45:46,196 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+2025-08-23 02:45:46,196 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc StartAttacking error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleBombNpc.OnStartAttacking()
+   在 Game.Logic.Phy.Object.SimpleNpc.StartAttacking()
+02:46:53,565 - [149] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+02:47:41,114 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc Die error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleChickenNpc.OnDie()
+   在 Game.Logic.Phy.Object.SimpleNpc.Die()
+02:47:41,115 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc Die error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleChickenNpc.OnDie()
+   在 Game.Logic.Phy.Object.SimpleNpc.Die()
+02:47:41,115 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc Die error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleChickenNpc.OnDie()
+   在 Game.Logic.Phy.Object.SimpleNpc.Die()
+02:47:41,115 - [46] - ERROR - Game.Logic.Phy.Object.SimpleNpc - SimpleNpc Die error:System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 GameServerScript.AI.NPC.TwelveSimpleChickenNpc.OnDie()
+   在 Game.Logic.Phy.Object.SimpleNpc.Die()
+02:49:34,082 - [46] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Logic.BaseGame.GetAllLivingPlayersByProperties(Int32 prop)
+   在 GameServerScript.AI.NPC.TwelveSimpleFlyThirdBoss.BeatPlayers()
+   在 Game.Logic.Actions.LivingCallFunctionAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+02:51:53,550 - [116] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+02:52:18,987 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+02:56:53,577 - [155] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+03:01:53,593 - [159] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+03:04:34,088 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+03:05:10,834 - [79] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.DefyAfficheHandler  client: 39.185.206.9:41402)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GameObjects.GamePlayer.OnPlayerDispatches()
+   在 Game.Server.Packets.Client.DefyAfficheHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+03:05:10,835 - [79] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 87 4D 08 00 7B 00 00 00 4A 00 00 00 00   q...M..{...J....
+0010: 00 00 00 00 00 71 5B E7 B2 BE E5 87 86 E4 B9 8B   .....q[.........
+0020: E7 A5 9E 5D E7 9A 84 E9 98 9F E4 BC 8D E6 88 98   ...]............
+0030: E8 83 9C 5B E5 8D 81 E4 B8 83 E5 85 AC E5 88 86   ...[............
+0040: 5D E5 B9 B6 E5 8F 91 E8 A1 A8 E8 8E B7 E8 83 9C   ]...............
+0050: E5 AE A3 E8 A8 80 3A E8 83 9C E5 88 A9 E7 AE 80   ......:.........
+0060: E7 9B B4 E6 98 93 E5 A6 82 E5 8F 8D E6 8E 8C 7E   ...............~
+0070: E4 B8 8D E6 9C 8D 21 E9 82 A3 E5 B0 B1 E6 8E A5   ......!.........
+0080: E7 9D 80 E6 9D A5 21                              ......!         
+
+03:06:04,631 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+2025-08-23 03:06:53,583 - [98] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+03:11:53,578 - [181] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+03:16:53,597 - [92] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+03:19:10,380 - [176] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花花, player. : 4086566, add money : 119000
+2025-08-23 03:19:13,737 - [176] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花花, player. : 4205566, add money : 123500
+03:19:19,839 - [183] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花花, player. : 4426066, add money : 138000
+03:19:23,287 - [123] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 花花花, player. : 4564066, add money : 124000
+2025-08-23 03:20:09,779 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+03:21:53,623 - [161] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)
+03:22:45,832 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+03:26:18,239 - [117] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt)

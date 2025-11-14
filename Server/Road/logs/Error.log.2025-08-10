@@ -1,0 +1,736 @@
+23:02:41,497 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+23:02:42,036 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+23:02:42,082 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+23:02:42,082 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+23:02:42,082 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+23:02:42,083 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+23:02:42,083 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+23:02:42,083 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+23:02:42,104 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\136014.bomb
+23:03:06,591 - [59] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:03:06,597 - [59] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:03:07,350 - [44] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:03:07,353 - [44] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:03:07,368 - [59] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:03:07,370 - [59] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:03:07,835 - [59] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:03:07,838 - [59] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:03:31,265 - [51] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:03:31,266 - [51] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:03:31,293 - [51] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:03:31,296 - [51] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:03:31,297 - [59] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:03:31,298 - [59] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:04:29,142 - [60] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:04:29,145 - [60] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:04:46,426 - [60] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:04:46,427 - [60] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:05:35,228 - [70] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:05:35,229 - [70] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:05:35,474 - [70] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:05:35,475 - [70] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:05:35,476 - [70] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:05:35,477 - [70] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:05:35,477 - [60] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:05:35,478 - [60] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:05:49,434 - [60] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:05:49,435 - [60] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:06:51,565 - [77] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:06:51,566 - [77] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:06:53,497 - [77] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:06:53,498 - [77] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:06:56,248 - [95] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:06:56,249 - [95] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:06:56,250 - [77] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:06:56,251 - [77] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:07:01,939 - [77] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:07:01,940 - [77] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:07:01,940 - [95] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:07:01,941 - [95] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:07:04,864 - [95] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : qd22, player.gp : 14544657, add gp : 1980000  ======== gp > 100000
+23:07:05,162 - [95] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:07:05,163 - [95] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:07:05,169 - [95] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:07:05,170 - [95] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:07:05,171 - [92] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:07:05,172 - [92] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:07:24,154 - [92] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:07:24,155 - [92] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:07:24,156 - [93] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:07:24,157 - [93] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:07:24,324 - [93] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:07:24,325 - [93] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:07:24,450 - [93] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:07:24,451 - [93] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:07:24,456 - [92] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:07:24,457 - [92] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:08:56,862 - [110] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:08:56,863 - [110] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:19:25,606 - [168] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:19:25,608 - [168] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:21:55,119 - [196] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:21:55,120 - [196] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:24:09,270 - [207] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:24:09,272 - [207] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:24:09,272 - [193] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:24:09,273 - [193] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:28:37,586 - [237] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:28:37,589 - [237] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:28:37,590 - [224] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:28:37,591 - [224] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:28:37,592 - [224] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:28:37,593 - [224] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:28:37,593 - [224] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:28:37,594 - [224] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:30:13,765 - [242] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:30:13,766 - [242] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:30:47,576 - [263] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:30:47,577 - [263] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:33:44,518 - [267] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:33:44,519 - [267] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:34:53,998 - [236] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:34:53,999 - [236] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:37:42,251 - [232] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:37:42,252 - [232] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:37:42,253 - [254] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:37:42,254 - [254] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:37:42,254 - [254] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:37:42,255 - [254] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:37:42,255 - [254] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:37:42,256 - [254] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:37:42,935 - [254] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:37:42,936 - [254] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:38:51,114 - [215] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:38:51,118 - [215] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:42:18,840 - [205] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:42:18,844 - [205] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:46:13,606 - [182] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:46:13,609 - [182] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:47:53,272 - [153] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:47:53,278 - [153] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:48:28,188 - [168] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:48:28,193 - [168] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:48:28,194 - [153] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:48:28,196 - [153] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:48:28,481 - [168] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:48:28,483 - [168] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:48:28,485 - [153] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:48:28,487 - [153] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:48:32,325 - [153] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:48:32,328 - [153] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:50:26,600 - [144] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:50:26,603 - [144] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:51:50,174 - [123] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:51:50,178 - [123] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:52:24,565 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:52:24,570 - [128] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:53:03,235 - [136] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:53:03,245 - [136] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:54:58,064 - [110] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:54:58,069 - [110] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:55:06,923 - [110] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:55:06,926 - [110] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:56:07,552 - [92] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:56:07,555 - [92] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:56:07,556 - [98] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:56:07,558 - [98] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:56:08,156 - [98] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:56:08,159 - [98] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:56:08,160 - [92] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:56:08,168 - [92] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+
+23:57:37,950 - [93] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.QuestAddHandler  client: 171.116.207.45:8243)
+System.Exception: Quest condition index out of range.
+   在 SqlDataProvider.Data.QuestDataInfo.GetConditionValue(Int32 index) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\Data\QuestDataInfo.cs:行号 184
+   在 Game.Server.Quests.BaseQuest..ctor(QuestInfo info, QuestDataInfo data)
+   在 Game.Server.Quests.QuestInventory.AddQuest(QuestInfo info, String& msg)
+   在 Game.Server.Packets.Client.QuestAddHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+23:57:37,953 - [93] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1C 01 20 00 B0 00 00 04 01 00 00 00 00   q.... ..........
+0010: 00 00 00 00 00 00 00 01 00 00 1B 58               ...........X    
+

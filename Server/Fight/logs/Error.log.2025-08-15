@@ -1,0 +1,24 @@
+2025-08-15 02:04:08,927 - [6] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.UpdatePublicPlayer(String tempStyle) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Fighting.Server\GameObjects\ProxyPlayer.cs:行号 552
+   在 Game.Logic.PetSkills.PassiveSkills.ChangeSuitStyle.OnAttachedToPlayer(Player player)
+   在 Game.Logic.PetEffects.BasePetEffect.OnAttached(Living living)
+   在 Game.Logic.PetEffects.PetEffectList.Add(AbstractPetEffect effect)
+   在 Game.Logic.PetEffects.AbstractPetEffect.Start(Living living)
+   在 Game.Logic.PetEffects.BasePetEffect.Start(Living living)
+   在 Game.Logic.PetSkills.PassiveSkills.ChangeSuitStyle.Start(Living living)
+   在 Game.Logic.Actions.LivingDelayPetEffectAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)
+2025-08-15 09:15:57,568 - [6] - ERROR - Game.Logic.BaseGame - Map update error:
+System.NotImplementedException: 未实现该方法或操作。
+   在 Fighting.Server.GameObjects.ProxyPlayer.UpdatePublicPlayer(String tempStyle) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Fighting.Server\GameObjects\ProxyPlayer.cs:行号 552
+   在 Game.Logic.PetSkills.PassiveSkills.ChangeSuitStyle.OnAttachedToPlayer(Player player)
+   在 Game.Logic.PetEffects.BasePetEffect.OnAttached(Living living)
+   在 Game.Logic.PetEffects.PetEffectList.Add(AbstractPetEffect effect)
+   在 Game.Logic.PetEffects.AbstractPetEffect.Start(Living living)
+   在 Game.Logic.PetEffects.BasePetEffect.Start(Living living)
+   在 Game.Logic.PetSkills.PassiveSkills.ChangeSuitStyle.Start(Living living)
+   在 Game.Logic.Actions.LivingDelayPetEffectAction.ExecuteImp(BaseGame game, Int64 tick)
+   在 Game.Logic.Actions.BaseAction.Execute(BaseGame game, Int64 tick)
+   在 Game.Logic.BaseGame.Update(Int64 tick)

@@ -1,0 +1,11 @@
+2020-12-30 20:19:49,535 - [120] - ERROR - Bussiness.BaseBussiness - Custome Page queryStr@V_Sys_User_Detail,queryWhere@ IsExist=1 and IsFirst<> 0  and Grade > 5 and Grade < 17 and MasterID = 0 and State = 0 ,pageCurrent@1,pageSize@3,fdShow@*,fdOrder@NEWID(),UserID,fdKey@
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.BaseBussiness.GetPage(String queryStr, String queryWhere, Int32 pageCurrent, Int32 pageSize, String fdShow, String fdOreder, String fdKey, Int32& total) 位置 D:\DanDanTang\06. - Source\Bussiness\BaseBussiness.cs:行号 42
+2020-12-30 20:20:05,836 - [135] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\DanDanTang\06. - Source\Bussiness\FeedbackBussiness.cs:行号 146
+2020-12-30 20:20:05,836 - [135] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 23

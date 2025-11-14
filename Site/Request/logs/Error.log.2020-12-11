@@ -1,0 +1,15 @@
+2020-12-11 20:19:06,071 - [174] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 对象不能从 DBNull 转换为其他类型。
+   在 System.DBNull.System.IConvertible.ToByte(IFormatProvider provider)
+   在 System.Convert.ToByte(Object value)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader) 位置 D:\DanDanTang\06. - Source\Bussiness\PlayerBussiness.cs:行号 772
+   在 Bussiness.PlayerBussiness.GetUserLoginList(String userName) 位置 D:\DanDanTang\06. - Source\Bussiness\PlayerBussiness.cs:行号 395
+2020-12-11 20:19:22,407 - [164] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 指定的转换无效。
+   在 Bussiness.PlayerBussiness.ActivePlayer(PlayerInfo& player, String userName, String passWord, Boolean sex, Int32 gold, Int32 money, Int32 giftToken, String IP, String site) 位置 D:\DanDanTang\06. - Source\Bussiness\PlayerBussiness.cs:行号 106
+2020-12-11 20:19:25,695 - [142] - ERROR - Bussiness.BaseBussiness - Init
+System.InvalidCastException: 对象不能从 DBNull 转换为其他类型。
+   在 System.DBNull.System.IConvertible.ToByte(IFormatProvider provider)
+   在 System.Convert.ToByte(Object value)
+   在 Bussiness.PlayerBussiness.InitPlayerInfo(SqlDataReader reader) 位置 D:\DanDanTang\06. - Source\Bussiness\PlayerBussiness.cs:行号 772
+   在 Bussiness.PlayerBussiness.GetUserLoginList(String userName) 位置 D:\DanDanTang\06. - Source\Bussiness\PlayerBussiness.cs:行号 395

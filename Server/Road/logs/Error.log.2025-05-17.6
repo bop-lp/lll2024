@@ -1,0 +1,68 @@
+03:37:18,598 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+03:37:18,749 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+03:37:18,749 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+03:37:18,749 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+03:37:18,749 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+03:37:18,749 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+03:37:18,750 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+04:00:34,647 - [176] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE4, player. : 22000, add gold : 5000000
+04:00:34,653 - [176] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE4, player. : 0, add money : 500000
+04:00:50,499 - [178] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE4, player.gp : 1700, add gp : 1980000  ======== gp > 100000
+04:02:20,450 - [181] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Bussiness\ItemRecordBussiness.cs:行号 98
+04:35:24,609 - [267] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 127.0.0.1:49707)
+System.MissingMethodException: 找不到方法:“System.String EntityDatabase.PlayerData.Sys_Users_Fashion.get_DisplayedPlayers()”。
+   在 Game.Server.Packets.Client.FashionHandler.GetDisplayedPlayerIds(PlayerData db, Sys_Users_Fashion currentPlayer, Boolean forceRefresh)
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetVote(GamePlayer player, GSPacketIn packet, Boolean shuaxin)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+04:35:24,612 - [267] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 58 02 B7 00 00 00 01 00 00 00 00   q....X..........
+0010: 00 00 00 00 23 00 00 00 04                        ....#....       
+
+04:35:26,174 - [259] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 127.0.0.1:49707)
+System.MissingMethodException: 找不到方法:“System.String EntityDatabase.PlayerData.Sys_Users_Fashion.get_DisplayedPlayers()”。
+   在 Game.Server.Packets.Client.FashionHandler.GetDisplayedPlayerIds(PlayerData db, Sys_Users_Fashion currentPlayer, Boolean forceRefresh)
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetVote(GamePlayer player, GSPacketIn packet, Boolean shuaxin)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+04:35:26,175 - [259] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 58 02 B7 00 00 00 01 00 00 00 00   q....X..........
+0010: 00 00 00 00 23 00 00 00 04                        ....#....       
+
+04:35:42,678 - [267] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 127.0.0.1:49707)
+System.MissingMethodException: 找不到方法:“System.String EntityDatabase.PlayerData.Sys_Users_Fashion.get_DisplayedPlayers()”。
+   在 Game.Server.Packets.Client.FashionHandler.GetDisplayedPlayerIds(PlayerData db, Sys_Users_Fashion currentPlayer, Boolean forceRefresh)
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetVote(GamePlayer player, GSPacketIn packet, Boolean shuaxin)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+04:35:42,679 - [267] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 58 02 B7 00 00 00 01 00 00 00 00   q....X..........
+0010: 00 00 00 00 23 00 00 00 04                        ....#....       
+
+04:36:08,715 - [256] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 127.0.0.1:49707)
+System.MissingMethodException: 找不到方法:“System.String EntityDatabase.PlayerData.Sys_Users_Fashion.get_DisplayedPlayers()”。
+   在 Game.Server.Packets.Client.FashionHandler.GetDisplayedPlayerIds(PlayerData db, Sys_Users_Fashion currentPlayer, Boolean forceRefresh)
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetVote(GamePlayer player, GSPacketIn packet, Boolean shuaxin)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+04:36:08,716 - [256] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 58 02 B7 00 00 00 01 00 00 00 00   q....X..........
+0010: 00 00 00 00 23 00 00 00 04                        ....#....       
+
+04:36:20,052 - [285] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 127.0.0.1:49707)
+System.MissingMethodException: 找不到方法:“System.String EntityDatabase.PlayerData.Sys_Users_Fashion.get_DisplayedPlayers()”。
+   在 Game.Server.Packets.Client.FashionHandler.GetDisplayedPlayerIds(PlayerData db, Sys_Users_Fashion currentPlayer, Boolean forceRefresh)
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetVote(GamePlayer player, GSPacketIn packet, Boolean shuaxin)
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet)
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet)
+04:36:20,052 - [285] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 01 58 02 B7 00 00 00 01 00 00 00 00   q....X..........
+0010: 00 00 00 00 23 00 00 00 04                        ....#....       
+

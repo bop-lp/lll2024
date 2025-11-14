@@ -1,0 +1,34 @@
+05:05:26,677 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+05:05:26,796 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+05:05:26,797 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+05:05:26,797 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+05:05:26,797 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+05:05:26,797 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+05:05:26,797 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+05:06:38,790 - [30] - ERROR - Game.Logic.Actions.ProcessPacketAction - Player Id: 0  cmd:0x19
+System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Game.Logic.Cmd.CommandMgr.LoadCommandHandler(Int32 code) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Cmd\CommandMgr.cs:行号 14
+   在 Game.Logic.Actions.ProcessPacketAction.Execute(BaseGame game, Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Actions\ProcessPacketAction.cs:行号 32
+05:09:34,621 - [30] - ERROR - Game.Logic.Actions.ProcessPacketAction - Player Id: 0  cmd:0x19
+System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Game.Logic.Cmd.CommandMgr.LoadCommandHandler(Int32 code) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Cmd\CommandMgr.cs:行号 14
+   在 Game.Logic.Actions.ProcessPacketAction.Execute(BaseGame game, Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Actions\ProcessPacketAction.cs:行号 32
+05:10:45,717 - [30] - ERROR - Game.Logic.Actions.ProcessPacketAction - Player Id: 0  cmd:0x19
+System.Collections.Generic.KeyNotFoundException: 给定关键字不在字典中。
+   在 System.ThrowHelper.ThrowKeyNotFoundException()
+   在 System.Collections.Generic.Dictionary`2.get_Item(TKey key)
+   在 Game.Logic.Cmd.CommandMgr.LoadCommandHandler(Int32 code) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Cmd\CommandMgr.cs:行号 14
+   在 Game.Logic.Actions.ProcessPacketAction.Execute(BaseGame game, Int64 tick) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Logic\Actions\ProcessPacketAction.cs:行号 32
+05:38:31,756 - [235] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE5, player. : 0, add money : 10000000
+05:40:27,173 - [244] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Bussiness\ItemRecordBussiness.cs:行号 98

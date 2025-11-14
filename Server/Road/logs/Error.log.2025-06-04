@@ -1,0 +1,118 @@
+17:18:00,855 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property GuildBattleStartTime,keep it default value!
+17:18:01,586 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+17:18:01,898 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+17:18:01,899 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+17:18:01,899 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+17:18:01,899 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+17:18:01,899 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+17:18:01,899 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+17:18:45,382 - [36] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 127.0.0.1:60104)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendAllPlayerList(UserGuildBattleInfo ex, Boolean toAll, GSPacketIn gSPacketIn, GamePlayer player) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\ConsortiaWar\Manager\GuildBattleMgr.cs:行号 694
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\ConsortiaWarHandler.cs:行号 36
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+17:18:45,386 - [36] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 01 0E 00 94 00 00 00 01 00 00 00 00   q...............
+0010: 00 00 00 00 02                                    .....           
+
+17:30:16,456 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 2002101, add gp : 1980000  ======== gp > 100000
+17:30:30,322 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 3982101, add gp : 1980000  ======== gp > 100000
+17:30:30,323 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 5962101, add gp : 1980000  ======== gp > 100000
+17:30:30,324 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 7942101, add gp : 1980000  ======== gp > 100000
+17:30:30,324 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 9922101, add gp : 1980000  ======== gp > 100000
+17:30:30,327 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 11902101, add gp : 1980000  ======== gp > 100000
+17:30:30,328 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 13882101, add gp : 1980000  ======== gp > 100000
+17:30:30,328 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 15862101, add gp : 1980000  ======== gp > 100000
+17:30:30,330 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 17842101, add gp : 1980000  ======== gp > 100000
+17:30:30,330 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 19822101, add gp : 1980000  ======== gp > 100000
+17:30:30,331 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 21802101, add gp : 1980000  ======== gp > 100000
+17:30:30,332 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 23782101, add gp : 1980000  ======== gp > 100000
+17:30:30,332 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 25762101, add gp : 1980000  ======== gp > 100000
+17:30:30,333 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 27742101, add gp : 1980000  ======== gp > 100000
+17:30:30,333 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 29722101, add gp : 1980000  ======== gp > 100000
+17:30:30,334 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 31702101, add gp : 1980000  ======== gp > 100000
+17:30:30,334 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 33682101, add gp : 1980000  ======== gp > 100000
+17:30:30,334 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 35662101, add gp : 1980000  ======== gp > 100000
+17:30:30,335 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 37642101, add gp : 1980000  ======== gp > 100000
+17:30:30,335 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 39622101, add gp : 1980000  ======== gp > 100000
+17:30:30,336 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 41602101, add gp : 1980000  ======== gp > 100000
+17:30:30,336 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 43582101, add gp : 1980000  ======== gp > 100000
+17:30:30,336 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 45562101, add gp : 1980000  ======== gp > 100000
+17:30:30,337 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 47542101, add gp : 1980000  ======== gp > 100000
+17:30:30,337 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 49522101, add gp : 1980000  ======== gp > 100000
+17:30:30,338 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 51502101, add gp : 1980000  ======== gp > 100000
+17:30:30,338 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 53482101, add gp : 1980000  ======== gp > 100000
+17:30:30,340 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 55462101, add gp : 1980000  ======== gp > 100000
+17:30:30,341 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 57442101, add gp : 1980000  ======== gp > 100000
+17:30:30,341 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 59422101, add gp : 1980000  ======== gp > 100000
+17:30:30,341 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 61402101, add gp : 1980000  ======== gp > 100000
+17:30:30,342 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.gp : 63382101, add gp : 1980000  ======== gp > 100000
+17:30:30,343 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 0, add offer : 19800
+17:30:30,344 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 19800, add offer : 19800
+17:30:30,344 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 39600, add offer : 19800
+17:30:30,344 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 59400, add offer : 19800
+17:30:30,344 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 79200, add offer : 19800
+17:30:30,344 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 99000, add offer : 19800
+17:30:30,344 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 118800, add offer : 19800
+17:30:30,344 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 138600, add offer : 19800
+17:30:30,346 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 158400, add offer : 19800
+17:30:30,346 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 178200, add offer : 19800
+17:30:30,346 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 198000, add offer : 19800
+17:30:30,346 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 217800, add offer : 19800
+17:30:30,346 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 237600, add offer : 19800
+17:30:30,346 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 257400, add offer : 19800
+17:30:30,346 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 277200, add offer : 19800
+17:30:30,346 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 297000, add offer : 19800
+17:30:30,346 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 316800, add offer : 19800
+17:30:30,347 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 336600, add offer : 19800
+17:30:30,347 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 356400, add offer : 19800
+17:30:30,347 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 376200, add offer : 19800
+17:30:30,347 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 396000, add offer : 19800
+17:30:30,347 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 415800, add offer : 19800
+17:30:30,347 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 435600, add offer : 19800
+17:30:30,347 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 455400, add offer : 19800
+17:30:30,347 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 475200, add offer : 19800
+17:30:30,347 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 495000, add offer : 19800
+17:30:30,347 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 514800, add offer : 19800
+17:30:30,348 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 534600, add offer : 19800
+17:30:30,348 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 554400, add offer : 19800
+17:30:30,348 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 574200, add offer : 19800
+17:30:30,348 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 594000, add offer : 19800
+17:30:30,348 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 613800, add offer : 19800
+17:30:30,348 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 633600, add offer : 19800
+17:30:30,348 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 653400, add offer : 19800
+17:30:30,348 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 673200, add offer : 19800
+17:30:30,348 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 693000, add offer : 19800
+17:30:30,349 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 712800, add offer : 19800
+17:30:30,349 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 732600, add offer : 19800
+17:30:30,349 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 752400, add offer : 19800
+17:30:30,349 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 772200, add offer : 19800
+17:30:30,349 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 792000, add offer : 19800
+17:30:30,349 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 811800, add offer : 19800
+17:30:30,350 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 831600, add offer : 19800
+17:30:30,350 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 851400, add offer : 19800
+17:30:30,350 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 871200, add offer : 19800
+17:30:30,350 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 891000, add offer : 19800
+17:30:30,350 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 910800, add offer : 19800
+17:30:30,351 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 930600, add offer : 19800
+17:30:30,351 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 950400, add offer : 19800
+17:30:30,351 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 970200, add offer : 19800
+17:30:30,351 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 990000, add offer : 19800
+17:30:30,351 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1009800, add offer : 19800
+17:30:30,351 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1029600, add offer : 19800
+17:30:30,351 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1049400, add offer : 19800
+17:30:30,352 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1069200, add offer : 19800
+17:30:30,352 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1089000, add offer : 19800
+17:30:30,352 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1108800, add offer : 19800
+17:30:30,352 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1128600, add offer : 19800
+17:30:30,352 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1148400, add offer : 19800
+17:30:30,352 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1168200, add offer : 19800
+17:30:30,352 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1188000, add offer : 19800
+17:30:30,352 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1207800, add offer : 19800
+17:30:30,353 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1227600, add offer : 19800
+17:30:30,353 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1247400, add offer : 19800
+17:30:30,353 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1267200, add offer : 19800
+17:30:30,353 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1287000, add offer : 19800
+17:30:30,353 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1306800, add offer : 19800
+17:30:30,353 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1326600, add offer : 19800
+17:30:30,353 - [117] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : FIRE, player.offer : 1346400, add offer : 19800

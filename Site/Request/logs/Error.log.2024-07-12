@@ -1,0 +1,452 @@
+2024-07-12 22:56:06,650 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,677 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property Edition,keep it default value!
+2024-07-12 22:56:06,680 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,680 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MustComposeGold,keep it default value!
+2024-07-12 22:56:06,683 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,683 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MustFusionGold,keep it default value!
+2024-07-12 22:56:06,686 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,686 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MustStrengthenGold,keep it default value!
+2024-07-12 22:56:06,688 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,688 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MustTransferGold,keep it default value!
+2024-07-12 22:56:06,691 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,691 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property CheckRewardItem,keep it default value!
+2024-07-12 22:56:06,693 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,693 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property CheckFailCount,keep it default value!
+2024-07-12 22:56:06,696 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,696 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property CheckCount,keep it default value!
+2024-07-12 22:56:06,699 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,699 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property HymenealMoney,keep it default value!
+2024-07-12 22:56:06,702 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,702 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property DivorcedMoney,keep it default value!
+2024-07-12 22:56:06,705 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,706 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MarryRoomCreateMoney,keep it default value!
+2024-07-12 22:56:06,709 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,709 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property BoxAppearCondition,keep it default value!
+2024-07-12 22:56:06,712 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,712 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property DisableCommands,keep it default value!
+2024-07-12 22:56:06,715 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,715 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property AssState,keep it default value!
+2024-07-12 22:56:06,717 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,718 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property DailyAwardState,keep it default value!
+2024-07-12 22:56:06,720 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,720 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property Cess,keep it default value!
+2024-07-12 22:56:06,724 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,724 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property BeginAuction,keep it default value!
+2024-07-12 22:56:06,727 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,727 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property EndAuction,keep it default value!
+2024-07-12 22:56:06,730 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,730 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property VIPExpNeededForEachLv,keep it default value!
+2024-07-12 22:56:06,733 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,733 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property VIPGpBonusRatePerLevel,keep it default value!
+2024-07-12 22:56:06,736 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,736 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property VIPOfferDecreaseRate,keep it default value!
+2024-07-12 22:56:06,739 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,739 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property ConsortiaFightRate,keep it default value!
+2024-07-12 22:56:06,741 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,742 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property CoupleFightGPRate,keep it default value!
+2024-07-12 22:56:06,746 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,746 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property GiftExpForEachLv,keep it default value!
+2024-07-12 22:56:06,749 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,749 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property HotSpringExp,keep it default value!
+2024-07-12 22:56:06,752 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,753 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property SpaPubRoomLoginPay,keep it default value!
+2024-07-12 22:56:06,756 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,756 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property AcademyApprenticeFreezeHours,keep it default value!
+2024-07-12 22:56:06,759 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,759 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property AcademyMasterFreezeHours,keep it default value!
+2024-07-12 22:56:06,763 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,763 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property AcademyApprenticeAward,keep it default value!
+2024-07-12 22:56:06,766 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,766 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property AcademyMasterAward,keep it default value!
+2024-07-12 22:56:06,769 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,769 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property AcademyAppAwardComplete,keep it default value!
+2024-07-12 22:56:06,771 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,771 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property AcademyMasAwardComplete,keep it default value!
+2024-07-12 22:56:06,774 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,774 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property WishBeadLimitLv,keep it default value!
+2024-07-12 22:56:06,777 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,777 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property IsWishBeadLimit,keep it default value!
+2024-07-12 22:56:06,779 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,779 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property HoleLevelUpExpList,keep it default value!
+2024-07-12 22:56:06,782 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,782 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property LittleGameStartHourse,keep it default value!
+2024-07-12 22:56:06,784 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,785 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property LittleGameTimeSpending,keep it default value!
+2024-07-12 22:56:06,788 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,788 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property LittleGameBoguConfig,keep it default value!
+2024-07-12 22:56:06,790 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,790 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property LittleGameMaxBoguCount,keep it default value!
+2024-07-12 22:56:06,792 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,792 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property LeftRouterRateData,keep it default value!
+2024-07-12 22:56:06,795 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,795 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property LeftRoutteMaxDay,keep it default value!
+2024-07-12 22:56:06,797 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,797 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property LeftRouterEndDate,keep it default value!
+2024-07-12 22:56:06,799 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,799 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MissionRiches,keep it default value!
+2024-07-12 22:56:06,802 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,802 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MissionAwardRiches,keep it default value!
+2024-07-12 22:56:06,804 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,804 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MissionAwardGP,keep it default value!
+2024-07-12 22:56:06,806 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,806 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MissionAwardOffer,keep it default value!
+2024-07-12 22:56:06,808 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,809 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MissionMinute,keep it default value!
+2024-07-12 22:56:06,811 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,811 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MissionBuffDay,keep it default value!
+2024-07-12 22:56:06,813 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,813 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property VirtualName,keep it default value!
+2024-07-12 22:56:06,816 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,816 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property SpaRoomCreateMoney,keep it default value!
+2024-07-12 22:56:06,819 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,820 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property SpaPubRoomCount,keep it default value!
+2024-07-12 22:56:06,822 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,822 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property SpaPriRoomCount,keep it default value!
+2024-07-12 22:56:06,825 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,825 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property SpaPubRoomServerID,keep it default value!
+2024-07-12 22:56:06,828 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,828 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property SpaPubRoomLoginPay,keep it default value!
+2024-07-12 22:56:06,830 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,831 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property SpaPriRoomInitTime,keep it default value!
+2024-07-12 22:56:06,833 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,833 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property SpaPriRoomContinueTime,keep it default value!
+2024-07-12 22:56:06,835 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,835 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property SpaPubRoomTimeLimit,keep it default value!
+2024-07-12 22:56:06,837 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,837 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property SpaPubRoomPlayerMaxCount,keep it default value!
+2024-07-12 22:56:06,840 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,840 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property ShowCloseTreasure,keep it default value!
+2024-07-12 22:56:06,842 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,842 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property OpenCloseTreasure,keep it default value!
+2024-07-12 22:56:06,844 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,844 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property TreasureBeginTime,keep it default value!
+2024-07-12 22:56:06,846 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,846 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property TreasureEndTime,keep it default value!
+2024-07-12 22:56:06,848 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,848 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property TreasureNeedMoney,keep it default value!
+2024-07-12 22:56:06,851 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,851 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property EliteGameDayOpening,keep it default value!
+2024-07-12 22:56:06,853 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,853 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property EliteGameBlockWeapon,keep it default value!
+2024-07-12 22:56:06,856 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,856 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property EmblemComposeRandom,keep it default value!
+2024-07-12 22:56:06,859 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,862 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property BombEnterLevel,keep it default value!
+2024-07-12 22:56:06,864 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,864 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property BombItemNum,keep it default value!
+2024-07-12 22:56:06,867 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,867 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property BombStartTime,keep it default value!
+2024-07-12 22:56:06,869 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,869 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property BombEndTime,keep it default value!
+2024-07-12 22:56:06,872 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,872 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property BombTimes,keep it default value!
+2024-07-12 22:56:06,874 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,874 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property BombFreeAutoMarkTimes,keep it default value!
+2024-07-12 22:56:06,876 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,876 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property AutoMarkPrice,keep it default value!
+2024-07-12 22:56:06,879 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,879 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property AutoMarkFactor,keep it default value!
+2024-07-12 22:56:06,882 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,882 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property RecoverPrice,keep it default value!
+2024-07-12 22:56:06,885 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,885 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property RecoverPriceFactor,keep it default value!
+2024-07-12 22:56:06,887 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,887 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property BombFreeAutoResetTimes,keep it default value!
+2024-07-12 22:56:06,890 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,890 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property BombResetPrice,keep it default value!
+2024-07-12 22:56:06,893 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,893 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property BombResetPriceFactor,keep it default value!
+2024-07-12 22:56:06,896 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,896 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property BombAreaAward,keep it default value!
+2024-07-12 22:56:06,899 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,899 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property PairBoxBeginTime,keep it default value!
+2024-07-12 22:56:06,901 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,902 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property PairBoxEndTime,keep it default value!
+2024-07-12 22:56:06,904 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,904 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property PairBoxDayBoxCount,keep it default value!
+2024-07-12 22:56:06,906 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,906 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property PairBoxExchangeHour,keep it default value!
+2024-07-12 22:56:06,908 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,908 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property PairBoxDayActiveConfig,keep it default value!
+2024-07-12 22:56:06,911 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,911 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property PairBoxLimitBuy,keep it default value!
+2024-07-12 22:56:06,913 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,913 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property PairBoxPriceConfig,keep it default value!
+2024-07-12 22:56:06,916 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,916 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MysteryShopOpenTime,keep it default value!
+2024-07-12 22:56:06,918 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,918 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MysteryShopFreshTime,keep it default value!
+2024-07-12 22:56:06,921 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,921 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MysteryShopMoneyRefreshValue,keep it default value!
+2024-07-12 22:56:06,924 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,924 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property VIP11BagVIPLevelToBagCount,keep it default value!
+2024-07-12 22:56:06,926 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,927 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MoonLightBoxOpenTime,keep it default value!
+2024-07-12 22:56:06,929 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,929 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MoonLightBoxEndTime,keep it default value!
+2024-07-12 22:56:06,931 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,932 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MoonLightBoxEndTime,keep it default value!
+2024-07-12 22:56:06,934 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,934 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MoonlightBoxOpenTimes,keep it default value!
+2024-07-12 22:56:06,936 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,936 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MoonlightBoxPrice,keep it default value!
+2024-07-12 22:56:06,939 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,939 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MoonlightBoxLimitBuy,keep it default value!
+2024-07-12 22:56:06,942 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,942 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MoonlightBoxRewardsTemplate,keep it default value!
+2024-07-12 22:56:06,945 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,945 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property MoonlightBoxCrossReward,keep it default value!
+2024-07-12 22:56:06,948 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,948 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property NoviceUpGradeStartTime,keep it default value!
+2024-07-12 22:56:06,950 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,951 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property NoviceUpGradeEndTime,keep it default value!
+2024-07-12 22:56:06,953 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,953 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property NoviceUseMoneyStartTime,keep it default value!
+2024-07-12 22:56:06,955 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,955 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property NoviceUseMoneyEndTime,keep it default value!
+2024-07-12 22:56:06,957 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,958 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property NoviceReChangeMoneyStartTime,keep it default value!
+2024-07-12 22:56:06,960 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,960 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property NoviceReChangeMoneyEndTime,keep it default value!
+2024-07-12 22:56:06,963 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,963 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property NoviceStrengthenWeaponStartTime,keep it default value!
+2024-07-12 22:56:06,965 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,966 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property NoviceStrengthenWeaponEndTime,keep it default value!
+2024-07-12 22:56:06,968 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,968 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property SignRateBeginTime,keep it default value!
+2024-07-12 22:56:06,971 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,971 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property SignRateEndTime,keep it default value!
+2024-07-12 22:56:06,973 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,974 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property ChargeActivityBeginTime,keep it default value!
+2024-07-12 22:56:06,977 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,977 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property ChargeActivityEndTime,keep it default value!
+2024-07-12 22:56:06,980 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,980 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property FastGrowNeedMoney,keep it default value!
+2024-07-12 22:56:06,984 - [27] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key)
+2024-07-12 22:56:06,984 - [27] - ERROR - Bussiness.GameProperties - Cannot find server property FastGrowSubTime,keep it default value!

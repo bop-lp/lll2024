@@ -1,0 +1,32 @@
+22:39:30,686 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\13.bomb
+22:39:30,812 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11405.bomb
+22:39:30,812 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11406.bomb
+22:39:30,812 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11407.bomb
+22:39:30,812 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11408.bomb
+22:39:30,813 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11418.bomb
+22:39:30,813 - [MAIN] - ERROR - Game.Logic.BallMgr - can't find bomb file:bomb\11419.bomb
+22:39:40,435 - [MAIN] - FATAL - Game.Server.GameServer - Unhandled exception!
+System.InvalidOperationException: ConnectionString 属性尚未初始化。
+   在 System.Data.SqlClient.SqlConnection.PermissionDemand()
+   在 System.Data.SqlClient.SqlConnectionFactory.PermissionDemand(DbConnection outerConnection)
+   在 System.Data.ProviderBase.DbConnectionInternal.TryOpenConnectionInternal(DbConnection outerConnection, DbConnectionFactory connectionFactory, TaskCompletionSource`1 retry, DbConnectionOptions userOptions)
+   在 System.Data.SqlClient.SqlConnection.TryOpenInner(TaskCompletionSource`1 retry)
+   在 System.Data.SqlClient.SqlConnection.TryOpen(TaskCompletionSource`1 retry)
+   在 System.Data.SqlClient.SqlConnection.Open()
+   在 SqlDataProvider.BaseClass.DataBaseHelper.OpenConnection(SqlConnection _SqlConnection) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\BaseClass\DataBaseHelper.cs:行号 35
+   在 SqlDataProvider.BaseClass.DataBaseHelper.ExecuteReader(String sqlstr, SqlDataReader& sqlDataReader) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\SqlDataProvider\BaseClass\DataBaseHelper.cs:行号 78
+   在 Game.Manager.Manager.FindItem_Btn_Click(Object sender, EventArgs e) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Manager\Manager.cs:行号 1630
+   在 System.Windows.Forms.Control.OnClick(EventArgs e)
+   在 System.Windows.Forms.Button.OnMouseUp(MouseEventArgs mevent)
+   在 System.Windows.Forms.Control.WmMouseUp(Message& m, MouseButtons button, Int32 clicks)
+   在 System.Windows.Forms.Control.WndProc(Message& m)
+   在 System.Windows.Forms.ButtonBase.WndProc(Message& m)
+   在 System.Windows.Forms.Button.WndProc(Message& m)
+   在 System.Windows.Forms.NativeWindow.DebuggableCallback(IntPtr hWnd, Int32 msg, IntPtr wparam, IntPtr lparam)
+   在 System.Windows.Forms.UnsafeNativeMethods.DispatchMessageW(MSG& msg)
+   在 System.Windows.Forms.Application.ComponentManager.System.Windows.Forms.UnsafeNativeMethods.IMsoComponentManager.FPushMessageLoop(IntPtr dwComponentID, Int32 reason, Int32 pvLoopData)
+   在 System.Windows.Forms.Application.ThreadContext.RunMessageLoopInner(Int32 reason, ApplicationContext context)
+   在 System.Windows.Forms.Application.ThreadContext.RunMessageLoop(Int32 reason, ApplicationContext context)
+   在 Game.Service.actions.ConsoleStart.GMTool() 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\actions\ConsoleStart.cs:行号 44
+   在 Game.Service.actions.ConsoleStart.OnAction(Hashtable parameters) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\actions\ConsoleStart.cs:行号 86
+   在 Game.Service.Program.Main(String[] args) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Service\Program.cs:行号 42

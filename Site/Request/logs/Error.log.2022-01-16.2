@@ -1,0 +1,28 @@
+2022-01-16 19:31:49,510 - [11] - ERROR - Tank.Request.Login - User Login error
+System.FormatException: Base-64 字符数组或字符串的长度无效。
+   在 System.Convert.FromBase64_Decode(Char* startInputPtr, Int32 inputLength, Byte* startDestPtr, Int32 destLength)
+   在 System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   在 System.Convert.FromBase64String(String s)
+   在 Tank.Request.Login.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\Login.ashx.cs:行号 28
+2022-01-16 19:41:17,115 - [43] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.FeedbackBussiness.Read(Int32 userID) 位置 D:\Game\36\Source\Source\Bussiness\FeedbackBussiness.cs:行号 146
+2022-01-16 19:41:17,118 - [43] - ERROR - Tank.Request.AdvanceQuestionRead - AdvanceQuestionRead
+System.ArgumentNullException: 值不能为 null。
+参数名: value
+   在 System.Xml.Linq.XAttribute..ctor(XName name, Object value)
+   在 Tank.Request.AdvanceQuestionRead.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\AdvanceQuestionRead.ashx.cs:行号 32
+2022-01-16 19:55:32,626 - [78] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString) 位置 D:\Game\36\Source\Source\Tank.Request\csFunction.cs:行号 47
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\ConsortiaList.ashx.cs:行号 24
+2022-01-16 19:57:12,540 - [10] - ERROR - Tank.Request.ConsortiaList - ConsortiaList
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.csFunction.ConvertSql(String inputString) 位置 D:\Game\36\Source\Source\Tank.Request\csFunction.cs:行号 47
+   在 Tank.Request.ConsortiaList.ProcessRequest(HttpContext context) 位置 D:\Game\36\Source\Source\Tank.Request\ConsortiaList.ashx.cs:行号 24
+2022-01-16 20:11:43,547 - [101] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.PlayerBussiness.GetUserLoginList(String userName) 位置 D:\Game\36\Source\Source\Bussiness\PlayerBussiness.cs:行号 357
+2022-01-16 20:14:22,101 - [102] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.PlayerBussiness.GetUserLoginList(String userName) 位置 D:\Game\36\Source\Source\Bussiness\PlayerBussiness.cs:行号 357

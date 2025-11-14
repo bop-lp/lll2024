@@ -1,0 +1,24 @@
+<style name="uigeneral" version="1.0.1" source="ui/zh_cn/swf/uigeneral.swf">
+<sets>
+	<set stylename="petsBag.form.petsTip.commonGF" args="0x000000,1,2,2,10" type="flash.filters.GlowFilter" />
+	<set stylename="petsBag.form.petsTip.commonTF" args="宋体,12,0xffffff" type="flash.text.TextFormat"  />
+	<set type="flash.filters.GlowFilter" args="0x000000,1,2,2,10" stylename="petsBag.form.petsTip.stateGF" />
+	<set type="flash.text.TextFormat" args="宋体,12,0xaaaaaa,true"  stylename="petsBag.form.petsTip.stateTF" />
+	<set type="flash.filters.GlowFilter" args="0x000000,1,2,2,10" stylename="petsBag.form.petsTip.propertyGF" />
+	<set type="flash.text.TextFormat" args="宋体,12,0xfb9732,true"  stylename="petsBag.form.petsTip.propertyTF"/>
+</sets>
+<customDisplay>
+	<custom classname="flash.geom.Point" stylename="team.invite.alertPos" x="335" y="143"/>
+	<custom classname="flash.geom.Point" stylename="petsSystem.petShow.petItemPos" x="206" y="237" />
+	<custom classname="flash.geom.Point" stylename="petsSystem.petShow.mainViewPos" x="296" y="93" />
+	<custom classname="flash.geom.Point" stylename="elf.propertylook.ratePos"  x="117" y="271" />
+	<custom classname="flash.geom.Point" stylename="elf.propertylook.viewPos" x="31" y="86" />
+	<custom classname="elf.view.ElfMovieItem" stylename="elf.propertylook.moviePos" x="204" y="97" />	
+</customDisplay>
+<components>		 
+	<component classname="activity.dayActive.view.DayActiveShopBuyAlert"  stylename="dayActiveShop.view.alertView"  parentStyle="BaseFrame" 
+		containerY="30" width="340" height="225"/>	
+</components>
+<bitmaps>
+</bitmaps>
+</style>

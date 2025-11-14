@@ -1,0 +1,104 @@
+11:57:09,083 - [210] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 59.37.81.163:8996)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\FashionHandler.cs:行号 268
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\FashionHandler.cs:行号 34
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+11:57:09,085 - [210] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 02 4E 02 B7 00 00 03 F2 00 00 00 00   q....N..........
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+11:57:09,113 - [210] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 59.37.81.163:8996)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionGetCoin(GamePlayer player) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\FashionHandler.cs:行号 521
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaState(GamePlayer player) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\FashionHandler.cs:行号 99
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\FashionHandler.cs:行号 31
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+11:57:09,115 - [210] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 02 26 02 B7 00 00 03 F2 00 00 00 00   q....&..........
+0010: 00 00 00 00 01                                    .....           
+
+11:57:13,099 - [210] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 59.37.81.163:8996)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionStype(GamePlayer player, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\FashionHandler.cs:行号 219
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\FashionHandler.cs:行号 49
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+11:57:13,100 - [210] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 02 4C 02 B7 00 00 03 F2 00 00 00 00   q....L..........
+0010: 00 00 00 00 21 00 00 00 02 00 00 00 04            ....!........   
+
+11:57:14,587 - [210] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 59.37.81.163:8996)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendCorssAreaVotePlayerInfo(GamePlayer player) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\FashionHandler.cs:行号 82
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\FashionHandler.cs:行号 37
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+11:57:14,588 - [210] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 02 27 02 B7 00 00 03 F2 00 00 00 00   q....'..........
+0010: 00 00 00 00 02                                    .....           
+
+11:57:14,966 - [210] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.FashionHandler  client: 59.37.81.163:8996)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.Packets.Client.FashionHandler.SendFashionInfo(GamePlayer player) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\FashionHandler.cs:行号 268
+   在 Game.Server.Packets.Client.FashionHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\FashionHandler.cs:行号 34
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+11:57:14,967 - [210] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 19 02 4E 02 B7 00 00 03 F2 00 00 00 00   q....N..........
+0010: 00 00 00 00 25 00 00 00 04                        ....%....       
+
+11:57:19,147 - [210] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 59.37.81.163:8996)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendPlayerInfoHandler(UserGuildBattleInfo user, GamePlayer player) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\ConsortiaWar\Manager\GuildBattleMgr.cs:行号 675
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\ConsortiaWarHandler.cs:行号 37
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+11:57:19,148 - [210] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 02 02 00 94 00 00 03 F2 00 00 00 00   q...............
+0010: 00 00 00 00 02                                    .....           
+
+11:57:19,233 - [210] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.ConsortiaWarHandler  client: 59.37.81.163:8996)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Game.Server.GuildBattle.GuildBattleMgr.SendUpdateScore(UserGuildBattleInfo user, GamePlayer player) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\ConsortiaWar\Manager\GuildBattleMgr.cs:行号 643
+   在 Game.Server.Packets.Client.ConsortiaWarHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\NewAdd\ConsortiaWarHandler.cs:行号 47
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+11:57:19,234 - [210] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 15 02 0B 00 94 00 00 03 F2 00 00 00 00   q...............
+0010: 00 00 00 00 0B                                    .....           
+
+11:58:09,966 - [125] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.LotteryOpenBoxHandler  client: 59.37.81.163:8996)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.Managers.ItemBoxMgr.FindLotteryItemBoxByRand(Int32 DateId, Int32 countSelect) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Bussiness\Managers\ItemBoxMgr.cs:行号 361
+   在 Game.Server.Packets.Client.LotteryOpenBoxHandler.AlternateLotteryOpen(GamePlayer m_player, Int32 lotteryId) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\LotteryOpenBoxHandler.cs:行号 227
+   在 Game.Server.Packets.Client.LotteryOpenBoxHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\LotteryOpenBoxHandler.cs:行号 45
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+11:58:09,968 - [125] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 05 0C 00 1A 00 00 03 F2 00 00 00 00   q...............
+0010: 00 00 00 00 01 00 00 00 09 FF FF FF FF            .............   
+
+11:58:11,578 - [125] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.LotteryOpenBoxHandler  client: 59.37.81.163:8996)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.Managers.ItemBoxMgr.FindLotteryItemBoxByRand(Int32 DateId, Int32 countSelect) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Bussiness\Managers\ItemBoxMgr.cs:行号 361
+   在 Game.Server.Packets.Client.LotteryOpenBoxHandler.AlternateLotteryOpen(GamePlayer m_player, Int32 lotteryId) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\LotteryOpenBoxHandler.cs:行号 227
+   在 Game.Server.Packets.Client.LotteryOpenBoxHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\LotteryOpenBoxHandler.cs:行号 45
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+11:58:11,580 - [125] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 05 0C 00 1A 00 00 03 F2 00 00 00 00   q...............
+0010: 00 00 00 00 01 00 00 00 09 FF FF FF FF            .............   
+
+11:59:26,326 - [231] - ERROR - Bussiness.BaseBussiness - Money Log Error:System.InvalidOperationException: 给定的 ColumnMapping 与源或目标中的任意列均不匹配。
+   在 System.Data.SqlClient.SqlBulkCopy.AnalyzeTargetAndCreateUpdateBulkCommand(BulkCopySimpleResultSet internalResults)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestContinuedAsync(BulkCopySimpleResultSet internalResults, CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalRestAsync(CancellationToken cts, TaskCompletionSource`1 source)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServerInternalAsync(CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteRowSourceToServerAsync(Int32 columnCount, CancellationToken ctoken)
+   在 System.Data.SqlClient.SqlBulkCopy.WriteToServer(DataTable table, DataRowState rowState)
+   在 Bussiness.ItemRecordBussiness.LogMoneyDb(DataTable dt) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Bussiness\ItemRecordBussiness.cs:行号 98
+12:16:04,680 - [107] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 白, player. : 85258481, remove money : 110000
+12:32:51,282 - [130] - ERROR - Game.Server.GameObjects.GamePlayer - GamePlayer ===== player.nickname : 白, player. : 85051931, remove money : 137500
+13:05:23,420 - [201] - ERROR - Game.Base.Packets.PacketProcessor - Error while processing packet (handler=Game.Server.Packets.Client.LotteryOpenBoxHandler  client: 59.37.81.163:47038)
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.Managers.ItemBoxMgr.FindLotteryItemBoxByRand(Int32 DateId, Int32 countSelect) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Bussiness\Managers\ItemBoxMgr.cs:行号 361
+   在 Game.Server.Packets.Client.LotteryOpenBoxHandler.AlternateLotteryOpen(GamePlayer m_player, Int32 lotteryId) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\LotteryOpenBoxHandler.cs:行号 227
+   在 Game.Server.Packets.Client.LotteryOpenBoxHandler.HandlePacket(GameClient client, GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Client\LotteryOpenBoxHandler.cs:行号 45
+   在 Game.Base.Packets.PacketProcessor.HandlePacket(GSPacketIn packet) 位置 D:\3.6QianYe\初夏源码-第一版【完美修复】\Game.Server\Packets\Server\PacketProcessor.cs:行号 77
+13:05:23,422 - [201] - ERROR - Game.Base.Packets.PacketProcessor - Package Buffer:
+0000: 71 AB 00 1D 05 0C 00 1A 00 00 03 F2 00 00 00 00   q...............
+0010: 00 00 00 00 01 00 00 00 09 FF FF FF FF            .............   
+

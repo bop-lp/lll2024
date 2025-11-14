@@ -1,0 +1,27 @@
+2020-12-10 23:54:59,642 - [155] - ERROR - Tank.Request.UserGoodsInfo - UserGoodsInfo
+System.ArgumentNullException: 值不能为 null。
+参数名: String
+   在 System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   在 System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   在 Tank.Request.UserGoodsInfo.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\UserGoodsInfo.ashx.cs:行号 29
+2020-12-10 23:55:16,121 - [62] - ERROR - Tank.Request.UserGoodsInfo - UserGoodsInfo
+System.ArgumentNullException: 值不能为 null。
+参数名: String
+   在 System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   在 System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   在 Tank.Request.UserGoodsInfo.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\UserGoodsInfo.ashx.cs:行号 29
+2020-12-10 23:55:16,172 - [61] - ERROR - Tank.Request.VisualizeRegister - VisualizeRegister
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.VisualizeRegister.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\VisualizeRegister.ashx.cs:行号 55
+2020-12-10 23:55:16,251 - [39] - ERROR - Bussiness.BaseBussiness - Init
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.PlayerBussiness.GetFriendsAll(Int32 UserID) 位置 D:\DanDanTang\06. - Source\Bussiness\PlayerBussiness.cs:行号 1938
+2020-12-10 23:55:16,734 - [45] - ERROR - Tank.Request.AuctionPageList - AuctionPageList
+System.ArgumentNullException: 值不能为 null。
+参数名: String
+   在 System.Number.StringToNumber(String str, NumberStyles options, NumberBuffer& number, NumberFormatInfo info, Boolean parseDecimal)
+   在 System.Number.ParseInt32(String s, NumberStyles style, NumberFormatInfo info)
+   在 Tank.Request.AuctionPageList.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\AuctionPageList.ashx.cs:行号 33
+2020-12-10 23:55:16,938 - [63] - ERROR - Tank.Request.VisualizeRegister - VisualizeRegister
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Tank.Request.VisualizeRegister.ProcessRequest(HttpContext context) 位置 D:\DanDanTang\06. - Source\Tank.Request\VisualizeRegister.ashx.cs:行号 55

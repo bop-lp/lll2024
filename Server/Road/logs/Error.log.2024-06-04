@@ -1,0 +1,60 @@
+22:47:15,747 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key) 位置 D:\UserFiles\DeskTop\初夏源码\初夏源码-第一版【完美修复】\Bussiness\ServiceBussiness.cs:行号 163
+22:47:15,787 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property Edition,keep it default value!
+22:47:32,523 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key) 位置 D:\UserFiles\DeskTop\初夏源码\初夏源码-第一版【完美修复】\Bussiness\ServiceBussiness.cs:行号 163
+22:47:32,529 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property MustComposeGold,keep it default value!
+22:47:32,943 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key) 位置 D:\UserFiles\DeskTop\初夏源码\初夏源码-第一版【完美修复】\Bussiness\ServiceBussiness.cs:行号 163
+22:47:32,943 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property MustFusionGold,keep it default value!
+22:47:33,317 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key) 位置 D:\UserFiles\DeskTop\初夏源码\初夏源码-第一版【完美修复】\Bussiness\ServiceBussiness.cs:行号 163
+22:47:33,317 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property MustStrengthenGold,keep it default value!
+22:47:33,688 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key) 位置 D:\UserFiles\DeskTop\初夏源码\初夏源码-第一版【完美修复】\Bussiness\ServiceBussiness.cs:行号 163
+22:47:33,688 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property MustTransferGold,keep it default value!
+22:47:34,096 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key) 位置 D:\UserFiles\DeskTop\初夏源码\初夏源码-第一版【完美修复】\Bussiness\ServiceBussiness.cs:行号 163
+22:47:34,096 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property CheckRewardItem,keep it default value!
+22:47:34,470 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key) 位置 D:\UserFiles\DeskTop\初夏源码\初夏源码-第一版【完美修复】\Bussiness\ServiceBussiness.cs:行号 163
+22:47:34,470 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property CheckFailCount,keep it default value!
+22:47:34,845 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key) 位置 D:\UserFiles\DeskTop\初夏源码\初夏源码-第一版【完美修复】\Bussiness\ServiceBussiness.cs:行号 163
+22:47:34,845 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property CheckCount,keep it default value!
+22:47:35,235 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key) 位置 D:\UserFiles\DeskTop\初夏源码\初夏源码-第一版【完美修复】\Bussiness\ServiceBussiness.cs:行号 163
+22:47:35,236 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property HymenealMoney,keep it default value!
+22:47:35,578 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key) 位置 D:\UserFiles\DeskTop\初夏源码\初夏源码-第一版【完美修复】\Bussiness\ServiceBussiness.cs:行号 163
+22:47:35,580 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property DivorcedMoney,keep it default value!
+22:47:35,954 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key) 位置 D:\UserFiles\DeskTop\初夏源码\初夏源码-第一版【完美修复】\Bussiness\ServiceBussiness.cs:行号 163
+22:47:35,955 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property MarryRoomCreateMoney,keep it default value!
+22:47:36,203 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key) 位置 D:\UserFiles\DeskTop\初夏源码\初夏源码-第一版【完美修复】\Bussiness\ServiceBussiness.cs:行号 163
+22:47:36,204 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property BoxAppearCondition,keep it default value!
+22:47:40,016 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key) 位置 D:\UserFiles\DeskTop\初夏源码\初夏源码-第一版【完美修复】\Bussiness\ServiceBussiness.cs:行号 163
+22:47:40,016 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property DisableCommands,keep it default value!
+22:47:40,404 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key) 位置 D:\UserFiles\DeskTop\初夏源码\初夏源码-第一版【完美修复】\Bussiness\ServiceBussiness.cs:行号 163
+22:47:40,404 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property AssState,keep it default value!
+22:47:40,777 - [MAIN] - ERROR - Bussiness.BaseBussiness - GetServerConfig
+System.NullReferenceException: 未将对象引用设置到对象的实例。
+   在 Bussiness.ServiceBussiness.GetServerPropertyByKey(String key) 位置 D:\UserFiles\DeskTop\初夏源码\初夏源码-第一版【完美修复】\Bussiness\ServiceBussiness.cs:行号 163
+22:47:40,777 - [MAIN] - ERROR - Bussiness.GameProperties - Cannot find server property DailyAwardState,keep it default value!
